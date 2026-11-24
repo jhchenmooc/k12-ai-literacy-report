@@ -1,0 +1,4 @@
+European Journal of Education (Wiley) | 2026-11-23 | K‐12 Teachers' Intelligent‐TPACK in Urban and Rural Contexts: Understanding the AI Divide in AI‐Enhanced Rural Education in China | https://doi.org/10.1111/ejed.70956 | Crossref works record read 2026-11-24; publisher page returned HTTP 403 (Cloudflare verification page) to automated requests (not bypassed); first-disclosure date per Crossref published-online; no earlier version found; bibliographic facts only
+Crossref: published-online 2026-11-23; record created 2026-11-23; European Journal of Education 61(4), article e70956; ISSN 0141-8211 (print), 1465-3435 (electronic); authors Congxin Li, Zixuan Li, Chenghao Wang
+Crossref abstract sentence (abstract sentence 3, from the publisher-deposited Crossref abstract; not read from the publisher page):
+It first examined differences in Intelligent‐TPACK between 81 rural and 102 urban K‐12 teachers using the Mann–Whitney U test and adjusted regression analysis.
