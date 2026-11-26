@@ -1932,6 +1932,9 @@
 | KB-2026-0621 — [K‐12 Teachers' Intelligent‐TPACK in Urban and Rural Contexts: Understanding the AI Divide in AI‐Enhanced Rural Education in China](https://doi.org/10.1111/ejed.70956) | journal_article | 2026-11-23 | bibliographic_checked |
 | KB-2026-0622 — [Performance, Perceptions and Productive Behaviors in Generative AI-Supported Personalized Game-Based Cybersecurity Learning: A Sustained Motivation-Enhanced Learning Framework](https://doi.org/10.1177/07356331261504306) | journal_article | 2026-11-23 | bibliographic_checked |
 | KB-2026-0623 — [An AI-supported chatbot model integrating adaptive TPACK and ecopedagogical reflection in green energy science education](https://doi.org/10.1007/s44217-026-02451-4) | journal_article | 2026-11-24 | bibliographic_checked |
+| KB-2026-0624 — [Artificial intelligence familiarity and use frequency are independently associated with artificial intelligence literacy among compulsory education teachers in Enshi Prefecture, China](https://doi.org/10.3389/feduc.2026.1960948) | journal_article | 2026-11-25 | bibliographic_checked |
+| KB-2026-0625 — [Understanding secondary school students’ attitudes toward artificial intelligence in education](https://doi.org/10.1007/s44217-026-02457-y) | journal_article | 2026-11-25 | bibliographic_checked |
+| KB-2026-0626 — [Strakspakke 2: Undervisning i grundskolen bør foregå uden generativ AI](https://uvm.dk/aktuelt/nyheder/2026/november/261124-strakspakke-2-undervisning-i-grundskolen-boer-foregaa-uden-generativ-ai/) | official_guidance | 2026-11-25 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown
