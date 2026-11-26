@@ -1935,6 +1935,8 @@
 | KB-2026-0624 — [Artificial intelligence familiarity and use frequency are independently associated with artificial intelligence literacy among compulsory education teachers in Enshi Prefecture, China](https://doi.org/10.3389/feduc.2026.1960948) | journal_article | 2026-11-25 | bibliographic_checked |
 | KB-2026-0625 — [Understanding secondary school students’ attitudes toward artificial intelligence in education](https://doi.org/10.1007/s44217-026-02457-y) | journal_article | 2026-11-25 | bibliographic_checked |
 | KB-2026-0626 — [Strakspakke 2: Undervisning i grundskolen bør foregå uden generativ AI](https://uvm.dk/aktuelt/nyheder/2026/november/261124-strakspakke-2-undervisning-i-grundskolen-boer-foregaa-uden-generativ-ai/) | official_guidance | 2026-11-25 | bibliographic_checked |
+| KB-2026-0627 — [Artificial intelligence literacy, lifelong learning tendency, and teacher-perceived student development among teachers engaged in mathematics gifted education: A survey-based study](https://doi.org/10.1371/journal.pone.0360430) | journal_article | 2026-11-25 | bibliographic_checked |
+| KB-2026-0628 — [From naïve certainty to intellectual humility: how an AI-SSI curriculum reshapes high school students’ socioscientific orientations](https://doi.org/10.1186/s43031-026-00181-z) | journal_article | 2026-11-24 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown

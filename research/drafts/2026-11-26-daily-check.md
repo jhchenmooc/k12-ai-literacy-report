@@ -1,11 +1,11 @@
-# 每日短訊查核紀錄：2026-11-26（3 則）
+# 每日短訊查核紀錄：2026-11-26（5 則）
 
 > 每日短訊例行作業，由排程觸發，在每日短訊專用 session 執行。今天週四（本月最後一個週四），候選池沿用 2026-11-20_2026-11-26。
 > - **檢索：** 四個子代理分頭執行（國際研究、國際政策、週四必查來源、臺灣中央來源）；判讀由本 session 複核。只查一次。
 > - **查詢時間：** 2026-11-26T00:24Z–01:10Z（UTC）。
 > - **請求紀錄：** 都沒帶 email 或 mailto；沒換 User-Agent。無頭瀏覽器只用於回 200 但由網頁程式載入的站（捷克教育部、挪威 Udir、丹麥 UVM、荷蘭 OCW、義大利 MIM、印尼、CRPE、UNESCO AI 專頁），未登入。Emerald、Wiley、T&F、e-Gov、OECD、美國教育部、法國教育部回 403，EI Worlds of Education 與 GPA 英文 PDF 回機器人驗證頁，皆未繞過。
-> - **結果：3 則。** 國際研究 2 則：D20261126-01 Frontiers in Education 1960948（A，T-PD）、D20261126-02 Discover Education 02457（A，S-BAS）；國際政策 1 則：D20261126-03 丹麥教育部生成式 AI 國家指引（A，S-BAS、T-ETH）。臺灣 0 則。
->   - 知識庫：KB-2026-0624、0625、0626（候選 W2026-11-20-A14、A15、A16）。
+> - **結果：5 則。** 國際研究 4 則：D20261126-04 PLOS One 0360430（A，T-PD）、D20261126-05 Disciplinary and Interdisciplinary Science Education Research 00181（A，S-ETH）為清單外單篇例外（管理者 2026-11-26 回覆「PLOS 收、DISER 收」）；D20261126-01 Frontiers in Education 1960948（A，T-PD）、D20261126-02 Discover Education 02457（A，S-BAS）；國際政策 1 則：D20261126-03 丹麥教育部生成式 AI 國家指引（A，S-BAS、T-ETH）。臺灣 0 則。
+>   - 知識庫：KB-2026-0624～0628（候選 W2026-11-20-A14～A18）。
 >   - 第二輪：隔離子代理逐句對照；Frontiers 通過（「橫斷面設計」用詞）；Discover Education 需修改（知識庫主題不標生成式 AI、「期末學業成就」、範圍補 47 所學校與便利抽樣）；丹麥需修改（摘要補「主張」與末句「宜」保留 bør 的建議語氣、locator 改寫 PDF 上架日敘述）。皆已修正。同一模型，非獨立審閱。
 > - **GitHub 寫入：** 2026-11-24 起 git 推送回 403；本分支接在本機未推送的 11-24、11-25 之後。週四瀏覽器清單因此無法在臺灣時間 10:30 前合併到 main，改在本 session 直接列給管理者。
 
@@ -27,7 +27,9 @@
 - **D20261126-02** Discover Education `10.1007/s44217-026-02457-y`（J32）：Published: 25 November 2026；克羅埃西亞 47 所中學 1,394 名學生對 AI 的態度；A（S-BAS）。
 
 **觀察與不收：**
-- 清單外：PLOS One `10.1371/journal.pone.0360430`（中國 353 名中學數學資優教育教師的 AI 素養，A；要收需管理者定單篇例外）；Journal of Educational Administration `10.1108/jea-03-2026-0137`（土耳其 415 名學校領導者 AI 自我效能；Crossref published-online 標 11-27，晚於期別，Emerald 403，明日回查）。
+- **D20261126-04（清單外，單篇例外）** PLOS One `10.1371/journal.pone.0360430`：Published: November 25, 2026；中國 353 名中學數學資優教育教師的 AI 素養與終身學習傾向；摘要第 2、3、11 句，統計值不寫入；範圍說明註明學生發展為教師知覺、主要係數經 Holm 校正後不顯著；A（T-PD）。第二輪需修改（句序號），已修正。
+- **D20261126-05（清單外，單篇例外；11-25 列觀察）** Disciplinary and Interdisciplinary Science Education Research `10.1186/s43031-026-00181-z`：citation_online_date 2026/11/24；45 名中國十年級學生 10 週 AI 社會性科學議題課程，單組前後測混合方法；摘要第 1、2、3 句，介入成效不寫入；A（S-ETH）。第二輪通過。
+- 清單外：Journal of Educational Administration `10.1108/jea-03-2026-0137`（土耳其 415 名學校領導者 AI 自我效能；Crossref published-online 標 11-27，晚於期別，Emerald 403，明日回查）。
 - arXiv 2611.32377（AI 素養框架轉小學教材的設計歷程，概念文）、2611.32352（立場文）：不發。
 - 職前、高教、C、回顧文多篇不收（TKL 10052、Discover Education 02480、AER 01039、bs 2238、feduc 1903205、1932003、1985942 等）。
 - 回查：JLS 2750127、ILE 2755543 仍無 Crossref 摘要、T&F 403；arXiv 2611.21306 無變化。
@@ -132,7 +134,6 @@
 ## 需要管理者處理
 
 - **GitHub 寫入權限：** 本 session git 推送回 403；請重新連結 GitHub。11-24、11-25、11-26 三期在本機依序待推。
-- **單篇例外待定（如要收）：** PLOS One 0360430（中國中學數學資優教育教師 AI 素養）；Disciplinary and Interdisciplinary Science Education Research 00181（11-25 列）。
 - **觀察：** KICE 11-25 報告會報告上傳；MEXT 學生用生成 AI 指引年度內改定；JEA jea-03-2026-0137（明日回查）。
 
 ### 週四政策列表掃描（瀏覽器清單；11-19 以後的新項目）
