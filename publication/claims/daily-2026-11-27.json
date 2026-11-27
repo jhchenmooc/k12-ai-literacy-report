@@ -1,0 +1,53 @@
+[
+ {
+  "claim_id": "D20261127-01",
+  "candidate_id": "W2026-11-27-A01",
+  "kind": "research",
+  "claim_text": "來源機構：Education and Information Technologies（Springer）；資料標題：Investigating the effectiveness and boundary conditions of generative AI scaffolding in science game-based learning；來源刊登日：2026-11-26。作者摘要報告：研究在科學情境教育遊戲中，比較以生成式 AI 為基礎的動態鷹架與傳統靜態鷹架，並探討不同先備知識程度的差異；採準實驗設計，80 名中學生（middle school students）中，實驗組 40 人使用整合生成式 AI 動態鷹架的遊戲、對照組 40 人使用靜態鷹架的遊戲；以測驗與問卷測量學習成就、心流經驗、學習動機與認知負荷，並記錄 AI 互動次數。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+  "claim_class": "descriptive",
+  "risk_tier": "medium",
+  "level": "V2",
+  "daily_fact_kind": "research_abstract_attributed_summary",
+  "source_document_type": "peer_reviewed_article",
+  "source_title": "Investigating the effectiveness and boundary conditions of generative AI scaffolding in science game-based learning",
+  "title_zh": "探討生成式 AI 鷹架在科學遊戲式學習中的成效與邊界條件",
+  "source_organization": "Education and Information Technologies（Springer）",
+  "source_url": "https://doi.org/10.1007/s10639-026-14188-6",
+  "evidence_source_url": "https://doi.org/10.1007/s10639-026-14188-6",
+  "source_locator": "出版社文章頁（link.springer.com，2026-11-27 讀取 200）：Published: 26 November 2026；摘要歸屬：Abstract 第 2、3、4、5 句",
+  "source_type": "research_publication",
+  "checked_at": "2026-11-27",
+  "publication_date": "2026-11-26",
+  "first_disclosed_on": "2026-11-26",
+  "evidence_path": "publication/sources/d2026-11-27-a01-eait.txt",
+  "evidence_sha256": "56629aa858788c662a8cf2e088e4f8534f32ebee40fa60fb8adc0d5c6b697151",
+  "original_excerpt": "This study compared generative artificial intelligence (GenAI)-based dynamic scaffolding with traditional static scaffolding in a science-based situated educational game and explored differences across prior knowledge levels. … A quasi-experimental design involved 80 middle school students. … The experimental group (n = 40) used a game integrated with GenAI-based dynamic scaffolding, while the control group (n = 40) used a game with static scaffolding. … Learning achievement, flow experience, learning motivation, and cognitive load were measured through tests and questionnaires, and AI interaction frequency was recorded.",
+  "interpretation_note": "轉述作者摘要的研究目的、設計、分組與測量變項；組間比較結果、互動次數關聯與先備知識子群比較屬介入成效，不寫入。",
+  "scope_limitation": "同儕審查期刊論文（Education and Information Technologies，監測清單 J05）；80 名 middle school 學生（原文未載年級）、兩組各 40 人的準實驗；倫理聲明載介入經嘉興實驗中學（Jiaxing Experimental Middle School）校方授權，三位作者屬該校；作者自述子群比較屬初步、子群樣本小；介入成效不寫入。",
+  "assertion_type": "direct_statement",
+  "translation_reviewed": true,
+  "source_checked": true,
+  "scope_checked": true,
+  "outcome_checked": false,
+  "independent_review": false,
+  "conflict_unresolved": false,
+  "contradiction_type": "none",
+  "ai_crosscheck_status": "concordant",
+  "ai_crosscheck_passes": 2,
+  "decision": "publish",
+  "ai_crosscheck_record": "監測清單 J05；第一輪 2026-11-27 子代理以 Crossref 關鍵詞與監測期刊 ISSN 查詢列出並讀 Springer 頁（200；Published: 26 November 2026）；本 session 擇摘要第 2、3、4、5 句撰寫中文摘要與中文譯名，組間比較與子群結果不寫入；第二輪 2026-11-27 由隔離子代理逐句對照出版社頁，判定需修改，依建議摘錄句改用原文窄空白（U+2009）、「國中生」改為「中學生（middle school students）」並註明原文未載年級、知識庫學段改標中學，修正後一致。同一模型，非獨立審閱。",
+  "ai_lit_class": "B",
+  "ai_lit_dims": [
+   "S-LRN"
+  ],
+  "ai_lit_note": "中學生在科學遊戲中接受生成式 AI 動態鷹架，AI 作為學習工具，屬 AI 賦能學習（B），對應 S-LRN「應用AI工具強化領域學習」",
+  "audience": "k12",
+  "summary_evidence_spans": [
+   "This study compared generative artificial intelligence (GenAI)-based dynamic scaffolding with traditional static scaffolding in a science-based situated educational game and explored differences across prior knowledge levels.",
+   "A quasi-experimental design involved 80 middle school students.",
+   "The experimental group (n = 40) used a game integrated with GenAI-based dynamic scaffolding, while the control group (n = 40) used a game with static scaffolding.",
+   "Learning achievement, flow experience, learning motivation, and cognitive load were measured through tests and questionnaires, and AI interaction frequency was recorded."
+  ],
+  "attributed_summary": "研究在科學情境教育遊戲中，比較以生成式 AI 為基礎的動態鷹架與傳統靜態鷹架，並探討不同先備知識程度的差異；採準實驗設計，80 名中學生（middle school students）中，實驗組 40 人使用整合生成式 AI 動態鷹架的遊戲、對照組 40 人使用靜態鷹架的遊戲；以測驗與問卷測量學習成就、心流經驗、學習動機與認知負荷，並記錄 AI 互動次數。"
+ }
+]

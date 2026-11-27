@@ -11,8 +11,70 @@
     "high_risk": "hold",
     "source_required": true
   },
-  "items": [],
-  "search_runs": [],
+  "items": [
+    {
+      "candidate_id": "W2026-11-27-A01",
+      "category": "research",
+      "source_url": "https://doi.org/10.1007/s10639-026-14188-6",
+      "source_title": "Investigating the effectiveness and boundary conditions of generative AI scaffolding in science game-based learning",
+      "source_organization": "Education and Information Technologies（Springer）",
+      "source_publication_date": "2026-11-26",
+      "source_locator": "出版社文章頁（link.springer.com，2026-11-27 讀取 200）：Published: 26 November 2026；摘要歸屬：Abstract 第 2、3、4、5 句",
+      "discovered_on": "2026-11-27",
+      "discovery_batch_id": "2026-11-27-daily-1",
+      "first_disclosed_on": "2026-11-26",
+      "source_updates": [],
+      "original_excerpt": "This study compared generative artificial intelligence (GenAI)-based dynamic scaffolding with traditional static scaffolding in a science-based situated educational game and explored differences across prior knowledge levels. … A quasi-experimental design involved 80 middle school students. … The experimental group (n = 40) used a game integrated with GenAI-based dynamic scaffolding, while the control group (n = 40) used a game with static scaffolding. … Learning achievement, flow experience, learning motivation, and cognitive load were measured through tests and questionnaires, and AI interaction frequency was recorded.",
+      "source_checked": true,
+      "claim_text": "來源機構：Education and Information Technologies（Springer）；資料標題：Investigating the effectiveness and boundary conditions of generative AI scaffolding in science game-based learning；來源刊登日：2026-11-26。作者摘要報告：研究在科學情境教育遊戲中，比較以生成式 AI 為基礎的動態鷹架與傳統靜態鷹架，並探討不同先備知識程度的差異；採準實驗設計，80 名中學生（middle school students）中，實驗組 40 人使用整合生成式 AI 動態鷹架的遊戲、對照組 40 人使用靜態鷹架的遊戲；以測驗與問卷測量學習成就、心流經驗、學習動機與認知負荷，並記錄 AI 互動次數。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "同儕審查期刊論文（Education and Information Technologies，監測清單 J05）；80 名 middle school 學生（原文未載年級）、兩組各 40 人的準實驗；倫理聲明載介入經嘉興實驗中學（Jiaxing Experimental Middle School）校方授權，三位作者屬該校；作者自述子群比較屬初步、子群樣本小；介入成效不寫入。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "監測清單 J05；第一輪 2026-11-27 子代理以 Crossref 關鍵詞與監測期刊 ISSN 查詢列出並讀 Springer 頁（200；Published: 26 November 2026）；本 session 擇摘要第 2、3、4、5 句撰寫中文摘要與中文譯名，組間比較與子群結果不寫入；第二輪 2026-11-27 由隔離子代理逐句對照出版社頁，判定需修改，依建議摘錄句改用原文窄空白（U+2009）、「國中生」改為「中學生（middle school students）」並註明原文未載年級、知識庫學段改標中學，修正後一致。同一模型，非獨立審閱。",
+      "ai_lit_class": "B",
+      "ai_lit_dims": [
+        "S-LRN"
+      ],
+      "ai_lit_note": "中學生在科學遊戲中接受生成式 AI 動態鷹架，AI 作為學習工具，屬 AI 賦能學習（B），對應 S-LRN「應用AI工具強化領域學習」",
+      "audience": "k12",
+      "doi": "10.1007/s10639-026-14188-6",
+      "screening_note": "Verified 2026-11-27 for daily brief 2026-11-27.",
+      "verification_completed_on": "2026-11-27"
+    }
+  ],
+  "search_runs": [
+    {
+      "batch_id": "2026-11-27-daily-1",
+      "searched_on": "2026-11-27",
+      "lookback_days": 7,
+      "lookback_days_target": 30,
+      "sources": [
+        {
+          "group": "research-doi",
+          "query": "Crossref filter=from-created-date:2026-11-26,until-created-date:2026-11-27,type:journal-article, six query.bibliographic sets, proceedings-article set, watchlist-ISSN sets (J01-J53); pedagogical AI agent sets on Crossref, OpenAlex and arXiv; arXiv API sets and cs.CY/cs.HC new listings (11-26 batch); alphaXiv; publisher pages one try each (Springer, Frontiers 200; MDPI, T&F, ScienceDirect, Emerald 403, not bypassed)",
+          "status": "ok"
+        },
+        {
+          "group": "official-policy",
+          "query": "GOV.UK DfE/Ofqual/Ofsted Content API and AI cross-search, DfE consultations, Federal Register (ED filter, ED x AI, 'AI literacy', 11-27 issue, public inspection), MEXT, China MOE, HK info.gov.hk 11-26, MOE Korea (200 on sixth try), KICE press and research board, KERIS, UNESCO newsroom, Eurydice; seven-day look-back",
+          "status": "ok"
+        },
+        {
+          "group": "taiwan-central",
+          "query": "MOE RSS, ED2700/ED2600/ED2800 RSS, K12EA news, Executive Yuan gazette open data (115-11-26), Executive Yuan news RSS, NSTC RSS, MODA press releases page 1",
+          "status": "ok"
+        }
+      ],
+      "discovered": 1,
+      "added": 1,
+      "duplicates": 0
+    }
+  ],
   "item_template": {
     "candidate_id": "",
     "category": "news_policy_or_research",
