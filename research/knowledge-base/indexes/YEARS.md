@@ -1929,6 +1929,8 @@
 | KB-2026-0618 — [Learner–AI cognitive collaboration for creativity: a divergence–convergence model in elementary project-based learning](https://doi.org/10.1007/s12564-026-10155-5) | journal_article | 2026-11-21 | bibliographic_checked |
 | KB-2026-0619 — [Artificial Intelligence through the Eyes of Primary Education Students: Analysis of Gender, Educational Cycle, Rural–Urban Differences, and Frequency of Use](https://doi.org/10.46328/ijte.9309) | journal_article | 2026-11-20 | bibliographic_checked |
 | KB-2026-0620 — [Teacher Agency in the Integration of Pedagogical AI Agents: Insights from Teacher Experiences in Taiwan](https://doi.org/10.1016/j.tate.2026.105913) | journal_article | 2026-11-21 | bibliographic_checked |
+| KB-2026-0621 — [K‐12 Teachers' Intelligent‐TPACK in Urban and Rural Contexts: Understanding the AI Divide in AI‐Enhanced Rural Education in China](https://doi.org/10.1111/ejed.70956) | journal_article | 2026-11-23 | bibliographic_checked |
+| KB-2026-0622 — [Performance, Perceptions and Productive Behaviors in Generative AI-Supported Personalized Game-Based Cybersecurity Learning: A Sustained Motivation-Enhanced Learning Framework](https://doi.org/10.1177/07356331261504306) | journal_article | 2026-11-23 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown
