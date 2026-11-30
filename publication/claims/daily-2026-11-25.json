@@ -1,0 +1,53 @@
+[
+ {
+  "claim_id": "D20261125-01",
+  "candidate_id": "W2026-11-20-A13",
+  "kind": "research",
+  "claim_text": "來源機構：Discover Education（Springer）；資料標題：An AI-supported chatbot model integrating adaptive TPACK and ecopedagogical reflection in green energy science education；來源刊登日：2026-11-24。作者摘要報告：研究報告一個 AI 支援聊天機器人學習模式的設計、推廣與初步評估，用以在綠能科學教育中整合適性 TPACK 與生態教育學反思；採教育設計研究結合 4D 發展模式，參與者為 53 名國中自然科教師與 64 名八年級學生，屬有限實施情境；資料來自概念測驗、適性 TPACK 問卷、生態教育學態度問卷、系統可用性回應與敘事反思。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+  "claim_class": "descriptive",
+  "risk_tier": "medium",
+  "level": "V2",
+  "daily_fact_kind": "research_abstract_attributed_summary",
+  "source_document_type": "peer_reviewed_article",
+  "source_title": "An AI-supported chatbot model integrating adaptive TPACK and ecopedagogical reflection in green energy science education",
+  "title_zh": "整合適性 TPACK 與生態教育學反思的綠能科學教育 AI 支援聊天機器人模式",
+  "source_organization": "Discover Education（Springer）",
+  "source_url": "https://doi.org/10.1007/s44217-026-02451-4",
+  "evidence_source_url": "https://doi.org/10.1007/s44217-026-02451-4",
+  "source_locator": "出版社文章頁（link.springer.com，2026-11-25 讀取 200）：citation_online_date 2026/11/24；摘要歸屬：Abstract 第 1、3、4 句",
+  "source_type": "research_publication",
+  "checked_at": "2026-11-25",
+  "publication_date": "2026-11-24",
+  "first_disclosed_on": "2026-11-24",
+  "evidence_path": "publication/sources/d2026-11-25-a01-discedu.txt",
+  "evidence_sha256": "7594430630f0be2dc6131eec3f965408b256e1fc8f4c190ee367c468065acf50",
+  "original_excerpt": "This study reports the design, dissemination, and preliminary evaluation of an AI-supported chatbot learning model for integrating adaptive technological pedagogical content knowledge (TPACK) and ecopedagogical reflection in green energy science education. … Using an Educational Design Research approach combined with the 4D development model, the study involved 53 junior high school science teachers and 64 Grade VIII students in a limited implementation context. … Data were collected through conceptual tests, adaptive TPACK surveys, ecopedagogical attitude questionnaires, system usability responses, and narrative reflections.",
+  "interpretation_note": "轉述作者摘要的研究目的、設計、樣本與資料來源；教師概念理解與學生學習的前後變化、Rasch 分析與質性發現屬介入成效或評估結果，不寫入，不寫因果。",
+  "scope_limitation": "同儕審查期刊論文（Discover Education，監測清單 J32）；53 名國中自然科教師與 64 名八年級學生的有限實施，設計本位研究，作者自述不主張成效的因果推論；摘要未寫國別，作者任職印尼與日本大學；介入成效不寫入。",
+  "assertion_type": "direct_statement",
+  "translation_reviewed": true,
+  "source_checked": true,
+  "scope_checked": true,
+  "outcome_checked": false,
+  "independent_review": false,
+  "conflict_unresolved": false,
+  "contradiction_type": "none",
+  "ai_crosscheck_status": "concordant",
+  "ai_crosscheck_passes": 2,
+  "decision": "publish",
+  "ai_crosscheck_record": "監測清單 J32；第一輪 2026-11-25 子代理以 Crossref 關鍵詞與監測期刊 ISSN 查詢列出並讀 Springer 頁（200；citation_online_date 2026/11/24）；本 session 擇摘要第 1、3、4 句撰寫中文摘要與中文譯名，成效與評估結果不寫入；第二輪 2026-11-25 由隔離子代理逐句對照出版社頁，判定需修改，依建議書目行補齊 8 位作者與 3 個單位、分類理由刪去帶成效含意的「發展」，修正後一致。同一模型，非獨立審閱。",
+  "ai_lit_class": "A",
+  "ai_lit_dims": [
+   "T-TEA",
+   "T-PD"
+  ],
+  "ai_lit_note": "以 AI 聊天機器人模式支援國中自然科教師專業學習，整合適性 TPACK 與生態教育學反思，依 2026-10-09 教師 AI-TPACK 規則屬教師 AI 素養（A），對應 T-TEA「設計AI與教學法整合的策略」、T-PD「評估教師AI素養以規劃專業增能」",
+  "audience": "k12",
+  "summary_evidence_spans": [
+   "This study reports the design, dissemination, and preliminary evaluation of an AI-supported chatbot learning model for integrating adaptive technological pedagogical content knowledge (TPACK) and ecopedagogical reflection in green energy science education.",
+   "Using an Educational Design Research approach combined with the 4D development model, the study involved 53 junior high school science teachers and 64 Grade VIII students in a limited implementation context.",
+   "Data were collected through conceptual tests, adaptive TPACK surveys, ecopedagogical attitude questionnaires, system usability responses, and narrative reflections."
+  ],
+  "attributed_summary": "研究報告一個 AI 支援聊天機器人學習模式的設計、推廣與初步評估，用以在綠能科學教育中整合適性 TPACK 與生態教育學反思；採教育設計研究結合 4D 發展模式，參與者為 53 名國中自然科教師與 64 名八年級學生，屬有限實施情境；資料來自概念測驗、適性 TPACK 問卷、生態教育學態度問卷、系統可用性回應與敘事反思。"
+ }
+]
