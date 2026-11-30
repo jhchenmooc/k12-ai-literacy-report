@@ -103,3 +103,12 @@
 | 6 | https://doi.org/10.3390/educsci16122028 （J47；11-27 列） | MDPI 文章頁方法節截圖（職前與在職教師比例） | 12-03 |
 | 7 | https://doi.org/10.1016/j.caeai.2026.100700 （J02；小學教師辨識 AI 生成內容事實錯誤；本期新列） | ScienceDirect 文章頁 Available online 日期與摘要截圖 | 依頁面日期起算 7 天 |
 | 8 | 11-26 週四政策列表掃描與臺灣期刊清單（見 2026-11-26-daily-check） | 各站 11-19 後新項目、臺灣期刊相關篇目 | 政策 12-03；期刊 12-02 |
+
+## 管理者決定（2026-11-30 回覆「確認，照建議」）
+
+只適用於本 session 明確提出建議的項目：
+- **韓國教育部 107884 APEC 研修：** 不發。
+- **Frontiers in Education 2020573 REVEAL：** 不發，轉月報背景。
+- **英國 DfE 新國定課程預告稿：** 維持暫判 C，待國定課程諮詢與草案課綱全文上線後重判。全文已於 11-30 15:58Z 上線（諮詢〈Education for all: a national curriculum with ambition for every child〉），12-01 期依全文重判。
+
+以下沒有明確建議，仍待管理者決定：Frontiers in Psychology 1998250（清單外）、AI, Brain and Child 49、JEA 0137、Frontiers 1993600。
