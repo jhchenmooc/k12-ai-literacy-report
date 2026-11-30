@@ -1938,6 +1938,10 @@
 | KB-2026-0627 — [Artificial intelligence literacy, lifelong learning tendency, and teacher-perceived student development among teachers engaged in mathematics gifted education: A survey-based study](https://doi.org/10.1371/journal.pone.0360430) | journal_article | 2026-11-25 | bibliographic_checked |
 | KB-2026-0628 — [From naïve certainty to intellectual humility: how an AI-SSI curriculum reshapes high school students’ socioscientific orientations](https://doi.org/10.1186/s43031-026-00181-z) | journal_article | 2026-11-24 | bibliographic_checked |
 | KB-2026-0629 — [Investigating the effectiveness and boundary conditions of generative AI scaffolding in science game-based learning](https://doi.org/10.1007/s10639-026-14188-6) | journal_article | 2026-11-26 | bibliographic_checked |
+| KB-2026-0630 — [Beyond technology acceptance: design thinking and teachers’ pedagogical use of generative artificial intelligence](https://doi.org/10.1007/s10639-026-14190-y) | journal_article | 2026-11-27 | bibliographic_checked |
+| KB-2026-0631 — [Perspectives of mathematics and science teachers on artificial intelligence through an extended Technology Acceptance Model](https://doi.org/10.1007/s44217-026-02389-7) | journal_article | 2026-11-27 | bibliographic_checked |
+| KB-2026-0632 — [Cautious or dependent? The relationship between DHH students' GenAI use behaviours and digital literacy development](https://doi.org/10.1111/bjet.70103) | journal_article | 2026-11-26 | bibliographic_checked |
+| KB-2026-0633 — [학교에서 시작된 인공지능(AI) 교육의 변화, 전국으로 확산한다](https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107869&lev=0&m=020402&s=moe) | government_announcement | 2026-11-27 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown
