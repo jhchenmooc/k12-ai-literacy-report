@@ -1,0 +1,4 @@
+arXiv | 2026-11-26 | Auditable Machine: AI Auditing for Pre-teens | https://arxiv.org/abs/2611.36017 | arXiv abs page (read 2026-12-01T00:26Z); preprint, not peer reviewed; first listed in the cs.HC new submissions of Monday 30 Nov 2026
+Submission history: [v1] Thu, 26 Nov 2026 12:40:24 UTC (21,296 KB); authors Luis Morales-Navarro, Luke Connelly, Yasmin B. Kafai, Marianne Graves Petersen, Ole Sejer Iversen, Karl-Emil K. Bilstrup, Danaé Metaxa; subjects cs.HC, cs.CY
+Abstract excerpt (abstract sentences 5 and 7, from the arXiv abs page; joined by " … "):
+In this paper we introduce Auditable Machine, an auditable web-based tool designed for pre-teens to investigate the behaviors of an image generator. … We conducted a learning activity in a school and science center with a total of 44 participants, ages 10-13 years, in North America and Scandinavia to evaluate how the tool might support them in investigating system behaviors.

@@ -1945,6 +1945,12 @@
 | KB-2026-0634 — [Innovative STEM-AI lesson design using reasoning-based AI and low-cost experimental kits in low-resource high schools: Teachers’ perception study](https://doi.org/10.1007/s10639-026-14193-9) | journal_article | 2026-11-28 | bibliographic_checked |
 | KB-2026-0635 — [ARCHIE: Comparing Engagement and Proficiency Differences in Chatbot-Supported EFL Reading with Network Analysis](https://doi.org/10.1007/s10758-026-10040-5) | journal_article | 2026-11-28 | bibliographic_checked |
 | KB-2026-0636 — [데이터로 읽는 우리 교육 제19호 발간](https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107886&lev=0&m=020402&s=moe) | government_announcement | 2026-11-29 | bibliographic_checked |
+| KB-2026-0637 — [Development and validation of a generative AI readiness scale for K-12 teachers: knowledge, beliefs, practice and the regulation of cognitive offloading](https://doi.org/10.3389/fpsyg.2026.1998250) | journal_article | 2026-11-27 | bibliographic_checked |
+| KB-2026-0638 — [Teacher-guided AI for linguacultural learning in Kazakhstan: an exploratory mixed-methods study of four secondary EFL classes](https://doi.org/10.3389/feduc.2026.2032788) | journal_article | 2026-11-30 | bibliographic_checked |
+| KB-2026-0639 — [From theory to practice: design and preliminary evaluation of a multi-component AI chatbot learning environment for digital intelligence education in primary schools](https://doi.org/10.1186/s40561-026-00479-5) | journal_article | 2026-11-30 | bibliographic_checked |
+| KB-2026-0640 — [Auditable Machine: AI Auditing for Pre-teens](https://arxiv.org/abs/2611.36017) | preprint | 2026-11-26 | bibliographic_checked |
+| KB-2026-0641 — [Education for all: a national curriculum with ambition for every child](https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child) | government_announcement | 2026-11-30 | bibliographic_checked |
+| KB-2026-0642 — [教育部办公厅关于印发《中小学生人工智能素养框架（2026年版）》的通知](https://www.moe.gov.cn/srcsite/A06/jcys_jyzb/202611/t20261126_1459657.html) | government_announcement | 2026-11-27 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown
