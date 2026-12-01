@@ -184,6 +184,108 @@
       "audience": "k12",
       "screening_note": "Verified 2026-11-28 for daily brief 2026-11-28.",
       "verification_completed_on": "2026-11-28"
+    },
+    {
+      "candidate_id": "W2026-11-27-A06",
+      "category": "research",
+      "source_url": "https://doi.org/10.1007/s10639-026-14193-9",
+      "source_title": "Innovative STEM-AI lesson design using reasoning-based AI and low-cost experimental kits in low-resource high schools: Teachers’ perception study",
+      "source_organization": "Education and Information Technologies（Springer）",
+      "source_publication_date": "2026-11-28",
+      "source_locator": "出版社文章頁（link.springer.com，2026-11-29 讀取 200）：Published: 28 November 2026；摘要歸屬：Abstract 第 2、3、4、7 句",
+      "discovered_on": "2026-11-29",
+      "discovery_batch_id": "2026-11-29-daily-1",
+      "first_disclosed_on": "2026-11-28",
+      "source_updates": [],
+      "original_excerpt": "This exploratory study examines a methodological configuration combining DeepSeek-R1, a structured ten-element prompt methodology, and a locally replicable 12-piece STEM kit to support high school STEM teachers in designing contextualized, experiment-based lessons in southern Mexico. … Forty-four teachers from different pre-university subsystems participated in a researcher-guided intervention. … Data were collected through a 16-item open-ended questionnaire and analyzed using thematic procedures supported by analyst triangulation and iterative code refinement. … Content-related judgments were more balanced: teachers valued clarity and experimental alignment while remaining cautious about possible inaccuracies.",
+      "source_checked": true,
+      "claim_text": "來源機構：Education and Information Technologies（Springer）；資料標題：Innovative STEM-AI lesson design using reasoning-based AI and low-cost experimental kits in low-resource high schools: Teachers’ perception study；來源刊登日：2026-11-28。作者摘要報告：探索性研究檢視一套結合 DeepSeek-R1、十要素結構化提示方法與可在地複製的 12 件 STEM 實驗套件的配置，支持墨西哥南部高中 STEM 教師設計情境化實驗課程；44 名來自不同大學前教育子系統的教師參與研究者引導的介入，以 16 題開放式問卷蒐集資料並作主題分析；作者報告教師在內容面向的判斷較持平，重視清晰與實驗對應，同時對可能的錯誤保持謹慎。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "同儕審查期刊論文（Education and Information Technologies，監測清單 J05）；墨西哥 Guerrero 州（致謝載明參與教師來自該州各高中教育子系統）44 名高中 STEM 教師，研究者引導的介入後以開放式問卷蒐集知覺，摘要未述及成效測量；探索性質性研究。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "監測清單 J05；第一輪 2026-11-29 子代理以 Crossref 監測期刊 ISSN 查詢列出並讀 Springer 頁（200；Published: 28 November 2026），子代理判 B、註明可依培訓規則判 A；本 session 依 2026-10-09 教師生成式 AI 教學培訓規則判 A，擇摘要第 2、3、4、7 句撰寫中文摘要與中文譯名；第二輪 2026-11-29 由隔離子代理逐句對照出版社頁，判定需修改，依建議刪去摘要中無摘錄依據的「推理型」、改為「檢視一套方法配置」、補「內容面向的判斷較持平」、中文譯名改語序、範圍說明改引致謝並改為「摘要未述及成效測量」、分類理由補工作坊依據，修正後一致。同一模型，非獨立審閱。",
+      "ai_lit_class": "A",
+      "ai_lit_dims": [
+        "T-TEA",
+        "T-BAS"
+      ],
+      "ai_lit_note": "摘要稱研究者引導的介入，補充資料載明教師工作坊（teacher workshop），高中 STEM 教師以生成式 AI 與十要素結構化提示設計課程；依 2026-10-09 教師生成式 AI 教學培訓、研習、工作坊規則判教師 AI 素養（A），對應 T-TEA「設計AI與教學法整合的策略」、T-BAS「優化提示以實踐AI協作」",
+      "audience": "k12",
+      "doi": "10.1007/s10639-026-14193-9",
+      "screening_note": "Verified 2026-11-29 for daily brief 2026-11-29.",
+      "verification_completed_on": "2026-11-29"
+    },
+    {
+      "candidate_id": "W2026-11-27-A07",
+      "category": "research",
+      "source_url": "https://doi.org/10.1007/s10758-026-10040-5",
+      "source_title": "ARCHIE: Comparing Engagement and Proficiency Differences in Chatbot-Supported EFL Reading with Network Analysis",
+      "source_organization": "Technology, Knowledge and Learning（Springer）",
+      "source_publication_date": "2026-11-28",
+      "source_locator": "出版社文章頁（link.springer.com，2026-11-29 讀取 200）：Published: 28 November 2026；摘要歸屬：Abstract 第 1、2 句",
+      "discovered_on": "2026-11-29",
+      "discovery_batch_id": "2026-11-29-daily-1",
+      "first_disclosed_on": "2026-11-28",
+      "source_updates": [],
+      "original_excerpt": "This study investigates how learner proficiency and engagement shape interaction patterns in chatbot-supported EFL reading, and examines whether a generative AI chatbot adapts its responses to different learner characteristics. … Analysing 639 reading and chatbot sessions from 235 Japanese high school students using the ARCHIE chatbot and Bookroll e-reader, we applied Epistemic Network Analysis (ENA) and Transition Network Analysis (TNA) to model the statistical structure of behavioural co-occurrences and sequential interaction probabilities.",
+      "source_checked": true,
+      "claim_text": "來源機構：Technology, Knowledge and Learning（Springer）；資料標題：ARCHIE: Comparing Engagement and Proficiency Differences in Chatbot-Supported EFL Reading with Network Analysis；來源刊登日：2026-11-28。作者摘要報告：研究探討學習者的能力程度與投入如何形塑聊天機器人輔助的英語外語閱讀互動型態，並檢視生成式 AI 聊天機器人是否依學習者特性調整回應；分析 235 名日本高中生使用 ARCHIE 聊天機器人與 Bookroll 電子閱讀器的 639 次閱讀與聊天機器人使用紀錄，以認知網絡分析與轉移網絡分析建模行為共現與序列互動機率。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "同儕審查期刊論文（Technology, Knowledge and Learning，監測清單 J09）；日本 235 名高中生的使用紀錄分析（639 次閱讀與聊天），摘要未述及對照組，依學習者能力與投入程度分群比較；作者單位為京都大學與立命館大學。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "監測清單 J09；第一輪 2026-11-29 子代理以 Crossref 監測期刊 ISSN 查詢列出並讀 Springer 頁（200；Published: 28 November 2026）；本 session 擇摘要第 1、2 句撰寫中文摘要與中文譯名；第二輪 2026-11-29 由隔離子代理逐句對照出版社頁，判定通過，依建議調整用字（認知網絡分析、聊天機器人使用紀錄）、中文譯名微調、範圍說明改為「摘要未述及對照組」。同一模型，非獨立審閱。",
+      "ai_lit_class": "B",
+      "ai_lit_dims": [
+        "S-LRN"
+      ],
+      "ai_lit_note": "高中生以生成式 AI 聊天機器人輔助英語閱讀，研究重點為工具使用中的互動型態，屬 AI 賦能學習（B），對應 S-LRN「應用AI工具強化領域學習」",
+      "audience": "k12",
+      "doi": "10.1007/s10758-026-10040-5",
+      "screening_note": "Verified 2026-11-29 for daily brief 2026-11-29.",
+      "verification_completed_on": "2026-11-29"
+    },
+    {
+      "candidate_id": "W2026-11-27-A08",
+      "category": "news_policy",
+      "source_url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107886&lev=0&m=020402&s=moe",
+      "source_title": "데이터로 읽는 우리 교육 제19호 발간",
+      "source_organization": "韓國教育部",
+      "source_publication_date": "2026-11-29",
+      "source_locator": "韓國教育部 보도자료頁（2026-11-29 讀取 200）：單篇頁日期 2026-11-29，附件 hwpx「보도시점 (인터넷)2026. 11. 29.(일)09:00」，別冊 PDF 封面「발행일 2026. 11. 29.」；摘要歸屬：別冊第 1 頁摘要框第 1 點、第 4 頁教育領域段",
+      "discovered_on": "2026-11-29",
+      "discovery_batch_id": "2026-11-29-daily-1",
+      "first_disclosed_on": "2026-11-29",
+      "source_updates": [],
+      "original_excerpt": "디지털새싹은 2022 개정 교육과정의 정보교육 확대에 앞서 학교·지역 간 AI·디지털 교육격차를 줄이기 위해 교육부와 시·도교육청, 한국과학창의재단이 2022년부터 운영해 온 무상 AI·SW 교육 사업으로, 2026년 10월까지 프로그램이 61,651회 열려 누적 113만 386명(연인원)이 참여하였음 … 이 네 영역 가운데 인공지능 소양 프로그램에 참여한 학생의 비중은 2024년 30.3%에서 2026년 46.1%로 높아졌다.",
+      "source_checked": true,
+      "claim_text": "來源機構：韓國教育部；資料標題：데이터로 읽는 우리 교육 제19호 발간；來源刊登日：2026-11-29。官方文件表示：韓國教育部與韓國教育開發院的數據刊物第 19 期指出，數位新芽是韓國教育部、各市、道教育主管單位與韓國科學創意財團自 2022 年起為縮小校際與地區間 AI・數位教育落差推動的免費 AI・SW 教育計畫，至 2026 年 10 月累計 113 萬 386 人次參與；參與 AI 素養課程的學生比例由 2024 年 30.3% 升至 2026 年 46.1%。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "韓國教育部與韓國教育開發院共同發行的雙週教育數據刊物（官方數據簡報），執筆者為計畫主管機構韓國科學創意財團人員；參與人數為延人次，2026 年數據統計至 10 月；計畫涵蓋 AI 以外的運算思維、數位素養與資料素養課程；課前課後比較等成效為機關自述，本則不寫成效。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "第一輪 2026-11-29 國際政策子代理讀韓國教育部 보도자료頁（第 2 次 200；單篇頁日期 2026-11-29）、附件 hwpx 與別冊 PDF（第 2 次下載成功）；本 session 擇別冊第 1 頁摘要框第 1 點與第 4 頁教育領域段撰寫中文摘要與中文譯名，成效數字不寫入；第二輪 2026-11-29 由隔離子代理逐句對照 PDF 原文，判定通過，依建議分類理由註明維度為歸類推定。同一模型，非獨立審閱。",
+      "ai_lit_class": "A",
+      "ai_lit_dims": [
+        "S-BAS"
+      ],
+      "ai_lit_note": "韓國中小學生參與的免費 AI・SW 教育計畫，含 AI 素養課程，屬學生 AI 素養教育（A），對應 S-BAS「理解AI運作原理與限制」（原文未細述 AI 素養課程內容，維度為歸類推定）",
+      "audience": "k12",
+      "screening_note": "Verified 2026-11-29 for daily brief 2026-11-29.",
+      "verification_completed_on": "2026-11-29"
     }
   ],
   "search_runs": [
@@ -237,6 +339,32 @@
       ],
       "discovered": 4,
       "added": 4,
+      "duplicates": 0
+    },
+    {
+      "batch_id": "2026-11-29-daily-1",
+      "searched_on": "2026-11-29",
+      "lookback_days": 7,
+      "lookback_days_target": 30,
+      "sources": [
+        {
+          "group": "research-doi",
+          "query": "Crossref filter=from-created-date:2026-11-28,until-created-date:2026-11-29,type:journal-article, six query.bibliographic sets, proceedings-article set, watchlist-ISSN sets (J01-J53); pedagogical AI agent sets on Crossref, OpenAlex and arXiv; arXiv API sets and cs.CY/cs.HC new listings (weekend, no new batch); alphaXiv; publisher pages one try each (Springer, Nature 200; ScienceDirect, MDPI 403, not bypassed)",
+          "status": "ok"
+        },
+        {
+          "group": "official-policy",
+          "query": "GOV.UK DfE/Ofqual/Ofsted Content API and AI cross-search, DfE consultations, Federal Register (ED filter, ED x AI, 'AI literacy', 11-30 issue, public inspection), MEXT, China MOE, HK info.gov.hk 11-28 and 11-29, MOE Korea (list 200 on second try; 107883-107886 embargo lifted 11-29 09:00 KST; 107904 re-read), KICE press and research board, KERIS, UNESCO newsroom, Eurydice; seven-day look-back",
+          "status": "ok"
+        },
+        {
+          "group": "taiwan-central",
+          "query": "MOE RSS, ED2700/ED2600/ED2800 RSS, K12EA news, Executive Yuan gazette open data (no new issue after 115-11-27), Executive Yuan news RSS, NSTC RSS, MODA press releases page 1",
+          "status": "ok"
+        }
+      ],
+      "discovered": 3,
+      "added": 3,
       "duplicates": 0
     }
   ],
