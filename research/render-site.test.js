@@ -320,3 +320,26 @@ test("policy rows show the Chinese title first and keep the original (manager 20
  assert.equal(row.title_zh,"教育領域人工智慧倫理原則");
  assert.equal(archiveData(records,[],[]).policy.flatMap(g=>g.rows)[0].title_zh,"");
 });
+
+test("10 月號補遺 (manager 2026-11-18, approved 2026-12-02): class A table, class B lines, item-a anchors, contents and summary",()=>{
+ const r=require("./render-site.js");
+ const END="（AI 輔助整理，未經真人逐則審稿；請參閱原文。）";
+ const it=(id,section,over={})=>({claim_id:id,section,kind:"research",source_document_type:"peer_reviewed_article",audience:"k12",ai_lit_class:"A",ai_lit_dims:["S-BAS"],source_title:"Title "+id,source_url:"https://example.org/"+id,first_disclosed_on:"2026-11-05",claim_text:"合成《Title "+id+"》。"+END,...over});
+ const claims=[it("R1","research"),it("AD2","addendum",{ai_lit_class:"B",first_disclosed_on:"2026-10-14",doi:"10.1234/ad2",title_zh:"乙"}),it("AD1","addendum",{first_disclosed_on:"2026-10-01",taiwan_sample:true})];
+ const context={weeklies:[],dailies:[],months:["2026-10","2026-11"],prev:{...r.monthlyWindow("2026-10"),through:"2026-11-03"}};
+ const page=x=>r.renderMonthlyEdition({period:"2026-11",indexed_weeklies:[],claims:x,context});
+ const html=page(claims);
+ assert.equal(r.addendumHeading("2026-11"),"10 月號補遺");assert.equal(r.addendumHeading("2027-01"),"12 月號補遺");
+ for(const s of ['<li><a href="#sec-addendum">10 月號補遺（2）</a></li>','<section id="sec-addendum"><h3>10 月號補遺</h3><p>'+r.MONTHLY_ADDENDUM_NOTE["2026-11"]+"</p>",
+  '<tr id="item-a1"><td data-col="num">補遺 1</td>','<li id="item-a2"><p>補遺 2｜研究・同儕審查論文｜2026-10-14｜中小學｜中文譯名：乙｜DOI：10.1234/ad2</p><p data-claim-id="AD2">合成《<a href="https://example.org/AD2">Title AD2</a>》。',
+  '<tr id="item-1">','研究 1、','、10 月號補遺 2 則（A 1、B 1）','非中小學研究 0／1 則','<li><a href="#item-a1">補遺 1</a>｜Title AD1</li>'])assert.ok(html.includes(s),s);
+ assert.ok(html.indexOf('id="sec-background"')<0&&html.indexOf('id="sec-reflection"')<html.indexOf('id="sec-addendum"'));
+ // Main numbering and the international contents are unchanged without addendum items.
+ const plain=page([claims[0]]);assert.ok(!plain.includes("補遺")&&plain.includes('<tr id="item-1">'));
+ // Only a period with a note may carry the section.
+ assert.throws(()=>r.renderMonthlyEdition({period:"2026-12",indexed_weeklies:[],claims:[it("AD1","addendum",{first_disclosed_on:"2026-11-03"})],context:{}}),/MONTHLY_ADDENDUM_NOTE/);
+ // The homepage card counts addendum items like other items.
+ const shell='<!-- generated:weekly-latest:start --><!-- generated:weekly-latest:end --><!-- generated:monthly-latest:start --><!-- generated:monthly-latest:end --><!-- generated:daily-latest:start --><!-- generated:daily-latest:end --><!-- generated:archive-stats:start --><!-- generated:archive-stats:end -->';
+ const card=fillHomepage(shell,[],{policy:[],journals:[],conferences:[]},[{path:"monthly/2026-11/index.html",indexed_weeklies:[],claims}]).split("monthly-latest:start -->")[1].split("<!--")[0];
+ assert.match(card,/>3 則，/);
+});

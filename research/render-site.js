@@ -271,7 +271,7 @@ const SOURCE_TYPES={peer_reviewed_article:"同儕審查論文",preprint:"預印�
 const weeklyRevisionText=d=>"本期於 "+d+' 改版，項目編號可能已調整；舊說法、新說法與原因見<a href="../../corrections/">更正與改版紀錄</a>。';
 const weeklySectioned=claims=>claims.some(c=>c&&c.weekly_section!==undefined);
 /* Items a reader counts: featured and briefs only (not overview sentences or background documents). */
-const itemCount=e=>monthlySectioned(e)?e.claims.filter(c=>["policy","research","scholars","background","tw_policy","tw_research","tw_compare"].includes(c.section)).length:weeklySectioned(e.claims)?e.claims.filter(c=>c.weekly_section==="featured"||c.weekly_section==="briefs").length:e.claims.length;
+const itemCount=e=>monthlySectioned(e)?e.claims.filter(c=>["policy","research","scholars","background","addendum","tw_policy","tw_research","tw_compare"].includes(c.section)).length:weeklySectioned(e.claims)?e.claims.filter(c=>c.weekly_section==="featured"||c.weekly_section==="briefs").length:e.claims.length;
 const periodLabel=p=>{const r=periodRange("weekly",p);return r?r.start.replace(/-/g,"/")+"—"+r.end.slice(5).replace(/-/g,"/"):p};
 /* An official speech is shown as 官方發言, not 政策 (manager 2026-10-17: 「演講，非政策」). */
 const weeklyKind=c=>c.weekly_section==="background"?["background","背景"]:c.weekly_section==="tw_compare"?["tw","對照"]:c.kind==="research"?["research","研究"]:c.source_document_type==="speech"?["policy","官方發言"]:["policy","政策"];
@@ -287,7 +287,7 @@ function weeklyNumbers(claims){
  let f=0;for(const c of claims.filter(x=>x.weekly_section==="reflection"))n.set(c.claim_id,"反思 "+(++f));
  return n;
 }
-const anchor=num=>"item-"+({"背景":"b","臺灣":"t","對照":"c","來源":"d","一覽":"l","文件":"f","補":"p","反思":"r"}[num.split(" ")[0]]||"")+num.replace(/\D/g,"");
+const anchor=num=>"item-"+({"背景":"b","臺灣":"t","對照":"c","來源":"d","一覽":"l","文件":"f","補":"p","反思":"r","補遺":"a"}[num.split(" ")[0]]||"")+num.replace(/\D/g,"");
 const link=x=>'<a href="#'+anchor(x)+'">'+x+"</a>";
 const cite=(ids,n)=>"第 "+ids.map(id=>n.get(id)).sort((a,b)=>parseInt(a)-parseInt(b)).map(link).join("、")+" 則";
 /* Taiwan note citations: international item numbers, then Taiwan rows by their own labels. */
@@ -413,6 +413,15 @@ const SITE_URL="https://jhchenmooc.github.io/k12-ai-literacy-report/";
 const MONTHLY_NOTICE="月報是當月的跨週整理，另收週報沒有收的研究與文件；逐日新訊請看每日短訊，一週精選請看週報。本月報由 AI 依原文整理，經管理者核准發布，未經真人逐則審稿。請點連結閱讀原文。";
 /* October 2026 is the transition issue: the September monthly's window ended on 9/29. */
 const MONTHLY_WINDOW_START={"2026-10":"2026-09-30"};
+/* Last issue's addendum (manager agreed 2026-11-18, implementation approved 2026-12-02): research first disclosed in the
+   previous issue's window and missed by the daily search. Only a period with a note here may carry the section, so each
+   addendum goes through code review. Period-keyed; keep permanently so an issued monthly still renders (exceptions.md). */
+const MONTHLY_ADDENDUM_NOTE={"2026-11":"每日檢索依期刊 ISSN 篩選有漏洞（10-10～10-17 全部期刊未篩、10-18 起 26 刊未篩），已於 2026-11-17 修正；本節回溯補收 10 月號期間（2026-09-30～10-31）首次公開而漏收的研究。A 類逐篇寫，B 類簡列。"};
+const MONTHLY_ADDENDUM_B_MAX=120;
+/* "10 月號補遺": named after the previous month, whose issue it completes. */
+const addendumHeading=period=>{const w=monthlyWindow(period);return w?+w.prev.slice(5)+" 月號補遺":"補遺"};
+/* Class A rows first, then class B lines; numbering follows this order. */
+const addendumItems=claims=>{const a=claims.filter(c=>c.section==="addendum");return [...a.filter(c=>c.ai_lit_class==="A"),...a.filter(c=>c.ai_lit_class!=="A")]};
 function monthlyWindow(period){
  const r=periodRange("monthly",period);if(!r)return null;
  const pad=n=>String(n).padStart(2,"0"),month=r.year+"-"+pad(r.month);
@@ -429,7 +438,9 @@ const MONTHLY_INTL=[
  ["scholars","重要學者本月新作","本刊追蹤學者在本期正式刊出、屬 AI 素養範圍的論文；每人至多 2 則、每個研究群至多 4 則。"],
  ["trends","學者觀點動向",MONTHLY_ANALYSIS_NOTE+"：本刊追蹤學者近三個月新作中反覆出現的論點；每項至少有兩個彼此無合作關係的團隊支持，其中至少一則為以中小學為對象的同儕審查研究；不代表領域共識。"],
  ["reflection",CAUTION_HEADING,REFLECT_MONTHLY_INTRO],
- ["background","背景資料","與本期項目相關、但首次公開早於本期的文件；非本月新訊。"]];
+ ["background","背景資料","與本期項目相關、但首次公開早於本期的文件；非本月新訊。"],
+ // Heading and intro come from addendumHeading and MONTHLY_ADDENDUM_NOTE for the period.
+ ["addendum","補遺",""]];
 const MONTHLY_TW=[
  ["tw_note","臺灣與國際並列重點",MONTHLY_ANALYSIS_NOTE+"：並列本期國際項目與臺灣項目的事實，不作評價或建議。"],
  ["tw_policy","臺灣本月中央文件","本期首次公開、沒有刊在每日短訊的臺灣中央機關文件；原文僅標示年月者另註明。"],
@@ -446,7 +457,7 @@ const MONTHLY_OVERVIEW_LINE_MAX=60,MONTHLY_OVERVIEW_MIN=3,MONTHLY_OVERVIEW_MAX=5
 /* Non-K-12 research (teacher education, higher education, adults) across 研究 and 重要學者本月新作 (manager 2026-10-17). */
 const monthlyNonK12Cap=n=>Math.max(2,Math.floor(n/3));
 const isNonK12=c=>!["k12","other_stakeholders"].includes(c.audience);
-const monthlyKind=c=>c.section==="background"?["background","背景"]:c.section==="tw_compare"?["tw","對照"]:c.section==="tw_research"?["tw","臺灣研究"]:c.section==="tw_policy"?["tw","臺灣政策"]:c.kind==="research"?["research","研究"]:c.source_document_type==="speech"?["policy","官方發言"]:["policy","政策"];
+const monthlyKind=c=>c.section==="addendum"?["research","補遺研究"]:c.section==="background"?["background","背景"]:c.section==="tw_compare"?["tw","對照"]:c.section==="tw_research"?["tw","臺灣研究"]:c.section==="tw_policy"?["tw","臺灣政策"]:c.kind==="research"?["research","研究"]:c.source_document_type==="speech"?["policy","官方發言"]:["policy","政策"];
 const isDay=d=>typeof d==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(d)&&Number.isFinite(Date.parse(d+"T00:00:00Z"))&&new Date(d+"T00:00:00Z").toISOString().slice(0,10)===d;
 /* Item numbers: 1..n across policy, research and scholars; other rows carry their section label. */
 function monthlyNumbers(claims,listing){
@@ -455,6 +466,7 @@ function monthlyNumbers(claims,listing){
  label(claims.filter(x=>x.section==="trends"&&x.assertion_type!=="editorial_analysis"),"來源 ");
  label(claims.filter(x=>x.section==="reflection"),"反思 ");
  label(claims.filter(x=>x.section==="background"),"背景 ");
+ label(addendumItems(claims),"補遺 ");
  label(claims.filter(x=>x.section==="tw_policy"),"文件 ");
  label(claims.filter(x=>x.section==="tw_research"),"臺灣 ");
  label(claims.filter(x=>x.section==="tw_compare"),"對照 ");
@@ -519,6 +531,11 @@ function monthlyListing(e,w){
 function listingItem(x,n){
  return '<li id="'+anchor(n.get(x.c.claim_id))+'">'+esc(n.get(x.c.claim_id))+"｜"+esc(x.kind)+"｜"+esc(x.c.first_disclosed_on)+"｜"+esc(itemTitle(x.c))+(typeof x.c.tracked_scholar==="string"&&x.c.tracked_scholar.trim()?"｜追蹤學者":"")+x.links.map(l=>'｜<a href="'+esc(l.href)+'">'+esc(l.label)+"</a>").join("")+'｜<a href="'+esc(x.c.source_url)+'">原文</a></li>';
 }
+/* Class B addendum item: one line built from its fields, then the item text (which links the original). */
+function addendumLine(c,n){
+ const num=n.get(c.claim_id),zh=typeof c.title_zh==="string"&&c.title_zh.trim()?c.title_zh.trim():"";
+ return '<li id="'+anchor(num)+'"><p>'+esc(num)+"｜研究・"+(SOURCE_TYPES[c.source_document_type]||"其他")+"｜"+esc(c.first_disclosed_on||"未知")+"｜"+esc(MONTHLY_AUDIENCE[c.audience]||"未標示")+(zh?"｜中文譯名："+esc(zh):"")+(typeof c.doi==="string"&&c.doi?"｜DOI："+esc(c.doi):"")+'</p><p data-claim-id="'+esc(c.claim_id)+'">'+claimBody(c)+"</p></li>";
+}
 function monthlySummary(e,claims,listing,w){
  const ctx=e.context||{},inWin=d=>d>=w.start&&d<=w.end,dims=c=>Array.isArray(c.ai_lit_dims)?c.ai_lit_dims:[];
  const cnt=k=>claims.filter(c=>c.section===k).length,weeklyItems=listing.groups.filter(g=>g.weekly).reduce((a,g)=>a+g.items.length,0),dailyOnly=listing.all.length-listing.tw.length-weeklyItems;
@@ -526,6 +543,7 @@ function monthlySummary(e,claims,listing,w){
  const research=claims.filter(c=>c.section==="research"||c.section==="scholars"),non=research.filter(isNonK12).length;
  const aud=Object.entries(MONTHLY_AUDIENCE).map(([k,v])=>[v,items.filter(c=>c.audience===k).length]).filter(([,x])=>x).map(([v,x])=>v+" "+x).join("、");
  return "本期（"+w.start+" 至 "+w.end+"）已刊於週報或每日短訊的國際項目 "+(listing.all.length-listing.tw.length)+" 則（週報 "+(ctx.weeklies||[]).length+" 期 "+weeklyItems+" 則、未收入週報的每日短訊 "+dailyOnly+" 則）、臺灣 "+listing.tw.length+" 則。本月報另收：政策與官方文件 "+cnt("policy")+"、研究 "+cnt("research")+"、重要學者本月新作 "+cnt("scholars")+"、背景資料 "+cnt("background")+(String(e.period)>=REFLECT_MONTHLY_FROM?"、國外反思選讀 "+cnt("reflection"):"")+
+  (cnt("addendum")?"、"+addendumHeading(e.period)+" "+cnt("addendum")+" 則（A "+claims.filter(c=>c.section==="addendum"&&c.ai_lit_class==="A").length+"、B "+claims.filter(c=>c.section==="addendum"&&c.ai_lit_class!=="A").length+"）":"")+
   "；對應學生 AI 素養面向者 "+items.filter(c=>dims(c).some(d=>d.startsWith("S-"))).length+" 則、教師面向者 "+items.filter(c=>dims(c).some(d=>d.startsWith("T-"))).length+" 則"+(aud?"；對象："+aud:"")+
   policyCountries([...claims.filter(c=>c.section==="policy"),...listing.groups.flatMap(g=>g.items).map(x=>x.c)])+"；非中小學研究 "+non+"／"+research.length+" 則（研究與重要學者本月新作合計；來自本刊追蹤學者清單與檢索紀錄，非系統蒐集）；"+(cnt("tw_policy")?"臺灣本月中央文件 "+cnt("tw_policy")+" 則、":"")+"臺灣研究"+(e.taiwan_journals_not_searched===true?"本期未查":" "+cnt("tw_research")+" 則")+(cnt("tw_compare")?"、對應的臺灣中央文件 "+cnt("tw_compare")+" 列":"")+"。";
 }
@@ -545,6 +563,13 @@ function monthlyMainSectioned(e){
   const items=of(key);
   if(key==="tw_listing"){toc.push([key,heading,listing.tw.length]);return sec(key,heading,intro,listing.tw.length?"<ul>"+listing.tw.map(x=>listingItem(x,n)).join("")+"</ul>":"<p>"+WEEKLY_EMPTY+"</p>")}
   if(!items.length&&MONTHLY_OPTIONAL.has(key))return "";
+  if(key==="addendum"){
+   if(!items.length)return "";
+   const note=MONTHLY_ADDENDUM_NOTE[e.period];if(!note)throw new Error("addendum items need MONTHLY_ADDENDUM_NOTE for "+e.period);
+   const h=addendumHeading(e.period),list=addendumItems(claims),a=list.filter(c=>c.ai_lit_class==="A"),b=list.filter(c=>c.ai_lit_class!=="A");
+   toc.push([key,h,items.length]);
+   return sec(key,h,esc(note),(a.length?"<h4>A 類（AI 素養核心，逐篇）</h4>"+monthlyTable(a,n,w):"")+(b.length?"<h4>B 類（相關研究，簡列）</h4><ul>"+b.map(c=>addendumLine(c,n)).join("")+"</ul>":""));
+  }
   if(key==="reflection"){if(String(e.period)<REFLECT_MONTHLY_FROM)return "";if(reflectMonthlyMax(e.period)>REFLECT_MONTHLY_MAX)intro+="本號另補上月回溯，至多 "+reflectMonthlyMax(e.period)+" 則。";toc.push([key,heading,items.length]);return sec(key,heading+CAUTION_SUB,intro,items.length?"<ul>"+items.map(c=>reflectionItem(c,n)).join("")+"</ul>":"<p>本期未見符合條件的項目。</p>")}
   toc.push([key,heading,["overview_line","overview","tw_note"].includes(key)?null:key==="trends"?items.filter(c=>c.assertion_type==="editorial_analysis").length:items.length]);
   let body;
@@ -833,4 +858,4 @@ function main(){
  console.log(write?"site pages written":"site pages consistent",Object.keys(files).length);
 }
 if(require.main===module)try{main()}catch(e){console.error(e.message);process.exitCode=1}
-module.exports={reflectMonthlyMax,REFLECT_TYPES,REFLECT_WEEKLY_MAX,REFLECT_MONTHLY_MAX,REFLECT_MONTHLY_FROM,reflectionText,CAUTION_FROM_PERIOD,COUNTRY,renderCorrections,dailyBacklinks,dailyRevisionText,AI_ITEM_NOTE,ANALYSIS_LABEL,monthlySectioned,monthlyContext,monthlyWindow,monthlyNumbers,monthlyListing,monthlyNonK12Cap,MONTHLY_KEYS,MONTHLY_OVERVIEW_LINE_MAX,MONTHLY_OVERVIEW_MIN,MONTHLY_OVERVIEW_MAX,MONTHLY_BACKGROUND_MAX,MONTHLY_TW_NOTE_MAX,MONTHLY_TW_COMPARE_MAX,MONTHLY_ANALYSIS_NOTE,DAILY_REGION_FROM,dailyBackfillText,TW_FROM_PERIOD,TW_SECTIONS,WEEKLY_TW_NOTE_MAX,WEEKLY_TW_COMPARE_MAX,dailySectioned,WEEKLY_OVERVIEW_MAX,WEEKLY_BACKGROUND_MAX,weeklyNav,dailyKind,WEEKLY_SECTIONS,WEEKLY_FEATURED_MAX,weeklyRevisionText,weeklySectioned,build,archiveData,claimParagraph,renderDailyEdition,renderWeeklyEdition,renderMonthlyEdition,periodRange,MONTHLY_SECTIONS,MONTHLY_FIXED,fillHomepage,dailyTags,esc};
+module.exports={MONTHLY_ADDENDUM_NOTE,MONTHLY_ADDENDUM_B_MAX,addendumHeading,reflectMonthlyMax,REFLECT_TYPES,REFLECT_WEEKLY_MAX,REFLECT_MONTHLY_MAX,REFLECT_MONTHLY_FROM,reflectionText,CAUTION_FROM_PERIOD,COUNTRY,renderCorrections,dailyBacklinks,dailyRevisionText,AI_ITEM_NOTE,ANALYSIS_LABEL,monthlySectioned,monthlyContext,monthlyWindow,monthlyNumbers,monthlyListing,monthlyNonK12Cap,MONTHLY_KEYS,MONTHLY_OVERVIEW_LINE_MAX,MONTHLY_OVERVIEW_MIN,MONTHLY_OVERVIEW_MAX,MONTHLY_BACKGROUND_MAX,MONTHLY_TW_NOTE_MAX,MONTHLY_TW_COMPARE_MAX,MONTHLY_ANALYSIS_NOTE,DAILY_REGION_FROM,dailyBackfillText,TW_FROM_PERIOD,TW_SECTIONS,WEEKLY_TW_NOTE_MAX,WEEKLY_TW_COMPARE_MAX,dailySectioned,WEEKLY_OVERVIEW_MAX,WEEKLY_BACKGROUND_MAX,weeklyNav,dailyKind,WEEKLY_SECTIONS,WEEKLY_FEATURED_MAX,weeklyRevisionText,weeklySectioned,build,archiveData,claimParagraph,renderDailyEdition,renderWeeklyEdition,renderMonthlyEdition,periodRange,MONTHLY_SECTIONS,MONTHLY_FIXED,fillHomepage,dailyTags,esc};
