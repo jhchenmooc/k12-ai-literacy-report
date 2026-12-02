@@ -201,5 +201,55 @@
    "不同群科教師也藉由交流教學情境與課程需求，激盪AI融入專業教學的新想法，拓展跨領域應用的可能，讓研習成果進一步轉化為課堂教學實踐。"
   ],
   "attributed_summary": "教育部國教署持續補助高級中等學校專業群科教師赴公民營機構研習或研究，課程涵蓋人工智慧、淨零永續及產業新科技等類別；臺中高工電機與電子群科中心與業者合辦「人工智慧於單晶片微處理機之應用」研習，共 30 位電機與電子群、機械群等教師參與，以實機操作與專題實作引導教師完成 AI 影像辨識、感測資料蒐集及模型應用；另有研習讓跨群科教師激盪 AI 融入專業教學的想法。"
+ },
+ {
+  "claim_id": "D20261202-05",
+  "candidate_id": "W2026-11-27-A19",
+  "kind": "research",
+  "claim_text": "來源機構：Interactive Learning Environments（Taylor & Francis）；資料標題：The effects of an AI-integrated, technology-rich 5E instructional model on middle school students’ academic achievement, self-efficacy, and motivation；來源刊登日：2026-12-01。作者摘要報告：研究探討 AI 融入、科技豐富的 5E 教學模式對國中生學業成就、科學學習自我效能與動機的影響；採解釋性循序混合方法設計，68 名國中生分屬兩個完整班級，兩班隨機分派為接受 AI 支援 5E 教學的實驗組（35 人）或依教科書課程教學的對照組（33 人）；以共變數分析控制前測，並訪談 12 名學生與授課教師。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+  "claim_class": "descriptive",
+  "risk_tier": "medium",
+  "level": "V2",
+  "daily_fact_kind": "research_abstract_attributed_summary",
+  "source_document_type": "peer_reviewed_article",
+  "source_title": "The effects of an AI-integrated, technology-rich 5E instructional model on middle school students’ academic achievement, self-efficacy, and motivation",
+  "title_zh": "AI 融入、科技豐富的 5E 教學模式對國中生學業成就、自我效能與動機的影響",
+  "source_organization": "Interactive Learning Environments（Taylor & Francis）",
+  "source_url": "https://doi.org/10.1080/10494820.2026.2765313",
+  "evidence_source_url": "https://doi.org/10.1080/10494820.2026.2765313",
+  "source_locator": "出版社文章頁截圖（管理者 2026-12-02 提供）：Published online: 01 Dec 2026；摘要歸屬：Abstract 第 1、2、3 句",
+  "source_type": "research_publication",
+  "checked_at": "2026-12-02",
+  "publication_date": "2026-12-01",
+  "first_disclosed_on": "2026-12-01",
+  "evidence_path": "publication/sources/d2026-12-02-a05-ile.txt",
+  "evidence_sha256": "f5b0c26d03d95df803369119328db4028da50a8e57d6f1b8b67c698d7a471f83",
+  "original_excerpt": "This study investigates the effects of an artificial intelligence (AI)-integrated, technology-rich 5E instructional model on middle school students’ academic achievement, science learning self-efficacy, and motivation. … Utilizing an explanatory sequential mixed-methods design, the study involved 68 middle school students across two intact classes randomly assigned to either an experimental group (n = 35) receiving AI-supported 5E instruction or a control group (n = 33) following textbook-based curriculum teaching. … Quantitative outcomes were evaluated using Analysis of Covariance (ANCOVA) controlling baseline scores, complemented by qualitative semi-structured interviews with 12 students and the implementing teacher.",
+  "interpretation_note": "轉述作者摘要的研究目的、設計、樣本與分組、分析方法；組間比較結果與質性發現屬介入成效，不寫入。",
+  "scope_limitation": "同儕審查期刊論文（Interactive Learning Environments，監測清單 J40）；68 名國中生、兩個完整班級隨機分派為實驗組與對照組的解釋性循序混合方法研究（含訪談）；摘要未寫國別；介入成效不寫入。",
+  "assertion_type": "direct_statement",
+  "translation_reviewed": true,
+  "source_checked": true,
+  "scope_checked": true,
+  "outcome_checked": false,
+  "independent_review": false,
+  "conflict_unresolved": false,
+  "contradiction_type": "none",
+  "ai_crosscheck_status": "concordant",
+  "ai_crosscheck_passes": 2,
+  "decision": "publish",
+  "ai_crosscheck_record": "監測清單 J40；第一輪 2026-12-02 子代理以 Crossref 監測期刊 ISSN 查詢列出（T&F 403、Crossref 無摘要，列瀏覽器清單）；管理者 2026-12-02 提供文章頁截圖，本 session 逐字轉錄摘要第 1、2、3 句撰寫中文摘要與中文譯名，組間結果不寫入；第二輪 2026-12-02 由隔離子代理逐句對照截圖，判定需修改，依建議摘要改為「兩班隨機分派」、範圍說明改為解釋性循序混合方法研究，修正後一致。同一模型，非獨立審閱。",
+  "ai_lit_class": "B",
+  "ai_lit_dims": [
+   "S-LRN"
+  ],
+  "ai_lit_note": "國中生在 AI 融入的 5E 科學教學中使用 AI 支援學習，研究重點為工具的教學成效，屬 AI 賦能學習（B），對應 S-LRN「應用AI工具強化領域學習」",
+  "audience": "k12",
+  "summary_evidence_spans": [
+   "This study investigates the effects of an artificial intelligence (AI)-integrated, technology-rich 5E instructional model on middle school students’ academic achievement, science learning self-efficacy, and motivation.",
+   "Utilizing an explanatory sequential mixed-methods design, the study involved 68 middle school students across two intact classes randomly assigned to either an experimental group (n = 35) receiving AI-supported 5E instruction or a control group (n = 33) following textbook-based curriculum teaching.",
+   "Quantitative outcomes were evaluated using Analysis of Covariance (ANCOVA) controlling baseline scores, complemented by qualitative semi-structured interviews with 12 students and the implementing teacher."
+  ],
+  "attributed_summary": "研究探討 AI 融入、科技豐富的 5E 教學模式對國中生學業成就、科學學習自我效能與動機的影響；採解釋性循序混合方法設計，68 名國中生分屬兩個完整班級，兩班隨機分派為接受 AI 支援 5E 教學的實驗組（35 人）或依教科書課程教學的對照組（33 人）；以共變數分析控制前測，並訪談 12 名學生與授課教師。"
  }
 ]

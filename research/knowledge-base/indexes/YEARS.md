@@ -1955,6 +1955,7 @@
 | KB-2026-0644 — [From Motivation to AI Ethical Literacy in Elementary Science Education: A Moderated Mediation Analysis of Critical Thinking and Cognitive Load](https://doi.org/10.1007/s10956-026-10376-8) | journal_article | 2026-12-01 | bibliographic_checked |
 | KB-2026-0645 — [What Comes Next? Teens Learning About and Designing Markov Chains Through Unplugged AI Activities](https://arxiv.org/abs/2611.41631) | preprint | 2026-11-30 | bibliographic_checked |
 | KB-2026-0646 — [115年度高級中等學校專業群科教師赴公民營機構研習 促進技職教育與產業接軌](https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=3CD4531E53B1E22D) | government_announcement | 2026-12-01 | bibliographic_checked |
+| KB-2026-0647 — [The effects of an AI-integrated, technology-rich 5E instructional model on middle school students’ academic achievement, self-efficacy, and motivation](https://doi.org/10.1080/10494820.2026.2765313) | journal_article | 2026-12-01 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown

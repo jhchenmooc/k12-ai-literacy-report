@@ -126,3 +126,28 @@
 | 4 | https://doi.org/10.1016/j.caeai.2026.100700 （J02；11-30 列） | ScienceDirect 文章頁 Available online 日期與摘要截圖 | 依頁面日期起算 7 天 |
 | 5 | https://doi.org/10.3390/educsci16122028 （J47；11-27 列） | MDPI 文章頁方法節截圖（職前與在職教師比例） | 12-03 |
 | 6 | 11-26 週四政策列表掃描與臺灣期刊清單（見 2026-11-26-daily-check） | 各站 11-19 後新項目、臺灣期刊相關篇目 | 政策 12-03；期刊今天 12-02 |
+
+## 補登與補齊（2026-12-02，管理者提供全文與截圖）
+
+管理者 2026-12-02 提供 4 份 PDF 與 1 張文章頁截圖，已存入私人 repo（from-editor-session/daily-pdfs/，FULLTEXT-INDEX 已登記）。
+
+- **補登 D20261202-05：** Interactive Learning Environments `10.1080/10494820.2026.2765313`（J40）。
+  - 來源：文章頁截圖，Published online: 01 Dec 2026。
+  - 研究內容：68 名國中生、兩班隨機分派為實驗組與對照組的 AI 融入 5E 科學教學研究。
+  - 摘要只寫設計，組間結果不寫入。
+  - 判定：B（S-LRN）。
+  - 知識庫 KB-2026-0647（候選 W2026-11-27-A19）。
+  - 本期加 revised_on，corrections 加一筆。
+- **補齊 D20261128-03：** BJET `10.1111/bjet.70103`。
+  - 依出版者 PDF，由書目型改為作者摘要歸屬型（摘要第 3～5 句）；介入結果不寫入。
+  - 首發日仍依 Crossref published-online（2026-11-26），PDF 本身無上線日。
+  - 11-28 期加 revised_on，corrections 加一筆。
+- **不發：** Education Sciences `10.3390/educsci16122028`。PDF 方法節為職前 207 人、在職 112 人，在職未過半，依混合樣本看多數規則不發。
+- **仍暫緩：** Computers and Education: AI 100700（Accepted 11-27）與 Computers and Education Open 100437（Accepted 11-30）。
+  - 兩份都是 Journal Pre-proof，PDF 無上線日，Crossref 只有 published-print 年月，首發日無法確定。
+  - 需要 ScienceDirect 文章頁的 Available online 日期。
+- **第二輪：**
+  - BJET：通過，「增長」改為「前後測變化」。
+  - ILE：需修改，「兩班隨機分派」、範圍說明改為解釋性循序混合方法研究，已修正。
+  - 同一模型，非獨立審閱。
+- **管理者決定（2026-12-02 回覆「依照建議」）：** Discover Education 02503（瑞典幼教教師）不發，轉月報背景。
