@@ -1960,6 +1960,8 @@
 | KB-2026-0649 — [Integrating an AI robot into a Chinese language classroom: A mixed-methods study](https://doi.org/10.1007/s44436-026-00049-z) | journal_article | 2026-11-26 | bibliographic_checked |
 | KB-2026-0650 — [School leaders' artificial intelligence self-efficacy: implications for workload and well-being](https://doi.org/10.1108/jea-03-2026-0137) | journal_article | 2026-11-27 | bibliographic_checked |
 | KB-2026-0651 — [How much selection would be enough? bounding the learning claim of El Salvador’s artificial intelligence tutoring pilot](https://doi.org/10.3389/feduc.2026.1993600) | journal_article | 2026-11-26 | bibliographic_checked |
+| KB-2026-0652 — [Cognitive engagement of early childhood learners with AI avatars as learning companions in the metaverse: an ICAP-Based analysis](https://doi.org/10.1080/10494820.2026.2755543) | journal_article | 2026-11-24 | bibliographic_checked |
+| KB-2026-0653 — [Balancing scaffolding and agency: how AI story suggestions shape children’s writing processes and narrative development](https://doi.org/10.1080/10508406.2026.2750127) | journal_article | 2026-11-23 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown
