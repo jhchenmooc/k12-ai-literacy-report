@@ -1951,6 +1951,10 @@
 | KB-2026-0640 — [Auditable Machine: AI Auditing for Pre-teens](https://arxiv.org/abs/2611.36017) | preprint | 2026-11-26 | bibliographic_checked |
 | KB-2026-0641 — [Education for all: a national curriculum with ambition for every child](https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child) | government_announcement | 2026-11-30 | bibliographic_checked |
 | KB-2026-0642 — [教育部办公厅关于印发《中小学生人工智能素养框架（2026年版）》的通知](https://www.moe.gov.cn/srcsite/A06/jcys_jyzb/202611/t20261126_1459657.html) | government_announcement | 2026-11-27 | bibliographic_checked |
+| KB-2026-0643 — [Developing responsible GenAI use through authentic tasks: middle school girls' role-based prompting in cybersecurity video creation](https://doi.org/10.1007/s11423-026-10754-4) | journal_article | 2026-12-01 | bibliographic_checked |
+| KB-2026-0644 — [From Motivation to AI Ethical Literacy in Elementary Science Education: A Moderated Mediation Analysis of Critical Thinking and Cognitive Load](https://doi.org/10.1007/s10956-026-10376-8) | journal_article | 2026-12-01 | bibliographic_checked |
+| KB-2026-0645 — [What Comes Next? Teens Learning About and Designing Markov Chains Through Unplugged AI Activities](https://arxiv.org/abs/2611.41631) | preprint | 2026-11-30 | bibliographic_checked |
+| KB-2026-0646 — [115年度高級中等學校專業群科教師赴公民營機構研習 促進技職教育與產業接軌](https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=3CD4531E53B1E22D) | government_announcement | 2026-12-01 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown

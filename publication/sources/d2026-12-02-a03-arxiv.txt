@@ -1,0 +1,4 @@
+arXiv | 2026-11-30 | What Comes Next? Teens Learning About and Designing Markov Chains Through Unplugged AI Activities | https://arxiv.org/abs/2611.41631 | arXiv abs page (read 2026-12-02); preprint, not peer reviewed; comments: Accepted to EAAI 2027
+Submission history: [v1] Mon, 30 Nov 2026 17:00:09 UTC (3,765 KB); authors Daniel J. Noh, Luis Morales-Navarro, Yasmin B. Kafai; subject cs.HC
+Abstract excerpt (abstract sentences 3 and 5, from the arXiv abs page; joined by " … "):
+Building on traditions of developing unplugged activities for computing education, we present a collection of five unplugged activities that introduce teens to Markov chains as a simplified entry point for reasoning how generative language models produce text. … In this experience report, we present examples of student work and reflections from a pilot workshop with 19 consenting teenagers (ages 14-15) who completed these activities before building their own generative language models.
