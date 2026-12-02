@@ -123,29 +123,29 @@
       "source_title": "Cautious or dependent? The relationship between DHH students' GenAI use behaviours and digital literacy development",
       "source_organization": "British Journal of Educational Technology（Wiley）",
       "source_publication_date": "2026-11-26",
-      "source_locator": "首發日依 Crossref published-online（出版社頁讀取失敗：Wiley 回 403）：2026-11-26；Crossref 摘要第 4 句（出版者存入，未讀出版社頁）",
+      "source_locator": "首發日依 Crossref published-online（出版社頁讀取失敗：Wiley 回 403）：2026-11-26；摘要歸屬：摘要第 3、4、5 句（以管理者 2026-12-02 提供之出版者 PDF 第 1 頁核對）",
       "discovered_on": "2026-11-28",
       "discovery_batch_id": "2026-11-28-daily-1",
       "first_disclosed_on": "2026-11-26",
       "source_updates": [],
-      "original_excerpt": "Twenty‐four hearing‐impaired students from a special needs secondary school participated in a single‐group quasi‐experimental study.",
+      "original_excerpt": "This study investigated the relationship between GenAI use behaviours and digital literacy gains among hearing‐impaired students following a four‐week blended learning intervention combining video‐based self‐directed learning and structured GenAI‐supported tasks. … Twenty‐four hearing‐impaired students from a special needs secondary school participated in a single‐group quasi‐experimental study. … Digital literacy and metacognitive awareness were assessed before the intervention, while post‐intervention measures examined digital literacy gains and AI use behaviours.",
       "source_checked": true,
-      "claim_text": "來源機構：British Journal of Educational Technology（Wiley）；資料標題：Cautious or dependent? The relationship between DHH students' GenAI use behaviours and digital literacy development；來源刊登日：2026-11-26。",
-      "claim_class": "bibliographic",
-      "risk_tier": "low",
-      "scope_limitation": "同儕審查期刊論文（British Journal of Educational Technology，監測清單 J04）；Crossref 摘要所述為一所特殊需求中學 24 名聽障學生的單組準實驗（四週混成學習加生成式 AI 支援任務）；作者單位為東北師範大學與聊城特殊教育學校，摘要未寫國別；介入成效不寫入，本則只為書目事實。",
+      "claim_text": "來源機構：British Journal of Educational Technology（Wiley）；資料標題：Cautious or dependent? The relationship between DHH students' GenAI use behaviours and digital literacy development；來源刊登日：2026-11-26。作者摘要報告：研究探討聽障學生的生成式 AI 使用行為與數位素養前後測變化之關係，介入為四週混成學習，結合影片自主學習與結構化的生成式 AI 支援任務；一所特殊需求中學的 24 名聽障學生參與單組準實驗；介入前評估數位素養與後設認知覺察，介入後測量數位素養變化與 AI 使用行為。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "同儕審查期刊論文（British Journal of Educational Technology，監測清單 J04）；中國一所特殊需求中學 24 名聽障學生的單組準實驗（方法節載明在中國），無對照組、小樣本；介入成效不寫入。",
       "translation_reviewed": true,
       "conflict_unresolved": false,
       "decision": "publish",
       "ai_crosscheck_status": "concordant",
       "ai_crosscheck_passes": 2,
-      "ai_crosscheck_record": "監測清單 J04；第一輪 2026-11-28 子代理以 Crossref 監測期刊 ISSN 查詢列出（Crossref 紀錄 11-27 04:58Z 建立，晚於前一日查詢；Wiley 403，未繞過）；本 session 讀 Crossref 紀錄（published-online 2026-11-26）並取出版者存入的摘要第 4 句；第二輪 2026-11-28 由隔離子代理對照 Crossref 紀錄，判定通過。只發書目。同一模型，非獨立審閱。",
+      "ai_crosscheck_record": "監測清單 J04；第一輪 2026-11-28 子代理以 Crossref 監測期刊 ISSN 查詢列出（Crossref 紀錄 11-27 04:58Z 建立，晚於前一日查詢；Wiley 403，未繞過）；本 session 讀 Crossref 紀錄（published-online 2026-11-26）並取出版者存入的摘要第 4 句；第二輪 2026-11-28 由隔離子代理對照 Crossref 紀錄，判定通過。只發書目。補齊 2026-12-02：管理者提供出版者 PDF，本 session 擇摘要第 3、4、5 句改寫為作者摘要歸屬型；第二輪 2026-12-02 由隔離子代理逐句對照出版者 PDF 與 Crossref 紀錄，判定通過，依建議「增長」改為「前後測變化」。同一模型，非獨立審閱。",
       "ai_lit_class": "A",
       "ai_lit_dims": [
         "S-ETH",
         "S-LRN"
       ],
-      "ai_lit_note": "聽障中學生使用生成式 AI 時是否批判評估 AI 產出及其使用型態，依範圍準則「學生使用 AI 時的查證或依賴行為」屬 AI 素養（A；依篇名與 Crossref 摘要判讀），對應 S-ETH「具備對AI的批判思考」、S-LRN「應用AI工具強化領域學習」",
+      "ai_lit_note": "聽障中學生使用生成式 AI 時是否批判評估 AI 產出及其使用型態，依範圍準則「學生使用 AI 時的查證或依賴行為」屬 AI 素養（A），對應 S-ETH「具備對AI的批判思考」、S-LRN「應用AI工具強化領域學習」",
       "audience": "k12",
       "doi": "10.1111/bjet.70103",
       "screening_note": "Verified 2026-11-28 for daily brief 2026-11-28.",
@@ -629,6 +629,40 @@
       "audience": "k12",
       "screening_note": "Verified 2026-12-02 for daily brief 2026-12-02.",
       "verification_completed_on": "2026-12-02"
+    },
+    {
+      "candidate_id": "W2026-11-27-A19",
+      "category": "research",
+      "source_url": "https://doi.org/10.1080/10494820.2026.2765313",
+      "source_title": "The effects of an AI-integrated, technology-rich 5E instructional model on middle school students’ academic achievement, self-efficacy, and motivation",
+      "source_organization": "Interactive Learning Environments（Taylor & Francis）",
+      "source_publication_date": "2026-12-01",
+      "source_locator": "出版社文章頁截圖（管理者 2026-12-02 提供）：Published online: 01 Dec 2026；摘要歸屬：Abstract 第 1、2、3 句",
+      "discovered_on": "2026-12-02",
+      "discovery_batch_id": "2026-12-02-daily-r1",
+      "first_disclosed_on": "2026-12-01",
+      "source_updates": [],
+      "original_excerpt": "This study investigates the effects of an artificial intelligence (AI)-integrated, technology-rich 5E instructional model on middle school students’ academic achievement, science learning self-efficacy, and motivation. … Utilizing an explanatory sequential mixed-methods design, the study involved 68 middle school students across two intact classes randomly assigned to either an experimental group (n = 35) receiving AI-supported 5E instruction or a control group (n = 33) following textbook-based curriculum teaching. … Quantitative outcomes were evaluated using Analysis of Covariance (ANCOVA) controlling baseline scores, complemented by qualitative semi-structured interviews with 12 students and the implementing teacher.",
+      "source_checked": true,
+      "claim_text": "來源機構：Interactive Learning Environments（Taylor & Francis）；資料標題：The effects of an AI-integrated, technology-rich 5E instructional model on middle school students’ academic achievement, self-efficacy, and motivation；來源刊登日：2026-12-01。作者摘要報告：研究探討 AI 融入、科技豐富的 5E 教學模式對國中生學業成就、科學學習自我效能與動機的影響；採解釋性循序混合方法設計，68 名國中生分屬兩個完整班級，兩班隨機分派為接受 AI 支援 5E 教學的實驗組（35 人）或依教科書課程教學的對照組（33 人）；以共變數分析控制前測，並訪談 12 名學生與授課教師。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "同儕審查期刊論文（Interactive Learning Environments，監測清單 J40）；68 名國中生、兩個完整班級隨機分派為實驗組與對照組的解釋性循序混合方法研究（含訪談）；摘要未寫國別；介入成效不寫入。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "監測清單 J40；第一輪 2026-12-02 子代理以 Crossref 監測期刊 ISSN 查詢列出（T&F 403、Crossref 無摘要，列瀏覽器清單）；管理者 2026-12-02 提供文章頁截圖，本 session 逐字轉錄摘要第 1、2、3 句撰寫中文摘要與中文譯名，組間結果不寫入；第二輪 2026-12-02 由隔離子代理逐句對照截圖，判定需修改，依建議摘要改為「兩班隨機分派」、範圍說明改為解釋性循序混合方法研究，修正後一致。同一模型，非獨立審閱。",
+      "ai_lit_class": "B",
+      "ai_lit_dims": [
+        "S-LRN"
+      ],
+      "ai_lit_note": "國中生在 AI 融入的 5E 科學教學中使用 AI 支援學習，研究重點為工具的教學成效，屬 AI 賦能學習（B），對應 S-LRN「應用AI工具強化領域學習」",
+      "audience": "k12",
+      "doi": "10.1080/10494820.2026.2765313",
+      "screening_note": "Verified 2026-12-02 for daily brief 2026-12-02 (supplement).",
+      "verification_completed_on": "2026-12-02"
     }
   ],
   "search_runs": [
@@ -760,6 +794,22 @@
       ],
       "discovered": 4,
       "added": 4,
+      "duplicates": 0
+    },
+    {
+      "batch_id": "2026-12-02-daily-r1",
+      "searched_on": "2026-12-02",
+      "lookback_days": 7,
+      "lookback_days_target": 30,
+      "sources": [
+        {
+          "group": "manager-supplied",
+          "query": "Publisher article page screenshot supplied by the manager 2026-12-02 (Interactive Learning Environments 10.1080/10494820.2026.2765313); publisher PDF supplied for BJET 10.1111/bjet.70103 (upgrade of D20261128-03)",
+          "status": "ok"
+        }
+      ],
+      "discovered": 1,
+      "added": 1,
       "duplicates": 0
     }
   ],
