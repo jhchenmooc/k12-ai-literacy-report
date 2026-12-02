@@ -269,3 +269,29 @@ RS1：
 3. 證據快照與兩輪對照：其他短訊、上期補登沿用每日短訊；精選另由子代理讀全文撰稿、隔離子代理第二輪對照全文；臺灣對照 TC1 須新建快照（第五點）、TC2 可沿用每日快照或新建；反思標記與另選錄摘錄已以程式確認逐字、長度（R1 70 字元 ≤120；RS1 166 字元 ≤300），譯文與語氣對照表由第二輪定稿。
 4. 與候選池判定一致（W2026-11-20-A01～A18 全為 publish，A01～A04 已收入上期，A07 列上期補登，其餘 13 則加上 W2026-11-27-A01、A04、A12 共 16 則屬本期）；與 10 月號月報及 11 月號補遺清單不重複（已程式比對）。
 5. 政策項目都有 `source_country`（DK、KR）；非中文標題都有 `title_zh`。外國機構冠國名（丹麥教育部、韓國教育部、韓國科學創意財團），不寫單獨的「教育部」；臺灣項目寫「教育部」。
+
+## 十三、管理者確認與定稿（2026-12-02「照建議」）
+
+- **定案**：精選 W1 D20261126-03（丹麥 UVM 國民教育生成式 AI 國家指引）、W2 D20261121-01（韓國教育部與韓國科學創意財團在 MS、Google、AWS 據點辦理的教師 AI 研習）、W3 D20261126-02（Discover Education，克羅埃西亞 1,394 名中學生）、W4 D20261122-03（TTE，臺灣 8 名語文教師，加 `taiwan_sample: true`，對象依每日短訊標 other_stakeholders）、W5 D20261126-05（DISER，中國十年級 45 人，介入研究，不寫效果量）。五則全文都讀得到，未啟用備案。其他短訊照草稿 11 則，另依合併前同步加 2 則（見下）；上期補登 1 則（D20261121-03）；臺灣本週動態 0 則。反思標記 R1（W1，policy_change、tighten）；另選錄 RS1（Education International 11-20 聲明）。臺灣對照 TC1（注意事項 2.1 學生版第五點）對 W1、TC2（教育部 11-18 AI 教學實踐計畫期中成果發表會新聞頁）對 W2。不列：MEXT 大臣記者會、新加坡致詞、法國 EDU-EDIC、AFT／UFT／Anthropic。
+- **全文來源**（全部 2026-12-02 讀取；全文未複製到公開 repo，快照只放摘錄）：
+  - W1：UVM 新聞頁（HTTP 200，頁面日期 25.11.2026，未見更新日期）與所連結的指引 PDF（14 頁，SHA-256 67f3f161…9ce06ce，HTTP Last-Modified 2026-11-24，PDF 建立日 2026-11-21）。新聞頁所附 Faktaark 檔名前綴現為 261130（草稿時同），頁面本身未標更新；Faktaark 與 Vidensnotat 未讀入。
+  - W2：韓國教育部보도자료頁（HTTP 200，數次 connection reset 後成功；頁面只列標題與附件）與附件新聞稿 hwpx（SHA-256 beaed29f…727d0f2，印「배포 2026. 11. 20.(금) 08:00」），自 hwpx 段落與表格儲存格抽字。
+  - W3：Springer 開放取用 PDF（30 頁，SHA-256 8c265825…db202e）與文章頁（Published 25 November 2026）。
+  - W4：私人 repo origin/main `from-editor-session/daily-pdfs/KB-2026-0620__tate-2026-105913.pdf`（以 `git show` 讀到 scratchpad，未切換分支；14 頁，SHA-256 b15fdefe…1e75ca）。
+  - W5：Springer 開放取用 PDF（20 頁，SHA-256 46419128…9da04af）與文章頁（Published 24 November 2026）。
+  - RS1：EI 新聞頁（HTTP 200，未遇驗證頁；頁面印 published 20 November 2026、updated 30 November 2026）。
+  - TC1：pads.moe.edu.tw 原網址（HTTP 200，SHA-256 e8dc1b06…9e02e9b313，與既有快照所據檔相同）；TC2：edu.tw 即時新聞頁（HTTP 200，上版日期 115-11-18）。
+- **最終編號**：精選 01–05（01 D20261126-03〔R1〕、02 D20261121-01、03 D20261126-02、04 D20261122-03〔taiwan_sample〕、05 D20261126-05）；其他短訊 06–18（06 D20261121-02、07 D20261122-01、08 D20261122-02、09 D20261124-01、10 D20261124-02、11 D20261125-01、12 D20261126-01、13 D20261126-04、14 D20261127-01、15 D20261128-03、16 D20261201-04、17 D20261202-07、18 D20261202-09）；上期補登 19（D20261121-03）；臺灣對照 20（TC1→01）、21（TC2→02）；對照說明 22（01、20）、23（02、21）；導讀 24（01、02）、25（06、12、13、04）、26（03、08、05、16）；國外反思選讀另選錄 27（RS1）。
+- **新快照**：`w2026-11-20-ft01`～`ft05`（各 18、15、24、18、17 段摘錄，另附 Original excerpt 區塊）、`tc1`、`tc2`、`tn22`、`tn23`、`ov24`～`ov26`、`rf1`。格式照上期 w2026-11-13-*（書目行、讀取紀錄、斷行規則、Passage／Excerpt、Original excerpt）；rf1 照 w2026-10-16-rf1。快照與主張不寫內部路徑、不寫全文由誰提供。
+- **與草稿的差異**：
+  - 合併前同步：12-02 草稿後 main 合併 #507（D20261128-03 BJET 70103 升作者摘要型）、#508（新增 AI, Brain and Child 49 → D20261202-07、Frontiers 1993600 → D20261202-09，首次公開都是 11-26；另 UAIS 01411、JEA 0137 首次公開不在本期）、#509（文獻資料庫）。以程式比對 main 上首次公開在 11-06～11-26、未列任何週報的每日短訊，只剩 D20261202-07、-09，列其他短訊 17、18。其他短訊共 13 則，claim_text 等欄位一律從 main 最新每日短訊複製（D20261128-03 為升級後版本）。導讀未提這兩則，文字不改。
+  - 編號：草稿未定的對照、說明、導讀、反思編號依上列；導讀與對照說明文字照草稿，只改依據編號。
+  - TC2 不沿用每日快照，另建 `w2026-11-20-tc2`（第 1 段第 1、2 句與第 2 段）。
+  - RS1 位置由草稿「末節〈…〉首段」改為「末節〈Educators must have a seat at the table〉第 1 段（2026-12-02 讀取；頁面 11-30 更新）」（75 字元 ≤80），讀取日寫在位置欄與 interpretation_note。
+  - W4 限制：原文限制段寫 a small, purposively selected group of four participants，與摘要、4.2、表 1 的八名不一致；限制欄不寫人數，interpretation_note 註明。
+- **R1**：caution_kind policy_change、caution_direction tighten（未附 caution_prior_url）；caution_excerpt "Strakspakke 2: Undervisning i grundskolen bør foregå uden generativ AI"（70 字元，逐字在 ft01 首行）；caution_excerpt_zh「第二套緊急方案：國民教育的教學宜不使用生成式 AI」（25 字，沿用 title_zh）；caution_locator「標題（UVM 新聞頁）」；caution_confirmed_on 2026-12-02；標題摘錄、大寫開頭，不需 caution_partial。
+- **RS1**：`weekly_section: reflection`、`reflect_type: statement`、`source_organization`「國際教師工會組織 Education International（EI）」、`source_country` INTL、`kind` news_policy、`level` N-V2、`source_type` official_news（欄位照 W20261016-30）。original_excerpt 為 EI 自己的原則句 "For Education International, the debate reinforces a fundamental principle: decisions about AI in education must be made with and by educators, not imposed upon them."（166 字元 ≤300，逐字且只出現 1 次；完整句、非片段，不需 reflect_partial；無 said 等引述動詞，不需 reflect_author）。reflect_excerpt_zh「對 Education International 而言，這場爭論強化了一項基本原則：教育中的 AI 決策必須與教育工作者一起、由教育工作者做出，而不是強加於他們。」（82 字 ≤120；原文有 must，譯「必須」）。claim_text 由 `reflectionText` 產生。interpretation_note 與 scope_limitation 寫明 Google 事件為 EI 寫的「reported」、本刊未查證；AFT、NEA 引語不摘；全文未提 Anthropic。
+  - 語氣對照表（初稿，待第二輪）：must be made→必須…做出；not imposed upon them→而不是強加於他們；fundamental principle→基本原則；無因果字詞。
+- **閘門修正**：無。`render-site --write`、`validate-publication`（ok）、`node --test`（401 通過）、`validate-knowledge-base`、`public-site --build` 首次執行即通過（合併 #508 後重跑亦通過）。撰稿時預先避開：外國機構一律冠國名（「市、道教育主管單位」不寫「教育廳」）；validate-claims 高風險字串（W4 longer-term 譯「延續較久」以避開「長期…改善」；不寫「證實」「證明」）；W5 不寫表 4 數值與效果量；導讀與對照說明以閘門 foldText 比對 WEEKLY_OVERVIEW_BANNED、WEEKLY_TW_NOTE_BANNED、ADVICE_PATTERN 無命中；對照說明 136、148 字，導讀 111、114、92 字。
+- **兩輪對照**：新撰各則（精選 01–05、臺灣對照 20–21、對照說明 22–23、導讀 24–26、反思 27）的 `ai_crosscheck_record` 寫「第一輪撰寫（同 session 自核）」與「第二輪待隔離子代理對照」；`ai_crosscheck_passes` 依閘門 medium 風險要求照上期先填 2、status concordant。其他短訊與上期補登照上期做法沿用每日短訊（已有兩輪紀錄）。
+- **請第二輪留意**：（1）W5 作者所述發現照草稿四欄計畫寫作者對前後測變化方向（「顯著下降」照摘要用語）與訪談解讀，未寫數值與效果量；若管理者認為介入研究連變化方向也不寫，需改寫此欄；（2）W1 只列與 AI 素養直接相關的條目，考試規則與輔具細節未寫；「須」對應 skal tage stilling；（3）W2 分班「約 80 人」來自概要表儲存格；（4）W3「顯著」照摘要；（5）RS1 頁面 11-30 更新後的文字無法與首發版比對；（6）語氣對照表（R1、RS1）待第二輪定稿。

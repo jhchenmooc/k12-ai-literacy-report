@@ -1,0 +1,35 @@
+교육부 (Ministry of Education, Republic of Korea) | 2026-11-20 | MS·Google·AWS와 손잡고 교사의 인공지능(AI)·융합교육 역량을 키운다 | https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107729&lev=0&m=020402&s=moe | Full text: press-release board page read 2026-12-02 (HTTP 200 after connection resets; page date 2026-11-20; the page shows the title and the attachment only) and its attached press release https://www.moe.go.kr/boardCnts/fileDown.do?m=020402&s=moe&fileSeq=d7a392ccc0109bdb64943e55ee534661 read 2026-12-02 (HTTP 200, HWPX, SHA-256 beaed29f70f823f4a3dd4c4d0f03e90f4ea1b18fdfe67c29eecdc554e727d0f2) | First-disclosed date 2026-11-20 (same as daily item D20261121-01): the release prints "배포 2026. 11. 20.(금) 08:00" and "보도시점 (인터넷)2026. 11. 20.(금)12:00"
+Organisers: 교육부 and 한국과학창의재단; the ministry official's quote is not quoted.
+Text normalisation: text taken from the HWPX section XML (one paragraph or table cell per line), whitespace collapsed. Table cells are quoted cell by cell.
+Passage (release body paragraph 1):
+교육부(장관 최교진)와 한국과학창의재단(이사장 정우성)은 11월 21일(토)부터 12월 5일(토)까지 마이크로소프트(MS)·구글(Google)·아마존웹서비스(AWS) 사옥에서 「인공지능(AI)·융합교육 교사연구회 역량강화 공동연수」를 개최한다.
+Passage (release body paragraph 2):
+이번 공동연수는 세계적인 기업의 인공지능(AI) 기술을 학교 수업과 연계하여, ‘인공지능(AI)·융합교육 교사연구회’ 참여 교사가 인공지능(AI) 수업 설계·운영 역량을 강화할 수 있도록 지원하기 위해 마련되었다.
+Passage (release body paragraph 2, footnote):
+* ’26년 초·중등 교사 552명(100개 팀) 참여, 인공지능(AI)·융합 수업 모델 개발, 학교 현장 적용 및 수업 공개, 연구성과 교류 등
+Passage (overview table, date cell, Microsoft):
+‘26.11.21.(토) 11:00~19:30
+Passage (overview table, date cell, Google):
+‘26.11.28.(토) 09:30~18:00
+Passage (overview table, date cell, AWS):
+‘26.12.5.(토) 09:30~17:00
+Passage (overview table, place cell, Microsoft):
+마이크로소프트 사옥 (서울 종로구)
+Passage (overview table, place cells, Google and AWS):
+구글 사옥 (서울 강남구) 아마존웹서비스 사옥 (서울 강남구)
+Passage (overview table, class size cells):
+분반 운영 80명 내외 80명 내외 80명 내외
+Passage (release body paragraph 3):
+참가 대상은 2026년 인공지능(AI)·융합교육 교사연구회 소속 교사 중 참가 희망자와 시도교육청의 인공지능(AI)·융합교육 담당자 등 약 240명이다.
+Passage (release body paragraph 4):
+교사들은 기업별 사옥을 방문해 현직 인공지능(AI) 전문가들과 함께 첨단 인공지능(AI) 도구를 활용해 보고, 교실 수업에 적용할 수 있는 교수학습 자료를 제작하는 등 실습형 과정에 참여한다.
+Passage (release body paragraph 5):
+이번 공동연수 성과 중 우수사례는 ‘2026 인공지능(AI)·융합교육 교사연구회 성과공유회*’를 통해 학교 현장으로 널리 확산한다. 공동연수 이후에도 교원의 인공지능(AI)·융합교육 역량 향상을 지원하기 위한 후속 연수와 전문가 지도(멘토링) 등이 계속 이어질 예정이다.
+Passage (release body paragraph 5, footnote):
+* (일시) 12월 11일(금) 13:00~16:30, (장소) 한국과학기술회관(서울 역삼동 소재)
+Passage (attachment title):
+【붙임】 공동연수 세부 프로그램 구성(안)
+Passage (note under each programme table in the attachment):
+※ 세부 프로그램 내용 구성은 추진 상황에 따라 일부 변경될 수 있음
+Original excerpt (passages joined by " … "):
+교육부(장관 최교진)와 한국과학창의재단(이사장 정우성)은 11월 21일(토)부터 12월 5일(토)까지 마이크로소프트(MS)·구글(Google)·아마존웹서비스(AWS) 사옥에서 「인공지능(AI)·융합교육 교사연구회 역량강화 공동연수」를 개최한다. … 이번 공동연수는 세계적인 기업의 인공지능(AI) 기술을 학교 수업과 연계하여, ‘인공지능(AI)·융합교육 교사연구회’ 참여 교사가 인공지능(AI) 수업 설계·운영 역량을 강화할 수 있도록 지원하기 위해 마련되었다. … * ’26년 초·중등 교사 552명(100개 팀) 참여, 인공지능(AI)·융합 수업 모델 개발, 학교 현장 적용 및 수업 공개, 연구성과 교류 등 … ‘26.11.21.(토) 11:00~19:30 … ‘26.11.28.(토) 09:30~18:00 … ‘26.12.5.(토) 09:30~17:00 … 마이크로소프트 사옥 (서울 종로구) … 구글 사옥 (서울 강남구) 아마존웹서비스 사옥 (서울 강남구) … 분반 운영 80명 내외 80명 내외 80명 내외 … 참가 대상은 2026년 인공지능(AI)·융합교육 교사연구회 소속 교사 중 참가 희망자와 시도교육청의 인공지능(AI)·융합교육 담당자 등 약 240명이다. … 교사들은 기업별 사옥을 방문해 현직 인공지능(AI) 전문가들과 함께 첨단 인공지능(AI) 도구를 활용해 보고, 교실 수업에 적용할 수 있는 교수학습 자료를 제작하는 등 실습형 과정에 참여한다. … 이번 공동연수 성과 중 우수사례는 ‘2026 인공지능(AI)·융합교육 교사연구회 성과공유회*’를 통해 학교 현장으로 널리 확산한다. 공동연수 이후에도 교원의 인공지능(AI)·융합교육 역량 향상을 지원하기 위한 후속 연수와 전문가 지도(멘토링) 등이 계속 이어질 예정이다. … * (일시) 12월 11일(금) 13:00~16:30, (장소) 한국과학기술회관(서울 역삼동 소재) … 【붙임】 공동연수 세부 프로그램 구성(안) … ※ 세부 프로그램 내용 구성은 추진 상황에 따라 일부 변경될 수 있음

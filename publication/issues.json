@@ -297,6 +297,10 @@
       "revised_on": "2026-11-21"
     },
     {
+      "path": "weekly/2026-11-20_11-26/index.html",
+      "claims_file": "publication/claims/weekly-2026-11-20_11-26.json"
+    },
+    {
       "path": "monthly/2026-10/index.html",
       "claims_file": "publication/claims/monthly-2026-10.json",
       "indexed_weeklies": [
