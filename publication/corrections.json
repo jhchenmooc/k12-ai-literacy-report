@@ -3,6 +3,16 @@
   "note": "更正與改版紀錄（第二次三刊聯合評審 E3e，管理者 2026-10-17）。每筆列出舊說法、新說法、日期與原因；頁面 corrections/index.html 由 research/render-site.js 依本檔產生。",
   "entries": [
     {
+      "id": "daily-2026-12-02-r2",
+      "date": "2026-12-02",
+      "path": "daily/2026-12-02/",
+      "target": "每日短訊 2026-12-02",
+      "type": "補登",
+      "old": "D20261202 已發 5 則；UAIS 01411、AI, Brain and Child 49、JEA 0137、Frontiers in Education 1993600 待管理者決定而未發布。",
+      "new": "補登 D20261202-06～09：資優學生運算思維與 AI 覺知（UAIS）、國小二年級 AI 機器人中文課（AI, Brain and Child）、學校領導者 AI 自我效能（JEA，書目型）、薩爾瓦多 AI 家教試辦成績的篩選推算（Frontiers in Education）。",
+      "reason": "管理者 2026-12-02 在每日短訊 session 確認收錄（UAIS、JEA 不在監測清單，AI, Brain and Child 為觀察池期刊，Frontiers 1993600 為二次分析邊界案例）；首次公開均在本期前 7 天內。"
+    },
+    {
       "id": "daily-2026-12-02-r1",
       "date": "2026-12-02",
       "path": "daily/2026-12-02/",
