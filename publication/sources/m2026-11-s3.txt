@@ -1,0 +1,9 @@
+Computers & Education (Elsevier) | 2026-11-19 | Orchestrating scaffolding AI agents: How delivery order shapes learning in problem-solving tasks | https://doi.org/10.1016/j.compedu.2026.105802 | Read: publisher PDF (Computers & Education 258 (2027) 105802), read 2026-12-03 UTC; not open access, short excerpts only. Text normalisation: line breaks and hyphenation joined.
+Article history excerpt (p. 1):
+Received 17 March 2026; Received in revised form 9 November 2026; Accepted 11 November 2026 Available online 19 November 2026
+Abstract excerpt (p. 1):
+Through a randomized controlled experiment with 192 higher education participants, we compared three conditions: a generic AI agent answering content questions directly, and two orchestrated multi-agent systems, delivering scaffolds in differentiated sequences: metacognitive support positioned first, versus last. … Metacognitive-last support did not differ from generic AI agent support. … An exploratory analysis further suggests that metacognitive-first orchestration may shift learner engagement from task completion toward knowledge construction, a pattern warranting replication in future research.
+Participants excerpt (3.2.1):
+We recruited 192 students and recent graduates (89 female, 103 male) through Prolific for a controlled randomized trial
+Limitations excerpt (5.5):
+First, our single-session design cannot assess whether metacognitive-first advantages persist across extended learning periods.

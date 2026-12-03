@@ -1,0 +1,9 @@
+Journal of Computer Assisted Learning (Wiley) | 2026-10-01 | Which Evaluation Strategies Help Students Spot Visual Misinformation on Social Media? | https://doi.org/10.1002/jcal.70344 | Read: publisher open-access PDF (CC BY), read 2026-12-03 UTC. The publisher page returned HTTP 403 to automated requests. First-disclosure date from Crossref published-online (publisher page unreadable). Text normalisation: line breaks and soft hyphens joined.
+Abstract excerpt (p. 1):
+Students were moderately successful in identifying manipulated images and videos, but struggled to detect AI-generated images, which were often perceived as credible. Students relied primarily on evaluation of visual appearance and content, while source evaluation and corroboration strategies were infrequently used. … However, corroboration was the only strategy that reliably predicted identification of AI-generated
+Participants excerpt (3.1):
+This study included 272 7th, 8th, and 9th grade students
+Limitations excerpt (5.4):
+First, the sample was drawn from a single urban school serving predominantly medium- to-high socioeconomic backgrounds, which limits the generalizability of the findings.
+Crossref first-disclosure excerpt:
+"published-online":{"date-parts":[[2026,10,1]]}

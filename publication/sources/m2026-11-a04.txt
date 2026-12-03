@@ -1,0 +1,5 @@
+Computer Science Education (Informa UK Limited) | 2026-10-02 | Students’ conceptions of artificial intelligence and machine learning in K–12 education: a systematic review | https://doi.org/10.1080/08993408.2026.2738165 | Author abstract as indexed by OpenAlex (api.openalex.org / api.crossref.org, read 2026-12-03 UTC); the publisher page returned HTTP 403 or a bot-check page to automated requests and was not read. First-disclosure date from Crossref published-online (publisher page unreadable).
+Abstract excerpt (author abstract as indexed by OpenAlex):
+We identified 27 relevant studies (from 2007 to 2024) including the conceptions of 1,077 K–12 students from 30 different countries. … We took a closer look at 29 of the 409 resulting, highly prevalent conceptions, which stand out due to their frequent occurrence.
+Crossref first-disclosure excerpt (api.crossref.org/works/10.1080/08993408.2026.2738165):
+"published-online":{"date-parts":[[2026,10,2]]}

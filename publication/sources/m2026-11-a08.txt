@@ -1,0 +1,5 @@
+Journal of Computer Assisted Learning (Wiley) | 2026-10-08 | Constructing Selves in AI ‐Mediated Apprenticeship Learning: Students of Colour's Narratives of Agency, Recognition and Negotiation | https://doi.org/10.1002/jcal.70351 | Author abstract as indexed by Crossref (api.openalex.org / api.crossref.org, read 2026-12-03 UTC); the publisher page returned HTTP 403 or a bot-check page to automated requests and was not read. First-disclosure date from Crossref published-online (publisher page unreadable).
+Abstract excerpt (author abstract as indexed by Crossref):
+A qualitative narrative inquiry was conducted over 9 months with five secondary school apprentices participating in online placements across healthcare, government, finance, technology and public service. … First, students exercised agency by strategically using, refusing, verifying, revising and disclosing AI in ways that maintained authorship and credibility.
+Crossref first-disclosure excerpt (api.crossref.org/works/10.1002/jcal.70351):
+"published-online":{"date-parts":[[2026,10,8]]}

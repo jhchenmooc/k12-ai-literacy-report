@@ -1,0 +1,7 @@
+Computers in Human Behavior (Elsevier BV) | 2026-10-14 | Why this AI app? The impact of generative artificial intelligence on educators’ choices in educational apps | https://doi.org/10.1016/j.chb.2026.109219 | Read: publisher PDF (CC BY-NC), read 2026-12-03 UTC. Text normalisation: line breaks and hyphenation joined.
+Article history excerpt (p. 1):
+Available online 14 October 2026
+Abstract excerpt:
+Over two studies, K-6 educators (each n = 101) from Canada, the US, and the UK viewed and evaluated eight researcher-created educational math apps with and without GenAI. Study 1 tested whether mentioning GenAI in app descriptions affected educators' app evaluations but found no effect. … Most educators were agnostic to the use of GenAI in educational apps, highlighting the need to support educators' informed decisions about when to adopt GenAI tools and encourage critical evaluation of GenAI's role in education.
+Limitations excerpt (4.1):
+the use of fake educational app stimuli presents some limitations to ecological validity.

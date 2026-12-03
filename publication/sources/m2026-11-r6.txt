@@ -1,0 +1,7 @@
+International Journal of Educational Methodology (RAHPSODE LTD) | 2026-11-15 | School Leadership for Ethical and Inclusive AI Integration in Special Education: A Systematic Review | https://doi.org/10.12973/ijem.12.4.287 | Read: publisher open-access PDF https://www.ijem.com/articles/IJEM_12_4_287.pdf (HTTP 200, 13 pages, CC BY) and article page (HTTP 200), fetched 2026-12-03 UTC. Text normalisation: line breaks and hyphenation joined.
+Article page date excerpt:
+Pub. date: November 15, 2026
+Abstract excerpt (p. 287):
+Scopus and Web of Science were searched on 5 August 2026 for publications from 2023 to 2026; Google Scholar and SciSpace provided complementary records. Of 793 records identified, 176 duplicates were removed, and 617 were screened; 87 reports were sought, 13 were not retrieved, 74 were assessed for eligibility, and 41 were excluded. The final qualitative synthesis included 33 publications. … Most educational benefits were reported as opportunities or stakeholder perceptions rather than independently measured achievement effects. The review identifies practical coordination responsibilities for principals in accessibility assessment, data governance, teacher support, and equitable resource allocation; prospective evaluation of these strategies remains necessary.
+Limitations excerpt (Limitations):
+Finally, screening, full-text eligibility assessment, data extraction and thematic classification were conducted by the sole author; no independent second-reviewer verification or formal inter-rater reliability coefficient was available.

@@ -1,0 +1,9 @@
+Frontiers in Education (Frontiers Media SA) | 2026-10-07 | Phonetic research as an innovative model of interdisciplinary STEAM education: from acoustic analysis to teaching practice | https://doi.org/10.3389/feduc.2026.1913880 | Read: publisher open-access PDF (CC BY), read 2026-12-03 UTC. Text normalisation: line breaks and hyphenation joined.
+Design excerpt (Introduction):
+The study is therefore conceived as a pilot educational intervention rather than as an attempt to develop or validate a state-of-the-art biometric speaker-recognition system.
+Implementation excerpt:
+The pilot classroom project was implemented in one seventhgrade class comprising 30 students, all aged 13. It was conducted from 1 September 2025 to 1 May 2026 and was integrated into the regular English-language curriculum.
+Limitation excerpt (Discussion):
+The classification findings should therefore be interpreted as descriptive results from an exploratory classroombased implementation rather than as evidence of generalizable speaker-recognition performance.
+Conclusion excerpt:
+Although the study did not directly measure changes in scientific literacy, digital literacy, or analytical thinking through standardized pre- and post-intervention instruments

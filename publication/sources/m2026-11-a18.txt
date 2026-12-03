@@ -1,0 +1,5 @@
+Technology, Knowledge and Learning (Springer Science and Business Media LLC) | 2026-10-07 | Reimagining Inquiry Through AI: Emerging Technologies for Scalable Complex Problem-Solving | https://doi.org/10.1007/s10758-026-10034-3 | Author abstract as indexed by Crossref (read 2026-12-03 UTC); the publisher page returned a bot-check page and was not read. First-disclosure date from Crossref published-online (publisher page unreadable).
+Abstract excerpt (Crossref):
+This emerging technology report examines the design, development, and implementation of an artificial intelligence (AI)d chatbot to support inquiry-based learning within a K–12 capstone context. … The intervention was situated in a university-affiliated public high school where senior students engaged in individualized, community-based internships requiring sustained inquiry and reflection.
+Crossref first-disclosure excerpt:
+"published-online":{"date-parts":[[2026,10,7]]}

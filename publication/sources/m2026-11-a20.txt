@@ -1,0 +1,5 @@
+Assessment in Education: Principles, Policy & Practice (Informa UK Limited) | 2026-10-10 | Students’ emotional regulation in response to feedback from teachers, peers, and technology/AI tools | https://doi.org/10.1080/0969594x.2026.2738711 | Read: publisher PDF (not open access; short excerpts only), read 2026-12-03 UTC. First-disclosure date from Crossref published-online (publisher page unreadable).
+Abstract excerpt:
+The data were collected from 29 secondary students in Singapore using think-aloud protocols with a novel Situational Judgement Test (SJT).
+Crossref first-disclosure excerpt:
+"published-online":{"date-parts":[[2026,10,10]]}

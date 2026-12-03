@@ -314,6 +314,18 @@
         "2026-10-23_10-29"
       ],
       "indexed_through": "2026-11-02"
+    },
+    {
+      "path": "monthly/2026-11/index.html",
+      "claims_file": "publication/claims/monthly-2026-11.json",
+      "indexed_weeklies": [
+        "2026-10-30_11-05",
+        "2026-11-06_11-12",
+        "2026-11-13_11-19",
+        "2026-11-20_11-26"
+      ],
+      "indexed_through": "2026-12-03",
+      "taiwan_journals_not_searched": true
     }
   ]
 }

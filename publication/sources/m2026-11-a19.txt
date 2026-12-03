@@ -1,0 +1,5 @@
+Technology, Pedagogy and Education (Informa UK Limited) | 2026-10-08 | Trending use of Generative Artificial Intelligence (GenAI) tools in K–12 school settings | https://doi.org/10.1080/1475939x.2026.2739390 | Author abstract as indexed by OpenAlex (read 2026-12-03 UTC); the publisher page returned HTTP 403 and was not read. First-disclosure date from Crossref published-online (publisher page unreadable).
+Abstract excerpt (OpenAlex):
+This study examined AI tool use trends by analysing messages in the Facebook group ‘AI & ChatGPT for Australian School Leaders and Teachers’ using a mixed-methods approach built upon the ‘Knowledge Discovery in Databases (KDD)’ framework.
+Crossref first-disclosure excerpt:
+"published-online":{"date-parts":[[2026,10,8]]}

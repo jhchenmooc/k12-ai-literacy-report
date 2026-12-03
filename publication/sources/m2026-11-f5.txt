@@ -1,0 +1,9 @@
+Secretaría de Educación Pública (SEP), México | 2026-10-15 | Boletín 336 | https://www.gob.mx/sep/prensa/boletin-336-ante-las-pantallas-y-los-algoritmos-que-amenazan-el-criterio-la-lectura-retoma-una-dimension-mas-profunda-mario-delgado?idiom=es | Press release page fetched by HTTPS on 2026-12-03 UTC (HTTP 200); page prints 15 de octubre de 2026. Text normalisation: HTML tags removed, whitespace collapsed.
+Date excerpt (page header):
+15 de octubre de 2026
+Speaker excerpt (body para 1):
+El secretario de Educación Pública, Mario Delgado Carrillo, señaló
+Context excerpt (body para 8):
+Cuando escribimos nos enfrentamos al misterio de nuestra mente
+Statement excerpt (body para 9):
+Aseguró que nada de esto ocurre cuando encargamos a la inteligencia artificial que escriba por nosotros o le pedimos un resumen que nos ahorre la lectura, porque en ambos casos renunciamos a lo que somos.

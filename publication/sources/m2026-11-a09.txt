@@ -1,0 +1,9 @@
+Computers & Education (Elsevier BV) | 2026-10-10 | Designing a pipeline linking professional development to AI-supported instructional practice | https://doi.org/10.1016/j.compedu.2026.105764 | Read: publisher PDF (not open access; short excerpts only), read 2026-12-03 UTC. Text normalisation: line breaks and hyphenation joined.
+Article history excerpt (p. 1):
+Received 8 April 2026; Received in revised form 11 August 2026; Accepted 9 October 2026 Available online 10 October 2026
+Abstract excerpt:
+The findings reveal that PD focused on the analysis and use of student assessment data is the most consistent and powerful predictor of AI adoption, especially for data-driven and evaluative tasks in teaching.
+Sample excerpt (table note):
+N = 68,245 secondary teachers.
+Limitations excerpt (6):
+and all statements of “prediction' in this manuscript refer to statistical association rather than causal effect.

@@ -1,0 +1,7 @@
+Center on Reinventing Public Education (CRPE), Arizona State University | 2026-11-12 | Putting AI Into Practice: Lessons from Educator-Led Pilots in California | https://crpe.org/putting-ai-into-practice-lessons-from-educator-led-pilots-in-california/ | Publication page fetched by HTTPS on 2026-12-03 UTC (HTTP 200). The page prints only November 2026; first-disclosure date from page metadata article:published_time 2026-11-12T04:16:48+00:00. The linked PDF was not read. © CRPE; short excerpts only.
+Metadata excerpt (page HTML):
+<meta property="article:published_time" content="2026-11-12T04:16:48+00:00" />
+Key findings excerpt (item 2):
+Students’ concerns shaped implementation. Students questioned AI’s reliability and its effects on creativity, critical thinking, and the environment.
+Reflection excerpt:
+Students questioned AI’s reliability and its effects on creativity, critical thinking, and the environment.

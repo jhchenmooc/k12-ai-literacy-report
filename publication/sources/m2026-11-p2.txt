@@ -1,0 +1,11 @@
+Ministry of Education, Singapore | 2026-11-16 | Speech by Senior Minister of State for Education and Sustainability and the Environment Dr Janil Puthucheary at the AI for Education Conference Opening Ceremony | https://www.moe.gov.sg/news/speeches/20261116-speech-by-sms-for-education-and-sustainability-and-the-environment-dr-janil-puthucheary-at-the-ai-for-education-conference-opening-ceremony | Speech page fetched by HTTPS on 2026-12-03 UTC (HTTP 200). Text normalisation: HTML tags removed, whitespace collapsed.
+Date excerpt (page header):
+Published on: 16 Nov 2026
+Position excerpt (para 5 and following):
+At the Ministry of Education (MOE), we are very clear that the use of AI must be intentional, purposeful, and grounded in sound pedagogy. … For our younger students up to Primary 3, we continue to prioritise building strong foundations through hands-on learning and social interactions. At the same time, students will develop an awareness of what AI is and where it is used. … At the secondary school level, students continue to develop their ability to use AI effectively and responsibly to support their learning.
+SLS excerpt (para 5–6):
+From upper primary, our students will start using AI tools in the Singapore Student Learning Space (SLS), a locally developed platform to deliver curriculum materials and assessment materials. It also has artificial intelligence tools embedded so that students have an exposure to AI within a guided platform under teacher supervision. … The AI-enabled tools in the SLS are designed upon sound pedagogical and learner-centric principles, with safeguards to mitigate risks of cognitive offloading and overreliance. … They exercise professional judgement in deciding whether AI should be used, how it should be used, and when it can best support their students.
+AI literacy excerpt (para 8):
+We are therefore developing students’ AI literacy through the curriculum and our co-curriculum efforts. Students learn about AI, how to use AI, and how to learn with AI. … From 2027, its AI content will be updated to strengthen students’ understanding of how AI works, as well as their ability to produce and evaluate work using AI tools.
+Venue excerpt (para 3):
+This year, the conference is being held at the National Institute of Education (NIE) for the first time
