@@ -936,6 +936,40 @@
       "doi": "10.1057/s41599-026-09793-2",
       "screening_note": "Verified 2026-12-03 for daily brief 2026-12-03.",
       "verification_completed_on": "2026-12-03"
+    },
+    {
+      "candidate_id": "W2026-11-27-A28",
+      "category": "research",
+      "source_url": "https://doi.org/10.1080/10494820.2026.2764526",
+      "source_title": "Multiple sources of perceived support and self-reported artificial intelligence literacy among secondary school students: the roles of need satisfaction and autonomous motivation",
+      "source_organization": "Interactive Learning Environments（Taylor & Francis）",
+      "source_publication_date": "2026-12-02",
+      "source_locator": "出版者 PDF（管理者 2026-12-03 提供；封面頁 Published online: 02 Dec 2026；出版社文章頁對本 session 回 403，未繞過）；摘要歸屬：Abstract 第 2、3、4 句",
+      "discovered_on": "2026-12-03",
+      "discovery_batch_id": "2026-12-03-daily-r2",
+      "first_disclosed_on": "2026-12-02",
+      "source_updates": [],
+      "original_excerpt": "Guided by self-determination theory (SDT), this cross-sectional study examined how perceived support from schools, teachers, peers, and families was associated with students’ psychological need satisfaction, autonomous motivation, and self-reported AI literacy. … Survey data from 1,629 secondary students in China with prior AI coursework were analyzed using structural equation modeling. … All four support sources showed significant total indirect associations with AI literacy, with teacher and peer support additionally retaining positive direct associations.",
+      "source_checked": true,
+      "claim_text": "來源機構：Interactive Learning Environments（Taylor & Francis）；資料標題：Multiple sources of perceived support and self-reported artificial intelligence literacy among secondary school students: the roles of need satisfaction and autonomous motivation；來源刊登日：2026-12-02。作者摘要報告：研究以自我決定論探討學校、教師、同儕與家庭四種知覺支持，與中學生心理需求滿足、自主動機及自評 AI 素養的關聯；以結構方程模式分析中國 1,629 名修過 AI 課程的中學生問卷；作者報告四種支持與 AI 素養都有顯著的整體間接關聯，教師與同儕支持另有正向直接關聯。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "同儕審查期刊論文（Interactive Learning Environments，監測清單 J40）；中國六個省級地區 10 所開設 AI 課程學校的橫斷線上問卷，七至十一年級；AI 素養為學生自評；作者自述為橫斷研究。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "監測清單 J40；第一輪 2026-12-03 子代理以 Crossref 監測期刊 ISSN 查詢列出（T&F 403、Crossref 無摘要，列瀏覽器清單）；管理者 2026-12-03 提供出版者 PDF，文獻 session 存於私人 repo，管理者在本 session 確認「ILE 2764526 收」；本 session 擇摘要第 2～4 句撰寫中文摘要與中文譯名；第二輪 2026-12-03 由隔離子代理逐句對照 PDF。同一模型，非獨立審閱。",
+      "ai_lit_class": "A",
+      "ai_lit_dims": [
+        "S-BAS"
+      ],
+      "ai_lit_note": "中學生 AI 素養（自評）及其支持來源與動機，屬 AI 素養本身的研究（A），對應 S-BAS「理解AI基本概念與運作原理」",
+      "audience": "k12",
+      "doi": "10.1080/10494820.2026.2764526",
+      "screening_note": "Verified 2026-12-03 for daily brief 2026-12-03 (supplement).",
+      "verification_completed_on": "2026-12-03"
     }
   ],
   "search_runs": [
@@ -1125,6 +1159,22 @@
       ],
       "discovered": 4,
       "added": 4,
+      "duplicates": 0
+    },
+    {
+      "batch_id": "2026-12-03-daily-r2",
+      "searched_on": "2026-12-03",
+      "lookback_days": 7,
+      "lookback_days_target": 30,
+      "sources": [
+        {
+          "group": "manager-exception",
+          "query": "Manager confirmed in this session 2026-12-03 ('ILE 2764526 收'): Interactive Learning Environments 10.1080/10494820.2026.2764526 (J40); publisher PDF supplied by the manager and stored by the literature session; T&F page 403 to this session, not bypassed",
+          "status": "ok"
+        }
+      ],
+      "discovered": 1,
+      "added": 1,
       "duplicates": 0
     }
   ],

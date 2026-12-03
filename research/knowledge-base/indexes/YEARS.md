@@ -1966,6 +1966,7 @@
 | KB-2026-0655 — [Iranian and Ghanaian School Teachers’ AI-TPACK Readiness in Education: Insights from Asia and Africa](https://doi.org/10.1016/j.caeo.2026.100437) | journal_article | 2026-12-01 | bibliographic_checked |
 | KB-2026-0656 — [High school students' use and beliefs about generative artificial intelligence and writing: from 2023 to 2026](https://doi.org/10.3389/feduc.2026.1965704) | journal_article | 2026-12-02 | bibliographic_checked |
 | KB-2026-0657 — [Causes and types of chatbot adoption by upper secondary mathematics students](https://doi.org/10.1057/s41599-026-09793-2) | journal_article | 2026-12-02 | bibliographic_checked |
+| KB-2026-0658 — [Multiple sources of perceived support and self-reported artificial intelligence literacy among secondary school students: the roles of need satisfaction and autonomous motivation](https://doi.org/10.1080/10494820.2026.2764526) | journal_article | 2026-12-02 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown
