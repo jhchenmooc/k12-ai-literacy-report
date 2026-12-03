@@ -970,6 +970,40 @@
       "doi": "10.1080/10494820.2026.2764526",
       "screening_note": "Verified 2026-12-03 for daily brief 2026-12-03 (supplement).",
       "verification_completed_on": "2026-12-03"
+    },
+    {
+      "candidate_id": "W2026-11-27-A29",
+      "category": "research",
+      "source_url": "https://doi.org/10.1080/15391523.2026.2761387",
+      "source_title": "Misconceptions of generative AI: Busting the myths in middle school",
+      "source_organization": "Journal of Research on Technology in Education（Taylor & Francis）",
+      "source_publication_date": "2026-12-01",
+      "source_locator": "出版者 PDF（開放取用；管理者 2026-12-03 提供；封面頁 Published online: 01 Dec 2026；出版社文章頁對本 session 回 403，未繞過）；摘要歸屬：Abstract 第 2、3、4 句",
+      "discovered_on": "2026-12-03",
+      "discovery_batch_id": "2026-12-03-daily-r2b",
+      "first_disclosed_on": "2026-12-01",
+      "source_updates": [],
+      "original_excerpt": "This study critically examined how students (ages 11–13) conceptualize generative artificial intelligence (GenAI), analyzing data from audio-recorded focus groups. … Data analysis involved reflexive thematic coding to reduce and organize the data by themes, and critical discourse analysis to interpret students’ statements. … Findings were categorized into four main themes: (a) Overestimating GenAI’s abilities; (b) Misunderstanding GenAI’s functionality; (c) Technophobia about GenAI; and (d) Anthropomorphizing GenAI.",
+      "source_checked": true,
+      "claim_text": "來源機構：Journal of Research on Technology in Education（Taylor & Francis）；資料標題：Misconceptions of generative AI: Busting the myths in middle school；來源刊登日：2026-12-01。作者摘要報告：研究以錄音焦點團體資料，批判性探討 11 至 13 歲學生如何理解生成式 AI；以反思式主題編碼整理資料、以批判論述分析詮釋學生陳述；作者將發現歸為四類主題：高估生成式 AI 的能力、誤解其運作、對其懷有科技恐懼，以及將其擬人化。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "同儕審查期刊論文（Journal of Research on Technology in Education，監測清單 J08）；方法節：澳洲一所獨立學校七、八年級學生兩個焦點團體（4 人與 6 人，共 10 人），由教師挑選有生成式 AI 使用經驗者；質性小樣本，不推論至一般學生。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "監測清單 J08；第一輪 2026-12-03 子代理以 Crossref 監測期刊 ISSN 查詢列出（T&F 403、Crossref 無摘要，列瀏覽器清單）；管理者 2026-12-03 提供出版者 PDF，文獻 session 存於私人 repo，管理者在本 session 確認「JRTE 2761387 收」；本 session 擇摘要第 2～4 句撰寫中文摘要與中文譯名；第二輪 2026-12-03 由隔離子代理逐句對照 PDF。同一模型，非獨立審閱。",
+      "ai_lit_class": "A",
+      "ai_lit_dims": [
+        "S-BAS"
+      ],
+      "ai_lit_note": "初中生對生成式 AI 能力與運作的迷思概念，屬學生對 AI 運作原理與限制的理解（A），對應 S-BAS「理解AI基本概念與運作原理」",
+      "audience": "k12",
+      "doi": "10.1080/15391523.2026.2761387",
+      "screening_note": "Verified 2026-12-03 for daily brief 2026-12-03 (supplement).",
+      "verification_completed_on": "2026-12-03"
     }
   ],
   "search_runs": [
@@ -1170,6 +1204,22 @@
         {
           "group": "manager-exception",
           "query": "Manager confirmed in this session 2026-12-03 ('ILE 2764526 收'): Interactive Learning Environments 10.1080/10494820.2026.2764526 (J40); publisher PDF supplied by the manager and stored by the literature session; T&F page 403 to this session, not bypassed",
+          "status": "ok"
+        }
+      ],
+      "discovered": 1,
+      "added": 1,
+      "duplicates": 0
+    },
+    {
+      "batch_id": "2026-12-03-daily-r2b",
+      "searched_on": "2026-12-03",
+      "lookback_days": 7,
+      "lookback_days_target": 30,
+      "sources": [
+        {
+          "group": "manager-exception",
+          "query": "Manager confirmed in this session 2026-12-03 ('JRTE 2761387 收'): Journal of Research on Technology in Education 10.1080/15391523.2026.2761387 (J08); publisher PDF supplied by the manager and stored by the literature session; T&F page 403 to this session, not bypassed",
           "status": "ok"
         }
       ],
