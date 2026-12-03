@@ -1251,7 +1251,7 @@ const addendumBad={
  'higher-education audience':[c=>c.map(x=>x.claim_id==='AD1'?{...x,audience:'higher_ed'}:x),'limited to K-12 and other education stakeholders'],
  'teacher-education audience':[c=>c.map(x=>x.claim_id==='AD2'?{...x,audience:'teacher_ed'}:x),'limited to K-12 and other education stakeholders'],
  'not a research article':[c=>c.map(x=>x.claim_id==='AD1'?{...x,kind:'news_policy',source_document_type:'official_guidance'}:x),'peer-reviewed article or preprint'],
- 'class B text too long':[c=>c.map(x=>x.claim_id==='AD2'?{...x,claim_text:'《Synthetic source AD2》'+'甲'.repeat(110)+M_END}:x),'class B addendum text must be at most 120'],
+ 'class B text too long':[c=>c.map(x=>x.claim_id==='AD2'?{...x,claim_text:'《Synthetic source AD2》'+'甲'.repeat(119)+M_END}:x),'class B addendum text must be at most 120'],
  'repeats an October background item':[c=>c.map(x=>x.claim_id==='AD1'?{...x,source_url:'https://example.org/m/B1',evidence_source_url:'https://example.org/m/B1'}:x),'AD1: source already published in monthly/2026-10/ B1'],
  'repeats an October Taiwan document':[c=>c.map(x=>x.claim_id==='AD1'?{...x,source_url:'https://example.org/m/TC1/',evidence_source_url:'https://example.org/m/TC1/'}:x),'AD1: source already published in monthly/2026-10/ TC1'],
  'repeats an October research item':[c=>c.map(x=>x.claim_id==='AD1'?{...x,source_url:'https://www.example.org/m/R1',evidence_source_url:'https://www.example.org/m/R1'}:x),'AD1: source already published in monthly/2026-10/ R1'],
@@ -1265,6 +1265,12 @@ for(const [name,[mutate,message]] of Object.entries(addendumBad))test('10 月號
  const d=setup();t.after(()=>fs.rmSync(d,{recursive:true,force:true}));
  const {result}=addendumSetup(d,mutate(addendumBase()));
  assert.equal(result.ok,false,name);assert.ok(result.errors.some(e=>e.includes(message)),result.errors.join('\n'));
+});
+test('10 月號補遺: a long source title does not count toward the class B limit',t=>{
+ const d=setup();t.after(()=>fs.rmSync(d,{recursive:true,force:true}));
+ const title='Synthetic source AD2 '+'with a very long bibliographic title '.repeat(5);
+ const {result}=addendumSetup(d,addendumBase().map(x=>x.claim_id==='AD2'?{...x,source_title:title,claim_text:'《'+title+'》'+'甲'.repeat(100)+M_END}:x));
+ assert.ok(!result.errors.some(e=>e.includes('class B addendum text must be at most')),result.errors.join('\n'));
 });
 test('10 月號補遺 refuses a weekly source matched by DOI',t=>{
  const d=setup();t.after(()=>fs.rmSync(d,{recursive:true,force:true}));
