@@ -37,6 +37,13 @@
   - 研究加學者新作中，非中小學（師培、大學、成人）則數 ≤ max(2, ⌊合計 ÷ 3⌋)；學者新作須帶 `research_group` 與 `scholar_id`（學者代碼），每研究群至多 4 則、每位學者至多 2 則（不分大小寫與前後空白）。選填 `has_resources: true` 顯示「附可下載資源」、`doi` 顯示 DOI。
   - 導讀 3–5 句、每句 ≤150 字、每句至少 2 則不同來源依據（本期項目或一覽項目）、不談臺灣；本月一句話 ≤60 字；對照說明至多 2 句並同時引用國際與臺灣項目；三者與趨勢都以「（編輯歸納，AI 整理，未經真人審閱。）」結尾，其餘項目以「（AI 輔助整理，未經真人逐則審稿；請參閱原文。）」（或「AI 輔助摘要」、臺灣文件可加「臺灣對照，非本月新訊；」）結尾，且內文須包含 `source_title`（該處成為原文連結）。
   - 趨勢至少 2 個研究群，其中至少一則為 k12 同儕審查研究；臺灣研究對象限 k12 與 other_stakeholders，`taiwan_journals_not_searched: true` 時不得有臺灣研究；月報可帶 `revised_on`。
+  - **上期補遺**（`section: "addendum"`；管理者 2026-11-18 同意新增、2026-12-02「照建議」核准實作，提案見 `monthly/2026-11` 分支 `research/drafts/2026-12-02-monthly-precheck.md` 第五節）：收上一期月報期別內首次公開、但每日短訊漏收的研究，頁面標題依期別產生「M 月號補遺」（2026-11 期為「10 月號補遺」），排在「背景資料」之後、臺灣區之前，目錄與概況（「10 月號補遺 n 則（A n、B n）」）列出則數，不計入非中小學上限。A 類用六欄表格逐篇寫（`full_text_checked: true` 時照研究段分欄），B 類一行一則（編號｜研究・文件類型｜首次公開｜對象｜中文譯名｜DOI，下接內文）；A 類排在前、B 類在後，編號「補遺 n」，錨點 `item-a<n>`，不占主編號。閘門規則：
+    - 只有 `render-site.js` 的 `MONTHLY_ADDENDUM_NOTE` 有該期別鍵時才可有本段（節首說明即該值）；每次補遺都要走程式審查新增鍵。該常數以期別為鍵、永久保留（見 [exceptions.md](exceptions.md)）。
+    - 上一個月須已登記為分段月報；`first_disclosed_on` 須是到日的日期，落在上一期月報的期別窗口內（2026-11 期為 2026-09-30～10-31），不得用 `date_precision`。首次公開早於本期的研究只能放本段，`research` 等段仍須在期內。
+    - `kind: "research"`、`source_document_type` 為 `peer_reviewed_article` 或 `preprint`；`ai_lit_class` 只限 A、B；`audience` 只限 `k12`、`other_stakeholders`；不得帶 `region: "tw"`；可帶 `taiwan_sample: true`。
+    - 內文須含 `source_title`、以 AI 揭露句結尾；B 類去掉揭露句後至多 120 字。
+    - 去重：不得與任何較早月報的所有段落（含背景、反思、趨勢依據、臺灣文件）、`indexed_through` 以前的每日短訊、以及在 `indexed_through` 以前開始的所有週報同一來源（正規化網址與 DOI）；也不得與本期其他項目（含另一則補遺）同一來源。
+    - 反向：本段項目與政策、研究等段一樣，列入之後的每日短訊、週報（精選、其他短訊、上期補登、臺灣本週動態）與較晚月報的去重比對；只在本期月報登記 `indexed_through` 之後才生效，之前仍要人工比對。
 - 研習、座談、課程等活動公告只進每日短訊與週報，不進月報（管理者 2026-10-10 決定）；月報沒有活動分區，不要把活動放進政策動態。`research_group` 預設為學者代碼，見 [scholar-watchlist.md](scholar-watchlist.md) 第 0 節。
 - 期別不合法的頁面仍只能使用 main-only body。不要用 main 包住整個網站版面，也不要解除正文外的檢查。
 
