@@ -1193,3 +1193,119 @@ test('國外反思選讀 (manager 2026-10-20): weekly and monthly reflection ite
  const empty=monthlySetup(m,monthlyBase());assert.deepEqual(empty.result.errors,[]);
  assert.ok(empty.html.includes('<section id="sec-reflection"><h3>國外反思選讀（只選批評與風險，非國外整體評價）</h3>')&&empty.html.includes('<p>本期未見符合條件的項目。</p>'),'an empty monthly section stays');
 });
+
+/* 10 月號補遺 (manager agreed 2026-11-18, implementation approved 2026-12-02): the November issue carries research first
+   disclosed in the October window and missed by the daily search. */
+const nov=(id,section,over={})=>mResearch(id,section,{first_disclosed_on:'2026-11-05',publication_date:'2026-11-05',checked_at:'2026-11-10',...over});
+function addendumBase(){
+ return [
+  nov('NR1','research'),
+  // Class B listed first in the file: the page still puts class A first.
+  mResearch('AD2','addendum',{ai_lit_class:'B',ai_lit_dims:['S-LRN'],first_disclosed_on:'2026-10-14',publication_date:'2026-10-14',doi:'10.1234/ad2',title_zh:'合成補遺乙'}),
+  mResearch('AD1','addendum',{first_disclosed_on:'2026-09-30',publication_date:'2026-09-30',doi:'10.1234/ad1',title_zh:'合成補遺甲'})];
+}
+/* The October issue (monthlySetup) plus a November issue; noPrev drops the October issue. */
+function addendumSetup(d,claims,{transform=x=>x,briefOver={},noPrev=false,before=()=>{}}={}){
+ const r=require('./render-site.js');
+ monthlySetup(d,monthlyBase(),{},x=>x,briefOver);
+ const m=JSON.parse(fs.readFileSync(path.join(d,'publication','issues.json'),'utf8'));
+ before(d,m);
+ if(noPrev){m.editions=m.editions.filter(e=>e.path!=='monthly/2026-10/index.html');fs.rmSync(path.join(d,'monthly','2026-10'),{recursive:true,force:true})}
+ const edition={path:'monthly/2026-11/index.html',claims_file:'publication/claims/monthly-2026-11.json',indexed_weeklies:[],indexed_through:'2026-12-02'};
+ m.editions.push(edition);
+ fs.writeFileSync(path.join(d,'publication','claims','monthly-2026-11.json'),JSON.stringify(claims));
+ const loaded=m.editions.map(e=>({...e,claims:JSON.parse(fs.readFileSync(path.join(d,e.claims_file),'utf8'))}));
+ let html;try{html=r.renderMonthlyEdition({period:'2026-11',claims,...edition,context:r.monthlyContext({...edition,period:'2026-11'},loaded)})}catch(e){html='<html><main><article></article></main></html>'}
+ fs.mkdirSync(path.join(d,'monthly','2026-11'),{recursive:true});fs.writeFileSync(path.join(d,'monthly','2026-11','index.html'),transform(html));
+ fs.writeFileSync(path.join(d,'publication','issues.json'),JSON.stringify({schema_version:1,editions:m.editions}));
+ // Re-render the October page too: its 下一期 link now points to November.
+ if(!noPrev){const oct=loaded.find(e=>e.path==='monthly/2026-10/index.html');fs.writeFileSync(path.join(d,oct.path),r.renderMonthlyEdition({period:'2026-10',...oct,context:r.monthlyContext(oct,loaded)}))}
+ rerenderDailies(d);
+ return {html,result:validate(d)};
+}
+test('10 月號補遺 control: class A rows and class B lines render after the background and pass',t=>{
+ const d=setup();t.after(()=>fs.rmSync(d,{recursive:true,force:true}));
+ const {html,result}=addendumSetup(d,addendumBase());
+ assert.deepEqual(result.errors,[]);
+ for(const s of ['<a href="#sec-addendum">10 月號補遺（2）</a>','<section id="sec-addendum"><h3>10 月號補遺</h3><p>每日檢索依期刊 ISSN 篩選有漏洞（10-10～10-17 全部期刊未篩、10-18 起 26 刊未篩），已於 2026-11-17 修正；',
+  '<h4>A 類（AI 素養核心，逐篇）</h4><table>','<tr id="item-a1"><td rowspan="2" data-col="num">補遺 1</td><td rowspan="2" data-col="kind" data-kind="research"><span>補遺研究</span>',
+  '<h4>B 類（相關研究，簡列）</h4><ul><li id="item-a2"><p>補遺 2｜研究・同儕審查論文｜2026-10-14｜中小學｜中文譯名：合成補遺乙｜DOI：10.1234/ad2</p><p data-claim-id="AD2">',
+  '<tr id="item-1">','、10 月號補遺 2 則（A 1、B 1）','非中小學研究 0／1 則'])assert.ok(html.includes(s),s);
+ assert.ok(html.indexOf('id="sec-addendum"')>html.indexOf('id="sec-reflection"')&&html.indexOf('id="sec-addendum"')<html.indexOf('id="sec-tw"'),'after the background, before the Taiwan area');
+ // An issue without addendum items shows no section and no contents entry.
+ const e=setup();t.after(()=>fs.rmSync(e,{recursive:true,force:true}));
+ const none=addendumSetup(e,[nov('NR1','research')]);assert.deepEqual(none.result.errors,[]);
+ assert.ok(!none.html.includes('sec-addendum')&&!none.html.includes('補遺'));
+});
+test('10 月號補遺: tampered section text, numbering or anchors are refused',t=>{
+ for(const f of [h=>h.replace('10 月號補遺（2）','10 月號補遺（3）'),h=>h.replace('id="item-a2"','id="item-2"'),h=>h.replace('id="item-a1"','id="item-x1"'),h=>h.replace(/<li id="item-a2">.*?<\/li>/,''),h=>h.replace('2026-11-17 修正','2026-11-10 修正'),h=>h.replace('（A 1、B 1）','（A 2、B 0）'),h=>h.replace('<p>補遺 2｜研究・同儕審查論文','<p>補遺 2｜研究・預印本')]){
+  const d=setup();t.after(()=>fs.rmSync(d,{recursive:true,force:true}));
+  assert.equal(addendumSetup(d,addendumBase(),{transform:f}).result.ok,false,String(f));
+ }
+});
+const addendumBad={
+ 'first disclosed in this issue\'s window':[c=>c.map(x=>x.claim_id==='AD1'?{...x,first_disclosed_on:'2026-11-03',publication_date:'2026-11-03'}:x),'previous issue\'s window 2026-09-30 to 2026-10-31'],
+ 'first disclosed before the previous window':[c=>c.map(x=>x.claim_id==='AD1'?{...x,first_disclosed_on:'2026-09-29',publication_date:'2026-09-29'}:x),'previous issue\'s window'],
+ 'month precision':[c=>c.map(x=>x.claim_id==='AD1'?{...x,date_precision:'month',first_disclosed_on:'2026-10',publication_date:'2026-10',claim_text:'《Synthetic source AD1》說明：原文標示 2026 年 10 月。'+M_END}:x),'date_precision month applies only'],
+ 'class C':[c=>c.map(x=>x.claim_id==='AD1'?{...x,ai_lit_class:'C'}:x),'must be AI literacy class A or B'],
+ 'higher-education audience':[c=>c.map(x=>x.claim_id==='AD1'?{...x,audience:'higher_ed'}:x),'limited to K-12 and other education stakeholders'],
+ 'teacher-education audience':[c=>c.map(x=>x.claim_id==='AD2'?{...x,audience:'teacher_ed'}:x),'limited to K-12 and other education stakeholders'],
+ 'not a research article':[c=>c.map(x=>x.claim_id==='AD1'?{...x,kind:'news_policy',source_document_type:'official_guidance'}:x),'peer-reviewed article or preprint'],
+ 'class B text too long':[c=>c.map(x=>x.claim_id==='AD2'?{...x,claim_text:'《Synthetic source AD2》'+'甲'.repeat(110)+M_END}:x),'class B addendum text must be at most 120'],
+ 'repeats an October background item':[c=>c.map(x=>x.claim_id==='AD1'?{...x,source_url:'https://example.org/m/B1',evidence_source_url:'https://example.org/m/B1'}:x),'AD1: source already published in monthly/2026-10/ B1'],
+ 'repeats an October Taiwan document':[c=>c.map(x=>x.claim_id==='AD1'?{...x,source_url:'https://example.org/m/TC1/',evidence_source_url:'https://example.org/m/TC1/'}:x),'AD1: source already published in monthly/2026-10/ TC1'],
+ 'repeats an October research item':[c=>c.map(x=>x.claim_id==='AD1'?{...x,source_url:'https://www.example.org/m/R1',evidence_source_url:'https://www.example.org/m/R1'}:x),'AD1: source already published in monthly/2026-10/ R1'],
+ 'repeats a daily item':[c=>c.map(x=>x.claim_id==='AD1'?{...x,source_url:'https://example.org/daily-1',evidence_source_url:'https://example.org/daily-1'}:x),'AD1: source already published in daily/2026-10-12/'],
+ 'repeats another item of this issue':[c=>c.map(x=>x.claim_id==='AD1'?{...x,source_url:'https://example.org/m/NR1',evidence_source_url:'https://example.org/m/NR1'}:x),'AD1: addendum source is already another item of this issue'],
+ 'two addendum items of one DOI':[c=>c.map(x=>x.claim_id==='AD2'?{...x,doi:'https://doi.org/10.1234/AD1'}:x),'addendum source is already another item of this issue'],
+ 'Taiwan region':[c=>c.map(x=>x.claim_id==='AD1'?{...x,region:'tw'}:x),'region tw belongs exactly to the Taiwan sections'],
+ 'research item from before the period outside the addendum':[c=>c.map(x=>x.claim_id==='NR1'?{...x,first_disclosed_on:'2026-10-20',publication_date:'2026-10-20'}:x),'NR1: research item must be first disclosed within 2026-11-01 to 2026-11-30']
+};
+for(const [name,[mutate,message]] of Object.entries(addendumBad))test('10 月號補遺 refuses: '+name,t=>{
+ const d=setup();t.after(()=>fs.rmSync(d,{recursive:true,force:true}));
+ const {result}=addendumSetup(d,mutate(addendumBase()));
+ assert.equal(result.ok,false,name);assert.ok(result.errors.some(e=>e.includes(message)),result.errors.join('\n'));
+});
+test('10 月號補遺 refuses a weekly source matched by DOI',t=>{
+ const d=setup();t.after(()=>fs.rmSync(d,{recursive:true,force:true}));
+ const {result}=addendumSetup(d,addendumBase(),{briefOver:{doi:'10.1234/AD1'}});
+ assert.ok(result.errors.some(e=>e.includes('AD1: source already published in weekly/2026-10-09_10-15/')),result.errors.join('\n'));
+});
+test('10 月號補遺 needs the previous month registered as a sectioned monthly',t=>{
+ const d=setup();t.after(()=>fs.rmSync(d,{recursive:true,force:true}));
+ const {result}=addendumSetup(d,addendumBase(),{noPrev:true});
+ assert.ok(result.errors.some(e=>e.includes('AD1: addendum needs the previous issue (2026-10) registered as a sectioned monthly')),result.errors.join('\n'));
+});
+test('10 月號補遺 only for a period with MONTHLY_ADDENDUM_NOTE: an October addendum is refused by the renderer and the gate',t=>{
+ const d=setup();t.after(()=>fs.rmSync(d,{recursive:true,force:true}));
+ const r=require('./render-site.js');
+ assert.equal(Object.prototype.hasOwnProperty.call(r.MONTHLY_ADDENDUM_NOTE,'2026-10'),false);
+ const c=[...monthlyBase(),mResearch('AD9','addendum',{first_disclosed_on:'2026-09-15',publication_date:'2026-09-15'})];
+ assert.throws(()=>r.renderMonthlyEdition({period:'2026-10',claims:c,indexed_weeklies:[],context:{}}),/MONTHLY_ADDENDUM_NOTE/);
+ const {result}=monthlySetup(d,c);
+ assert.ok(result.errors.some(e=>e.includes('AD9: addendum items are allowed only for a period with a MONTHLY_ADDENDUM_NOTE entry')),result.errors.join('\n'));
+ // The renderer refuses, so no full page exists; a hand-made page is refused as well.
+ assert.ok(result.errors.some(e=>e.includes('monthly/2026-10/index.html: sectioned monthly page must be the full renderer page')),result.errors.join('\n'));
+});
+test('10 月號補遺 reverse check: a later daily may not repeat an addendum item',t=>{
+ const d=setup();t.after(()=>fs.rmSync(d,{recursive:true,force:true}));
+ assert.deepEqual(addendumSetup(d,addendumBase()).result.errors,[]);
+ const {renderDailyEdition}=require('./render-site.js');
+ const later={...dailyLow,claim_id:'D20261205-01',source_url:'https://doi.org/10.1234/ad1',evidence_source_url:'https://doi.org/10.1234/ad1',first_disclosed_on:'2026-12-01',publication_date:'2026-12-01',checked_at:'2026-12-05',claim_text:'來源機構：Example Institution；資料標題：Synthetic school AI announcement；來源刊登日：2026-12-01。'};
+ fs.mkdirSync(path.join(d,'daily','2026-12-05'),{recursive:true});fs.writeFileSync(path.join(d,'daily','2026-12-05','index.html'),renderDailyEdition({date:'2026-12-05',claims:[later]}));
+ fs.writeFileSync(path.join(d,'publication','claims','daily-2026-12-05.json'),JSON.stringify([later]));
+ const m=JSON.parse(fs.readFileSync(path.join(d,'publication','issues.json'),'utf8'));m.editions.push({path:'daily/2026-12-05/index.html',claims_file:'publication/claims/daily-2026-12-05.json',publication_mode:'ai_low_risk_source_facts'});fs.writeFileSync(path.join(d,'publication','issues.json'),JSON.stringify(m));
+ const errs=validate(d).errors;
+ assert.ok(errs.some(e=>e.startsWith('publication/claims/daily-2026-12-05.json D20261205-01: source already published in monthly/2026-11/ AD1')),errs.join('\n'));
+ assert.ok(!errs.some(e=>e.startsWith('monthly/')),errs.join('\n'));
+});
+test('gate context: a November issue lists last month\'s late daily items (上月補列) exactly as the renderer does',t=>{
+ const d=setup();t.after(()=>fs.rmSync(d,{recursive:true,force:true}));
+ const {renderDailyEdition}=require('./render-site.js');
+ const late={...dailyLow,claim_id:'D20261104-01',source_url:'https://example.org/late-1',evidence_source_url:'https://example.org/late-1',first_disclosed_on:'2026-10-31',publication_date:'2026-10-31',checked_at:'2026-11-04',claim_text:'來源機構：Example Institution；資料標題：Synthetic school AI announcement；來源刊登日：2026-10-31。'};
+ const before=(dir,m)=>{fs.mkdirSync(path.join(dir,'daily','2026-11-04'),{recursive:true});fs.writeFileSync(path.join(dir,'daily','2026-11-04','index.html'),renderDailyEdition({date:'2026-11-04',claims:[late]}));
+  fs.writeFileSync(path.join(dir,'publication','claims','daily-2026-11-04.json'),JSON.stringify([late]));m.editions.push({path:'daily/2026-11-04/index.html',claims_file:'publication/claims/daily-2026-11-04.json',publication_mode:'ai_low_risk_source_facts'})};
+ const {html,result}=addendumSetup(d,addendumBase(),{before});
+ assert.deepEqual(result.errors,[]);
+ assert.ok(html.includes('<h4>上月補列（首次公開於上月、上期月報出刊後才刊出）（1 則）</h4>'));
+});

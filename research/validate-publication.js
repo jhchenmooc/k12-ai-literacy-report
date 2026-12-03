@@ -131,7 +131,7 @@ function matchBody(document,claims,issueDate,issuePath,issue={}){
   if(node.nodeName==="#comment"||node.nodeName==="#documentType")errors.push("comments/declarations unsupported within main");
   if(node.tagName&&!safeTags.has(node.tagName))errors.push("unsupported HTML tag in main: "+node.tagName);
   if(node.tagName&&node.namespaceURI!==HTML_NS)errors.push("non-HTML namespace unsupported within main");
-  if((node.attrs||[]).some(a=>a.namespace||!(node===main?((a.name==="id"&&a.value==="content")||(a.name==="class"&&a.value==="content")):["data-claim-id","href","datetime","colspan","rowspan","scope"].includes(a.name)||(["data-claim-tags","data-claim-kind"].includes(a.name)&&node.tagName==="p")||(a.name==="data-kind"&&node.tagName==="p"&&attr(node,"data-claim-kind")!==undefined)||(a.name==="data-kind"&&node.tagName==="td"&&["policy","research","background","tw"].includes(a.value))||(a.name==="id"&&node.tagName==="tr"&&/^item-(\d+|b\d+|t\d+|c\d+|d\d+|f\d+)$/.test(a.value))||(issuePath.startsWith("weekly/")&&a.name==="id"&&node.tagName==="li"&&/^item-[tpr]?\d+$/.test(a.value))||(issuePath.startsWith("weekly/")&&a.name==="data-col"&&node.tagName==="td"&&["num","kind","date","tags","content"].includes(a.value))||(issuePath.startsWith("daily/")&&node.tagName==="p"&&((a.name==="id"&&/^[A-Za-z0-9_-]+$/.test(a.value)&&attr(node,"data-claim-kind")===a.value)||(a.name==="data-claim-links"&&/^[A-Za-z0-9_-]+$/.test(a.value))))||(a.name==="data-region"&&["h2","section"].includes(node.tagName)&&["intl","tw"].includes(a.value))||(a.name==="data-part"&&node.tagName==="section"&&a.value==="overview")||(issuePath.startsWith("weekly/")&&a.name==="id"&&node.tagName==="section"&&/^sec-[a-z_]+$/.test(a.value))||(issuePath.startsWith("monthly/")&&((a.name==="id"&&node.tagName==="section"&&/^sec-[a-z_]+$/.test(a.value))||(a.name==="id"&&node.tagName==="li"&&/^item-[lr]\d+$/.test(a.value))||(a.name==="data-col"&&node.tagName==="td"&&["num","kind","date","audience","tags","content"].includes(a.value)))))))errors.push("dynamic/hidden or unsupported HTML attributes within main");
+  if((node.attrs||[]).some(a=>a.namespace||!(node===main?((a.name==="id"&&a.value==="content")||(a.name==="class"&&a.value==="content")):["data-claim-id","href","datetime","colspan","rowspan","scope"].includes(a.name)||(["data-claim-tags","data-claim-kind"].includes(a.name)&&node.tagName==="p")||(a.name==="data-kind"&&node.tagName==="p"&&attr(node,"data-claim-kind")!==undefined)||(a.name==="data-kind"&&node.tagName==="td"&&["policy","research","background","tw"].includes(a.value))||(a.name==="id"&&node.tagName==="tr"&&/^item-(\d+|b\d+|t\d+|c\d+|d\d+|f\d+)$/.test(a.value))||(issuePath.startsWith("weekly/")&&a.name==="id"&&node.tagName==="li"&&/^item-[tpr]?\d+$/.test(a.value))||(issuePath.startsWith("weekly/")&&a.name==="data-col"&&node.tagName==="td"&&["num","kind","date","tags","content"].includes(a.value))||(issuePath.startsWith("daily/")&&node.tagName==="p"&&((a.name==="id"&&/^[A-Za-z0-9_-]+$/.test(a.value)&&attr(node,"data-claim-kind")===a.value)||(a.name==="data-claim-links"&&/^[A-Za-z0-9_-]+$/.test(a.value))))||(a.name==="data-region"&&["h2","section"].includes(node.tagName)&&["intl","tw"].includes(a.value))||(a.name==="data-part"&&node.tagName==="section"&&a.value==="overview")||(issuePath.startsWith("weekly/")&&a.name==="id"&&node.tagName==="section"&&/^sec-[a-z_]+$/.test(a.value))||(issuePath.startsWith("monthly/")&&((a.name==="id"&&node.tagName==="section"&&/^sec-[a-z_]+$/.test(a.value))||(a.name==="id"&&node.tagName==="li"&&/^item-[lra]\d+$/.test(a.value))||(a.name==="id"&&node.tagName==="tr"&&/^item-a\d+$/.test(a.value))||(a.name==="data-col"&&node.tagName==="td"&&["num","kind","date","audience","tags","content"].includes(a.value)))))))errors.push("dynamic/hidden or unsupported HTML attributes within main");
  }
  /* Daily tag line (manager decision 2026-10-11): a plain <p data-claim-tags="ID"> directly after the
     claim's own element, whose text must equal dailyTagText(claim); at most once per claim, daily only. */
@@ -491,6 +491,8 @@ function monthlyStructureSectioned(claims,period,ctx={}){
  const resolve=id=>byId.get(id)||listed.get(id);
  const others=ctx.otherKeys||new Map(),inWin=d=>isoDate(d)&&d>=w.start&&d<=w.end;
  const lastDay=Date.parse(w.end+"T00:00:00Z");
+ // Sources of this issue's items, so an addendum item is not also another item of the same issue.
+ const owners=new Map();for(const c of list)if(!isAnalysis(c))for(const k of sourceKeys(c)){if(!owners.has(k))owners.set(k,new Set());owners.get(k).add(c.claim_id)}
  for(const c of list){
   const id=c.claim_id,s=c.section;
   if(!r.MONTHLY_KEYS.includes(s)){errors.push(id+": monthly claim section must be one of "+r.MONTHLY_KEYS.join(", "));continue}
@@ -523,7 +525,7 @@ function monthlyStructureSectioned(claims,period,ctx={}){
   if(c.supporting_claim_ids!==undefined&&!isAnalysis(c))errors.push(id+": supporting_claim_ids only apply to editorial analysis");
   if(c.related_claim_ids!==undefined&&!["background","tw_compare"].includes(s))errors.push(id+": related_claim_ids only apply to background and Taiwan documents");
   // An international study with a Taiwan sample is listed again in the Taiwan area (joint review E2b).
-  if(c.taiwan_sample!==undefined&&(c.taiwan_sample!==true||c.kind!=="research"||!["research","scholars","background"].includes(s)))errors.push(id+": taiwan_sample marks an international research, scholar or background study");
+  if(c.taiwan_sample!==undefined&&(c.taiwan_sample!==true||c.kind!=="research"||!["research","scholars","background","addendum"].includes(s)))errors.push(id+": taiwan_sample marks an international research, scholar or background study");
   // Dates (month precision only where the original prints year and month).
   if(c.date_precision!==undefined){
    // Only official documents and Taiwan journals print a month without a day (plan §5).
@@ -559,6 +561,20 @@ function monthlyStructureSectioned(claims,period,ctx={}){
   if(s==="tw_research"){
    if(!["k12","other_stakeholders"].includes(c.audience))errors.push(id+": Taiwan research is limited to K-12 and other education stakeholders");
    if(issue.taiwan_journals_not_searched===true)errors.push(id+": taiwan_journals_not_searched contradicts Taiwan research items");
+  }
+  // Last issue's addendum (manager agreed 2026-11-18, implementation approved 2026-12-02): research first disclosed in
+  // the previous issue's window that no daily, weekly or monthly carried; allowed only for a period named in MONTHLY_ADDENDUM_NOTE.
+  if(s==="addendum"){
+   const prev=(issue.monthlyContext||{}).prev;
+   if(!Object.prototype.hasOwnProperty.call(r.MONTHLY_ADDENDUM_NOTE,period))errors.push(id+": addendum items are allowed only for a period with a MONTHLY_ADDENDUM_NOTE entry in render-site.js");
+   if(!prev||prev.month!==w.prev)errors.push(id+": addendum needs the previous issue ("+w.prev+") registered as a sectioned monthly");
+   else if(c.date_precision===undefined&&!(isoDate(c.first_disclosed_on)&&c.first_disclosed_on>=prev.start&&c.first_disclosed_on<=prev.end))errors.push(id+": addendum item must be first disclosed within the previous issue's window "+prev.start+" to "+prev.end);
+   if(c.kind!=="research"||!["peer_reviewed_article","preprint"].includes(c.source_document_type))errors.push(id+": addendum item must be a peer-reviewed article or preprint (kind research)");
+   if(!["A","B"].includes(c.ai_lit_class))errors.push(id+": addendum item must be AI literacy class A or B");
+   if(!["k12","other_stakeholders"].includes(c.audience))errors.push(id+": addendum is limited to K-12 and other education stakeholders");
+   if(c.ai_lit_class==="B"&&withoutEnd(c.claim_text).length>r.MONTHLY_ADDENDUM_B_MAX)errors.push(id+": class B addendum text must be at most "+r.MONTHLY_ADDENDUM_B_MAX+" characters before the AI disclosure");
+   for(const k of sourceKeys(c))if((ctx.addendumKeys||new Map()).has(k))errors.push(id+": source already published in "+ctx.addendumKeys.get(k));
+   if([...sourceKeys(c)].some(k=>[...(owners.get(k)||[])].some(x=>x!==id)))errors.push(id+": addendum source is already another item of this issue");
   }
   // Not a repeat of a daily, weekly or another monthly item.
   if(MONTHLY_ITEM_SECTIONS.includes(s)||s==="scholars")for(const k of sourceKeys(c))if(others.has(k))errors.push(id+": source already published in "+others.get(k));
@@ -716,7 +732,8 @@ function validate(root){
   const dom=parsed(html);errors.push(...dom.errors.map(e=>p+": "+e));
   errors.push(...staticHtmlSafety(dom.document,p));
   const renderer=require("./render-site.js"),period=p.split("/")[1],monthlySec=p.startsWith("monthly/")&&renderer.monthlySectioned(issue);
-  const monthlyContext=monthlySec?renderer.monthlyContext(issue,loaded()):undefined;
+  // The period comes from the path: without it the context finds no previous issue (上月補列 and the addendum window).
+  const monthlyContext=monthlySec?renderer.monthlyContext({...issue,period},loaded()):undefined;
   if(daily&&!dailyLinkMap)dailyLinkMap=renderer.dailyBacklinks(loaded());
   errors.push(...matchBody(dom.document,data,issueDate,p,{...issue,weeklyPeriods,monthlyContext,dailyLinks:daily?dailyLinkMap:undefined}).map(e=>p+": "+e));
   if(p.startsWith("monthly/")){
@@ -728,9 +745,11 @@ function validate(root){
     if(!Array.isArray(idx)||new Set(idx).size!==idx.length||!idx.every(x=>typeof x==="string"&&weeklyPeriods.includes(x)))errors.push(p+": indexed_weeklies must list distinct registered weekly periods");
     if(!isoDate(through)||(w&&through<w.end))errors.push(p+": indexed_through must be a real date on or after the period end (dailies listed up to that date)");
     // Earlier publications only: dailies up to indexed_through, the listed weeklies and earlier monthlies.
-    const others=keysOf(p,(ch,c,e)=>(ch==="daily"&&e.path.slice(6,16)<=String(through))||(ch==="weekly"&&Array.isArray(idx)&&idx.includes(e.path.split("/")[1]))||(ch==="monthly"&&e.path.split("/")[1]<period&&["policy","research","tw_policy","tw_research","scholars"].includes(c.section)));
+    const others=keysOf(p,(ch,c,e)=>(ch==="daily"&&e.path.slice(6,16)<=String(through))||(ch==="weekly"&&Array.isArray(idx)&&idx.includes(e.path.split("/")[1]))||(ch==="monthly"&&e.path.split("/")[1]<period&&["policy","research","tw_policy","tw_research","scholars","addendum"].includes(c.section)));
+    // An addendum item is checked against every earlier monthly (all sections), the dailies up to indexed_through and every weekly that began by then.
+    const addendumKeys=keysOf(p,(ch,c,e)=>(ch==="daily"&&e.path.slice(6,16)<=String(through))||(ch==="weekly"&&String((renderer.periodRange("weekly",e.path.split("/")[1])||{}).start||"9999")<=String(through))||(ch==="monthly"&&e.path.split("/")[1]<period));
     const reflectKeys=keysOf(p,(ch,c,e)=>ch==="monthly"&&e.path.split("/")[1]<period&&c.section==="reflection");
-    errors.push(...monthlyStructureSectioned(data,period,{issue:{...issue,monthlyContext},otherKeys:others,reflectKeys}).map(e=>q+" "+e));
+    errors.push(...monthlyStructureSectioned(data,period,{issue:{...issue,monthlyContext},otherKeys:others,reflectKeys,addendumKeys}).map(e=>q+" "+e));
    }else errors.push(...monthlyStructure(data).map(e=>q+" "+e));
   }
   if(issue.indexed_weeklies!==undefined&&!p.startsWith("monthly/"))errors.push(p+": indexed_weeklies applies only to a monthly edition");
@@ -738,7 +757,7 @@ function validate(root){
   if(p.startsWith("weekly/")||daily){
    // A later weekly or daily does not repeat an item a monthly already carried (monthlies indexed before it).
    const own=daily?issueDate:(renderer.periodRange("weekly",period)||{}).start||"";
-   const monthlyKeys=keysOf(p,(ch,c,e)=>ch==="monthly"&&isoDate(e.indexed_through)&&e.indexed_through<own&&["policy","research","tw_policy","tw_research","scholars"].includes(c.section));
+   const monthlyKeys=keysOf(p,(ch,c,e)=>ch==="monthly"&&isoDate(e.indexed_through)&&e.indexed_through<own&&["policy","research","tw_policy","tw_research","scholars","addendum"].includes(c.section));
    for(const c of data)if(c&&(daily||["featured","briefs","late","taiwan"].includes(c.weekly_section)))for(const k of sourceKeys(c))if(monthlyKeys.has(k))errors.push(q+" "+c.claim_id+": source already published in "+monthlyKeys.get(k));
   }
   if(p.startsWith("weekly/")){
