@@ -11,8 +11,71 @@
     "high_risk": "hold",
     "source_required": true
   },
-  "items": [],
-  "search_runs": [],
+  "items": [
+    {
+      "candidate_id": "W2026-12-04-A01",
+      "category": "research",
+      "source_url": "https://doi.org/10.1007/s10639-026-14189-5",
+      "source_title": "Questioning patterns of student-generative artificial intelligence chatbot interaction in the teacher-guided virtual inquiry-based learning",
+      "source_organization": "Education and Information Technologies（Springer）",
+      "source_publication_date": "2026-12-03",
+      "source_locator": "出版社文章頁（link.springer.com，2026-12-04 讀取 200）：Published: 03 December 2026；摘要歸屬：Abstract 第 2、3、4、9 句",
+      "discovered_on": "2026-12-04",
+      "discovery_batch_id": "2026-12-04-daily-1",
+      "first_disclosed_on": "2026-12-03",
+      "source_updates": [],
+      "original_excerpt": "This study examined student–chatbot questioning during teacher-guided virtual inquiry on direct current circuits with 120 Grade 9 students across four physics classes. … Drawing on epistemic cognition, we analyzed 255 chatbot queries produced by 90 students in terms of communicative intent, cognitive level, and task alignment, and examined their temporal distribution. … The results show that concept checking and extraneous prompts were the two most common categories, whereas mechanism-focused inquiry, troubleshooting, pattern seeking, technical-support questions, and social talk were comparatively rare. … Overall, students used GenAI primarily to confirm answers and complete procedural steps rather than to iteratively build and test explanations.",
+      "source_checked": true,
+      "claim_text": "來源機構：Education and Information Technologies（Springer）；資料標題：Questioning patterns of student-generative artificial intelligence chatbot interaction in the teacher-guided virtual inquiry-based learning；來源刊登日：2026-12-03。作者摘要報告：研究探討九年級學生在教師引導的直流電路虛擬探究中，如何向生成式 AI 聊天機器人提問；對象為四個物理班 120 名學生，分析其中 90 人提出的 255 則提問；作者報告概念確認與無關提示最常見，學生主要用生成式 AI 確認答案與完成程序步驟，而非用來反覆建構與檢驗解釋。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "同儕審查期刊論文（Education and Information Technologies，監測清單 J05）；四個物理班 120 名九年級學生的課堂提問紀錄分析，摘要未寫國別（作者單位在中國與泰國）；描述性分析，非介入成效研究。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "監測清單 J05；第一輪 2026-12-04 子代理以 Crossref 監測期刊 ISSN 查詢列出（Crossref 無摘要）並讀 Springer 頁（200；Published: 03 December 2026）；本 session 擇摘要第 2、3、4、9 句撰寫中文摘要與中文譯名；第二輪 2026-12-04 由隔離子代理逐句對照出版社頁。同一模型，非獨立審閱。",
+      "ai_lit_class": "A",
+      "ai_lit_dims": [
+        "S-LRN",
+        "S-BAS"
+      ],
+      "ai_lit_note": "研究重點為九年級學生在科學探究中向生成式 AI 聊天機器人提問的行為，依範圍準則 B 列範例「學生使用 AI 時的提問、查證或依賴行為（若重點在這些行為，可判 A）」判 A，對應 S-LRN「應用AI工具強化領域學習」、S-BAS「運用提示詞優化AI互動」",
+      "audience": "k12",
+      "doi": "10.1007/s10639-026-14189-5",
+      "screening_note": "Verified 2026-12-04 for daily brief 2026-12-04.",
+      "verification_completed_on": "2026-12-04"
+    }
+  ],
+  "search_runs": [
+    {
+      "batch_id": "2026-12-04-daily-1",
+      "searched_on": "2026-12-04",
+      "lookback_days": 7,
+      "lookback_days_target": 30,
+      "sources": [
+        {
+          "group": "research-doi",
+          "query": "Crossref filter=from-created-date:2026-12-03,until-created-date:2026-12-04,type:journal-article, six query.bibliographic sets, proceedings-article set, watchlist-ISSN sets (J01-J53); pedagogical AI agent sets on Crossref, OpenAlex and arXiv; arXiv API four sets (HTTP 200); cs.CY/cs.HC new listings (3 Dec batch); alphaXiv; publisher pages one try each (Springer, Frontiers, BMC, PEMJ 200; MDPI 403, not bypassed)",
+          "status": "ok"
+        },
+        {
+          "group": "official-policy",
+          "query": "GOV.UK DfE/Ofqual/Ofsted Content API and AI cross-search, DfE consultation hub, Federal Register (ED filter, ED x AI, 'AI literacy', 12-03 and 12-04 issues, public inspection), MEXT RSS and press (mext_02412 unchanged), China MOE (news, work updates, press, document search) and gov.cn latest policies, HK info.gov.hk 12-03 and 12-04, MOE Korea (200 on second try), KICE press and research board, KERIS, UNESCO newsroom, Eurydice; seven-day look-back",
+          "status": "ok"
+        },
+        {
+          "group": "taiwan-central",
+          "query": "MOE RSS, ED2700/ED2600/ED2800 RSS, K12EA news, Executive Yuan gazette open data (115-12-03), Executive Yuan news RSS and HTML list, NSTC RSS, MODA press releases page 1",
+          "status": "ok"
+        }
+      ],
+      "discovered": 1,
+      "added": 1,
+      "duplicates": 0
+    }
+  ],
   "item_template": {
     "candidate_id": "",
     "category": "news_policy_or_research",
