@@ -1969,6 +1969,8 @@
 | KB-2026-0658 — [Multiple sources of perceived support and self-reported artificial intelligence literacy among secondary school students: the roles of need satisfaction and autonomous motivation](https://doi.org/10.1080/10494820.2026.2764526) | journal_article | 2026-12-02 | bibliographic_checked |
 | KB-2026-0659 — [Misconceptions of generative AI: Busting the myths in middle school](https://doi.org/10.1080/15391523.2026.2761387) | journal_article | 2026-12-01 | bibliographic_checked |
 | KB-2026-0660 — [Questioning patterns of student-generative artificial intelligence chatbot interaction in the teacher-guided virtual inquiry-based learning](https://doi.org/10.1007/s10639-026-14189-5) | journal_article | 2026-12-03 | bibliographic_checked |
+| KB-2026-0661 — [Secondary Students' Intention to Use AI Tools for Learning: An Extended UTAUT Model With SEM and fsQCA](https://doi.org/10.1111/ejed.70967) | journal_article | 2026-12-03 | bibliographic_checked |
+| KB-2026-0662 — [학교에서 대학까지, 교육부·과기정통부가 인공지능 인재양성을 뒷받침합니다](https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&lev=0&m=020402&s=moe&boardSeq=107991) | government_announcement | 2026-12-04 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown

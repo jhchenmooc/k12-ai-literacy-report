@@ -1,0 +1,4 @@
+European Journal of Education (Wiley) | 2026-12-03 | Secondary Students' Intention to Use AI Tools for Learning: An Extended UTAUT Model With SEM and fsQCA | https://doi.org/10.1111/ejed.70967 | Crossref works record read 2026-12-05; publisher page returned a Cloudflare verification page (HTTP 403) to automated requests (not bypassed); first-disclosure date per Crossref published-online; no earlier version found
+Crossref: published-online 2026-12-03; European Journal of Education 62(1), article e70967 (print issue 2027-03; open access CC BY 4.0); authors Zhenni He, Ting Liu, Patrick Pang (Faculty of Applied Sciences, Macao Polytechnic University, Macao, China)
+Crossref abstract sentence (abstract sentence 4, from the publisher-deposited Crossref abstract; not read from the publisher page):
+Survey responses from 5376 secondary students in Macao were analysed using Structural Equation Modelling (SEM) and fuzzy‐set Qualitative Comparative Analysis (fsQCA).
