@@ -572,7 +572,8 @@ function monthlyStructureSectioned(claims,period,ctx={}){
    if(c.kind!=="research"||!["peer_reviewed_article","preprint"].includes(c.source_document_type))errors.push(id+": addendum item must be a peer-reviewed article or preprint (kind research)");
    if(!["A","B"].includes(c.ai_lit_class))errors.push(id+": addendum item must be AI literacy class A or B");
    if(!["k12","other_stakeholders"].includes(c.audience))errors.push(id+": addendum is limited to K-12 and other education stakeholders");
-   if(c.ai_lit_class==="B"&&withoutEnd(c.claim_text).length>r.MONTHLY_ADDENDUM_B_MAX)errors.push(id+": class B addendum text must be at most "+r.MONTHLY_ADDENDUM_B_MAX+" characters before the AI disclosure");
+   // The source title is bibliographic, not this issue's own text: it does not count toward the class B limit (manager 2026-12-03).
+   if(c.ai_lit_class==="B"&&withoutEnd(c.claim_text).replace(String(c.source_title||""),"").length>r.MONTHLY_ADDENDUM_B_MAX)errors.push(id+": class B addendum text must be at most "+r.MONTHLY_ADDENDUM_B_MAX+" characters before the AI disclosure, not counting the source title");
    for(const k of sourceKeys(c))if((ctx.addendumKeys||new Map()).has(k))errors.push(id+": source already published in "+ctx.addendumKeys.get(k));
    if([...sourceKeys(c)].some(k=>[...(owners.get(k)||[])].some(x=>x!==id)))errors.push(id+": addendum source is already another item of this issue");
   }
