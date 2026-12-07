@@ -1,4 +1,4 @@
-# 每日短訊查核紀錄：2026-12-07（0 則）
+# 每日短訊查核紀錄：2026-12-07（例行 0 則；管理者決定後補發 4 則）
 
 > 每日短訊例行作業，由排程觸發，在每日短訊專用 session 執行。今天週一。
 > - **檢索：** 三個子代理分頭執行（國際研究、國際政策、臺灣中央來源），判讀由本 session 複核。只查一次。
@@ -83,3 +83,18 @@
 | 1 | https://doi.org/10.1111/ejed.70967 （J49；D20261205-01 書目型；12-05 列） | Wiley 文章頁摘要截圖或全文 PDF（開放取用，可升作者摘要型） | 12-10 |
 | 2 | 12-03 週四政策列表掃描（見 2026-12-03-daily-check；FTC 列略過）；12-03 列 | 各站 11-26 以後與中小學 AI 相關的新項目 | 12-10 |
 | 3 | https://unesdoc.unesco.org/ark:/48223/pf0000400135_eng ；12-03 列 | UNESCO IITE 報告出版日期（反思池用） | 今日（12-07）到期 |
+
+## 管理者決定後補發（2026-12-07 晚）
+
+- **管理者決定：** 2026-12-07 在文獻 session 對本 session 累積待決項目回覆「照建議」（文獻 session 轉知），並同日在本 session 指示「用composition」續行發布。依建議：
+  - 收：BMC Pediatrics 08124（12-04 列）、Journal of Interdisciplinary Studies in Education nt0wan17（12-06 列）、Journal of General Education and Humanities gehu.v5i6.2196、MOJET 682（12-07 列）。
+  - 不收：Frontiers in Psychology 2024512；PEMJ 650704／650705／650803／650702（不擴大 10-18 只收菲律賓高中教師的例外）；SOCIAL PRISM 362；Al-Fatih 2026.30.04.20、.05。
+  - 轉月報背景：英國 DfE〈Early years safeguarding: digital device, AI and data protection〉；美國教育部撤銷 118 份指引（FR 2026-24677，含 2024 OCR AI 指引）。
+- **本期原為 0 則、未建頁；補發 4 則時建立 2026-12-07 每日頁。** 四篇首次公開均在 7 天內（12-03、12-03、12-06、12-06）。
+  - **D20261207-01** BMC Pediatrics `10.1186/s12887-026-08124-3`（清單外）：美國 1,510 名 9～17 歲青少年（另 457 名大學年齡次樣本）的 AI 覺察、使用與知覺影響社經差異；A（S-BAS），k12；數值不寫入。KB-2026-0663。
+  - **D20261207-02** Journal of Interdisciplinary Studies in Education `10.32674/nt0wan17`（清單外）：印尼三所中等職業學校十年級 197 名學生的教師引導 AI 輔助個人化學習多個案研究；B（S-LRN、T-TEA），k12；成效不寫入。KB-2026-0664。
+  - **D20261207-03** Journal of General Education and Humanities `10.58421/gehu.v5i6.2196`（清單外，依 11-02 決定逐篇判斷）：印尼東爪哇 42 名小學教師的生成式 AI 授業研究專業發展；A（T-PD、T-TEA），k12；單組前後測成效不寫入。KB-2026-0665。
+  - **D20261207-04** Malaysian Online Journal of Educational Technology `10.52380/mojet.2027.15.1.682`（清單外）：土耳其 25 名六年級學生的 AI 積木程式探索性個案研究；A（S-BAS），k12；第 5 句成效不寫入。KB-2026-0666。
+  - 候選 W2026-12-04-A04～A07。
+- **第二輪：** 隔離子代理逐句對照出版社頁。BMC：範圍說明「橫斷」無原文依據，刪除；JISE：範圍說明改為「摘要未述對照組」；GEHU：摘要改為「旨在檢視……的作用」以貼近研究目的；MOJET：通過。同一模型，非獨立審閱。
+- **仍待補：** EJED 70967 摘要（12-10 到期）；12-03 週四政策列表掃描（12-10 到期）。

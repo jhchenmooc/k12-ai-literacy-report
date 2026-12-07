@@ -1971,6 +1971,10 @@
 | KB-2026-0660 — [Questioning patterns of student-generative artificial intelligence chatbot interaction in the teacher-guided virtual inquiry-based learning](https://doi.org/10.1007/s10639-026-14189-5) | journal_article | 2026-12-03 | bibliographic_checked |
 | KB-2026-0661 — [Secondary Students' Intention to Use AI Tools for Learning: An Extended UTAUT Model With SEM and fsQCA](https://doi.org/10.1111/ejed.70967) | journal_article | 2026-12-03 | bibliographic_checked |
 | KB-2026-0662 — [학교에서 대학까지, 교육부·과기정통부가 인공지능 인재양성을 뒷받침합니다](https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&lev=0&m=020402&s=moe&boardSeq=107991) | government_announcement | 2026-12-04 | bibliographic_checked |
+| KB-2026-0663 — [Adolescents’ AI use and the digital divide: rapid survey evidence following the release of ChatGPT](https://doi.org/10.1186/s12887-026-08124-3) | journal_article | 2026-12-03 | bibliographic_checked |
+| KB-2026-0664 — [AI-supported personalised learning in vocational education: Teacher facilitation and the conditional gains in deeper-learning competencies](https://doi.org/10.32674/nt0wan17) | journal_article | 2026-12-03 | bibliographic_checked |
+| KB-2026-0665 — [Lesson Study for Generative AI Integration Indonesia : Effects on Teachers' Artificial Intelligence Literacy, Instructional Innovation, and Professional Self-Efficacy](https://doi.org/10.58421/gehu.v5i6.2196) | journal_article | 2026-12-06 | bibliographic_checked |
+| KB-2026-0666 — [Exploring Students’ Thinking Skills in AI-Integrated Block-Based Programming Environments](https://doi.org/10.52380/mojet.2027.15.1.682) | journal_article | 2026-12-06 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown
