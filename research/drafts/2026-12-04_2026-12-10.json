@@ -252,6 +252,109 @@
       "doi": "10.52380/mojet.2027.15.1.682",
       "screening_note": "Verified 2026-12-07 for daily brief 2026-12-07.",
       "verification_completed_on": "2026-12-07"
+    },
+    {
+      "candidate_id": "W2026-12-04-A08",
+      "category": "research",
+      "source_url": "https://doi.org/10.3390/bs16122336",
+      "source_title": "Reciprocal Relations Between Generative AI Reliance and Self-Regulated Learning in Early Adolescence: A Three-Wave Random-Intercept Cross-Lagged Panel Study",
+      "source_organization": "Behavioral Sciences（MDPI）",
+      "source_publication_date": "2026-12-06",
+      "source_locator": "首發日依 Crossref published-online（出版社頁讀取失敗：MDPI 回 403）：2026-12-06；Crossref 結構式摘要 Methods 第 1 句（出版者存入，未讀出版社頁）",
+      "discovered_on": "2026-12-08",
+      "discovery_batch_id": "2026-12-08-daily-1",
+      "first_disclosed_on": "2026-12-06",
+      "source_updates": [],
+      "original_excerpt": "At baseline, 1286 Chinese students in Grades 7 to 9 from 27 classes participated.",
+      "source_checked": true,
+      "claim_text": "來源機構：Behavioral Sciences（MDPI）；資料標題：Reciprocal Relations Between Generative AI Reliance and Self-Regulated Learning in Early Adolescence: A Three-Wave Random-Intercept Cross-Lagged Panel Study；來源刊登日：2026-12-06。",
+      "claim_class": "bibliographic",
+      "risk_tier": "low",
+      "scope_limitation": "同儕審查期刊論文（Behavioral Sciences，監測清單 J52）；Crossref 摘要所述為中國 27 班 1,286 名七至九年級學生的三波縱貫調查（三波皆參與 1,122 人），探討生成式 AI 依賴與自我調節學習、課業投入的關係；本則只為書目事實。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "監測清單 J52；第一輪 2026-12-08 子代理以 Crossref 監測期刊 ISSN 查詢列出（MDPI 403，未繞過）；本 session 讀 Crossref 紀錄（published-online 2026-12-06）並取出版者存入的摘要句；第二輪 2026-12-08 由隔離子代理對照 Crossref 紀錄，判定需修正，依建議分類理由改引「AI轉化自我、共同與社會調節」並刪除無摘要支持的 S-ETH。只發書目，列入瀏覽器清單待補摘要。同一模型，非獨立審閱。",
+      "ai_lit_class": "A",
+      "ai_lit_dims": [
+        "S-LRN"
+      ],
+      "ai_lit_note": "國中學生依賴生成式 AI 完成課業與自我調節學習的關係，依範圍準則 B 列範例「學生使用 AI 時的提問、查證或依賴行為（若重點在這些行為，可判 A）」判 A（依篇名與 Crossref 摘要判讀），對應 S-LRN「AI轉化自我、共同與社會調節」",
+      "audience": "k12",
+      "doi": "10.3390/bs16122336",
+      "screening_note": "Verified 2026-12-08 for daily brief 2026-12-08.",
+      "verification_completed_on": "2026-12-08"
+    },
+    {
+      "candidate_id": "W2026-12-04-A09",
+      "category": "research",
+      "source_url": "https://doi.org/10.1111/ejed.70964",
+      "source_title": "How Is Teachers' AI Literacy Associated With Work Engagement? A Job Demands–Resources Theory Perspective on Sequential Indirect Associations",
+      "source_organization": "European Journal of Education（Wiley）",
+      "source_publication_date": "2026-12-06",
+      "source_locator": "首發日依 Crossref published-online（出版社頁讀取失敗：Wiley 回 403）：2026-12-06；Crossref 摘要第 2 句（出版者存入，未讀出版社頁）",
+      "discovered_on": "2026-12-08",
+      "discovery_batch_id": "2026-12-08-daily-1",
+      "first_disclosed_on": "2026-12-06",
+      "source_updates": [],
+      "original_excerpt": "Guided by the personal‐resources perspective of Job Demands–Resources theory, we examined associations among AI literacy, innovation capability, teaching self‐efficacy and work engagement in a cross‐sectional sample of 11,009 primary and secondary school teachers in Shanghai, China.",
+      "source_checked": true,
+      "claim_text": "來源機構：European Journal of Education（Wiley）；資料標題：How Is Teachers' AI Literacy Associated With Work Engagement? A Job Demands–Resources Theory Perspective on Sequential Indirect Associations；來源刊登日：2026-12-06。",
+      "claim_class": "bibliographic",
+      "risk_tier": "low",
+      "scope_limitation": "同儕審查期刊論文（European Journal of Education，監測清單 J49）；Crossref 摘要所述為上海 11,009 名中小學教師的橫斷調查，以結構方程模式探討 AI 素養、創新能力、教學自我效能與工作投入的關聯；本則只為書目事實。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "監測清單 J49；第一輪 2026-12-08 子代理以 Crossref 監測期刊 ISSN 查詢列出（Wiley 403，未繞過）；本 session 讀 Crossref 紀錄（published-online 2026-12-06）並取出版者存入的摘要句；第二輪 2026-12-08 由隔離子代理對照 Crossref 紀錄。只發書目，列入瀏覽器清單待補摘要。同一模型，非獨立審閱。",
+      "ai_lit_class": "A",
+      "ai_lit_dims": [
+        "T-PD"
+      ],
+      "ai_lit_note": "中小學教師 AI 素養與專業資源的關聯，屬教師 AI 素養研究（A；依篇名與 Crossref 摘要判讀），對應 T-PD「評估教師AI素養以規劃專業增能」",
+      "audience": "k12",
+      "doi": "10.1111/ejed.70964",
+      "screening_note": "Verified 2026-12-08 for daily brief 2026-12-08.",
+      "verification_completed_on": "2026-12-08"
+    },
+    {
+      "candidate_id": "W2026-12-04-A10",
+      "category": "research",
+      "source_url": "https://doi.org/10.3390/educsci16122094",
+      "source_title": "Beyond Acceptance: Perceived AI Literacy and Teacher Self-Efficacy—Toward Developmentally Responsible AI Integration in Primary Education",
+      "source_organization": "Education Sciences（MDPI）",
+      "source_publication_date": "2026-12-05",
+      "source_locator": "首發日依 Crossref published-online（出版社頁讀取失敗：MDPI 回 403）：2026-12-05；Crossref 摘要第 3 句（出版者存入，未讀出版社頁）",
+      "discovered_on": "2026-12-08",
+      "discovery_batch_id": "2026-12-08-daily-1",
+      "first_disclosed_on": "2026-12-05",
+      "source_updates": [],
+      "original_excerpt": "The quantitative analytic sample comprised 93 teachers who completed measures of AI attitudes, acceptance, perceived AI literacy, and teacher self-efficacy, while nine teachers participated in semistructured interviews analysed using reflexive thematic analysis.",
+      "source_checked": true,
+      "claim_text": "來源機構：Education Sciences（MDPI）；資料標題：Beyond Acceptance: Perceived AI Literacy and Teacher Self-Efficacy—Toward Developmentally Responsible AI Integration in Primary Education；來源刊登日：2026-12-05。",
+      "claim_class": "bibliographic",
+      "risk_tier": "low",
+      "scope_limitation": "同儕審查期刊論文（Education Sciences，監測清單 J47）；Crossref 摘要所述為小學教師混合方法研究（問卷 93 人、訪談 9 人），摘要未寫國別（作者單位在義大利）；本則只為書目事實。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "監測清單 J47；第一輪 2026-12-08 子代理以 Crossref 監測期刊 ISSN 查詢列出（MDPI 403，未繞過）；本 session 讀 Crossref 紀錄（published-online 2026-12-05）並取出版者存入的摘要句；第二輪 2026-12-08 由隔離子代理對照 Crossref 紀錄。只發書目，列入瀏覽器清單待補摘要。同一模型，非獨立審閱。",
+      "ai_lit_class": "A",
+      "ai_lit_dims": [
+        "T-BAS",
+        "T-ETH"
+      ],
+      "ai_lit_note": "小學教師的知覺 AI 素養、自我效能與 AI 使用經驗（訪談教師強調檢核 AI 產出與倫理監督），屬教師 AI 素養研究（A；依篇名與 Crossref 摘要判讀），對應 T-BAS「執行監督以檢核AI產出」、T-ETH「辨識AI風險與安全防範」",
+      "audience": "k12",
+      "doi": "10.3390/educsci16122094",
+      "screening_note": "Verified 2026-12-08 for daily brief 2026-12-08.",
+      "verification_completed_on": "2026-12-08"
     }
   ],
   "search_runs": [
@@ -321,6 +424,32 @@
       ],
       "discovered": 4,
       "added": 4,
+      "duplicates": 0
+    },
+    {
+      "batch_id": "2026-12-08-daily-1",
+      "searched_on": "2026-12-08",
+      "lookback_days": 7,
+      "lookback_days_target": 30,
+      "sources": [
+        {
+          "group": "research-doi",
+          "query": "Crossref filter=from-created-date:2026-12-07,until-created-date:2026-12-08,type:journal-article, six query.bibliographic sets, proceedings-article set, watchlist-ISSN sets (J01-J53); pedagogical AI agent sets on Crossref, OpenAlex and arXiv; arXiv API four sets (HTTP 200); cs.CY/cs.HC new listings (7 Dec batch); publisher pages one try each (MDPI and Wiley 403, IEEE 202 empty, not bypassed)",
+          "status": "ok"
+        },
+        {
+          "group": "official-policy",
+          "query": "GOV.UK DfE/Ofqual/Ofsted Content API and AI cross-search, DfE consultation hub, Federal Register (ED filter, ED x AI, 'AI literacy', 12-08 and 12-09 issues, public inspection), MEXT RSS and press (mext_02412 unchanged), China MOE (news, work updates, press, document search) and gov.cn, HK info.gov.hk 12-07 and 12-08, MOE Korea, KICE press and research board, KERIS, UNESCO newsroom, Eurydice; seven-day look-back",
+          "status": "ok"
+        },
+        {
+          "group": "taiwan-central",
+          "query": "MOE RSS, ED2700/ED2600/ED2800 RSS, K12EA news, Executive Yuan gazette open data (115-12-07, rechecked after 12-07 HTTP 521), Executive Yuan news RSS and HTML list, NSTC RSS, MODA press releases page 1",
+          "status": "ok"
+        }
+      ],
+      "discovered": 3,
+      "added": 3,
       "duplicates": 0
     }
   ],
