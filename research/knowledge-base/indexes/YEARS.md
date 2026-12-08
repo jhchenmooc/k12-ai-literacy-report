@@ -1975,6 +1975,9 @@
 | KB-2026-0664 — [AI-supported personalised learning in vocational education: Teacher facilitation and the conditional gains in deeper-learning competencies](https://doi.org/10.32674/nt0wan17) | journal_article | 2026-12-03 | bibliographic_checked |
 | KB-2026-0665 — [Lesson Study for Generative AI Integration Indonesia : Effects on Teachers' Artificial Intelligence Literacy, Instructional Innovation, and Professional Self-Efficacy](https://doi.org/10.58421/gehu.v5i6.2196) | journal_article | 2026-12-06 | bibliographic_checked |
 | KB-2026-0666 — [Exploring Students’ Thinking Skills in AI-Integrated Block-Based Programming Environments](https://doi.org/10.52380/mojet.2027.15.1.682) | journal_article | 2026-12-06 | bibliographic_checked |
+| KB-2026-0667 — [Reciprocal Relations Between Generative AI Reliance and Self-Regulated Learning in Early Adolescence: A Three-Wave Random-Intercept Cross-Lagged Panel Study](https://doi.org/10.3390/bs16122336) | journal_article | 2026-12-06 | bibliographic_checked |
+| KB-2026-0668 — [How Is Teachers' AI Literacy Associated With Work Engagement? A Job Demands–Resources Theory Perspective on Sequential Indirect Associations](https://doi.org/10.1111/ejed.70964) | journal_article | 2026-12-06 | bibliographic_checked |
+| KB-2026-0669 — [Beyond Acceptance: Perceived AI Literacy and Teacher Self-Efficacy—Toward Developmentally Responsible AI Integration in Primary Education](https://doi.org/10.3390/educsci16122094) | journal_article | 2026-12-05 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown
