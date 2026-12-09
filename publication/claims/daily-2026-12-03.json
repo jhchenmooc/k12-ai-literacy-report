@@ -252,5 +252,55 @@
    "All four support sources showed significant total indirect associations with AI literacy, with teacher and peer support additionally retaining positive direct associations."
   ],
   "attributed_summary": "研究以自我決定論探討學校、教師、同儕與家庭四種知覺支持，與中學生心理需求滿足、自主動機及自評 AI 素養的關聯；以結構方程模式分析中國 1,629 名修過 AI 課程的中學生問卷；作者報告四種支持與 AI 素養都有顯著的整體間接關聯，教師與同儕支持另有正向直接關聯。"
+ },
+ {
+  "claim_id": "D20261203-06",
+  "candidate_id": "W2026-11-27-A29",
+  "kind": "research",
+  "claim_text": "來源機構：Journal of Research on Technology in Education（Taylor & Francis）；資料標題：Misconceptions of generative AI: Busting the myths in middle school；來源刊登日：2026-12-01。作者摘要報告：研究以錄音焦點團體資料，批判性探討 11 至 13 歲學生如何理解生成式 AI；以反思式主題編碼整理資料、以批判論述分析詮釋學生陳述；作者將發現歸為四類主題：高估生成式 AI 的能力、誤解其運作、對其懷有科技恐懼，以及將其擬人化。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+  "claim_class": "descriptive",
+  "risk_tier": "medium",
+  "level": "V2",
+  "daily_fact_kind": "research_abstract_attributed_summary",
+  "source_document_type": "peer_reviewed_article",
+  "source_title": "Misconceptions of generative AI: Busting the myths in middle school",
+  "title_zh": "生成式人工智慧的迷思概念：在初中階段破除迷思",
+  "source_organization": "Journal of Research on Technology in Education（Taylor & Francis）",
+  "source_url": "https://doi.org/10.1080/15391523.2026.2761387",
+  "evidence_source_url": "https://doi.org/10.1080/15391523.2026.2761387",
+  "source_locator": "出版者 PDF（開放取用；管理者 2026-12-03 提供；封面頁 Published online: 01 Dec 2026；出版社文章頁對本 session 回 403，未繞過）；摘要歸屬：Abstract 第 2、3、4 句",
+  "source_type": "research_publication",
+  "checked_at": "2026-12-03",
+  "publication_date": "2026-12-01",
+  "first_disclosed_on": "2026-12-01",
+  "evidence_path": "publication/sources/d2026-12-03-a06-jrte.txt",
+  "evidence_sha256": "2572992170475ad719b292b688059a2451f67f613107112eab04acb0bb631268",
+  "original_excerpt": "This study critically examined how students (ages 11–13) conceptualize generative artificial intelligence (GenAI), analyzing data from audio-recorded focus groups. … Data analysis involved reflexive thematic coding to reduce and organize the data by themes, and critical discourse analysis to interpret students’ statements. … Findings were categorized into four main themes: (a) Overestimating GenAI’s abilities; (b) Misunderstanding GenAI’s functionality; (c) Technophobia about GenAI; and (d) Anthropomorphizing GenAI.",
+  "interpretation_note": "轉述作者摘要的研究目的、資料、分析方法與作者歸納的四類主題；作者對教育者的建議不寫入。",
+  "scope_limitation": "同儕審查期刊論文（Journal of Research on Technology in Education，監測清單 J08）；方法節：澳洲一所獨立學校七、八年級學生兩個焦點團體（4 人與 6 人，共 10 人），由教師挑選有生成式 AI 使用經驗者；質性小樣本，不推論至一般學生。",
+  "assertion_type": "direct_statement",
+  "translation_reviewed": true,
+  "source_checked": true,
+  "scope_checked": true,
+  "outcome_checked": false,
+  "independent_review": false,
+  "conflict_unresolved": false,
+  "contradiction_type": "none",
+  "ai_crosscheck_status": "concordant",
+  "ai_crosscheck_passes": 2,
+  "decision": "publish",
+  "ai_crosscheck_record": "監測清單 J08；第一輪 2026-12-03 子代理以 Crossref 監測期刊 ISSN 查詢列出（T&F 403、Crossref 無摘要，列瀏覽器清單）；管理者 2026-12-03 提供出版者 PDF，文獻 session 存於私人 repo，管理者在本 session 確認「JRTE 2761387 收」；本 session 擇摘要第 2～4 句撰寫中文摘要與中文譯名；第二輪 2026-12-03 由隔離子代理逐句對照 PDF。同一模型，非獨立審閱。",
+  "ai_lit_class": "A",
+  "ai_lit_dims": [
+   "S-BAS"
+  ],
+  "ai_lit_note": "初中生對生成式 AI 能力與運作的迷思概念，屬學生對 AI 運作原理與限制的理解（A），對應 S-BAS「理解AI基本概念與運作原理」",
+  "audience": "k12",
+  "summary_evidence_spans": [
+   "This study critically examined how students (ages 11–13) conceptualize generative artificial intelligence (GenAI), analyzing data from audio-recorded focus groups.",
+   "Data analysis involved reflexive thematic coding to reduce and organize the data by themes, and critical discourse analysis to interpret students’ statements.",
+   "Findings were categorized into four main themes: (a) Overestimating GenAI’s abilities; (b) Misunderstanding GenAI’s functionality; (c) Technophobia about GenAI; and (d) Anthropomorphizing GenAI."
+  ],
+  "attributed_summary": "研究以錄音焦點團體資料，批判性探討 11 至 13 歲學生如何理解生成式 AI；以反思式主題編碼整理資料、以批判論述分析詮釋學生陳述；作者將發現歸為四類主題：高估生成式 AI 的能力、誤解其運作、對其懷有科技恐懼，以及將其擬人化。"
  }
 ]

@@ -1,0 +1,4 @@
+Behavioral Sciences (MDPI) | 2026-12-06 | Reciprocal Relations Between Generative AI Reliance and Self-Regulated Learning in Early Adolescence: A Three-Wave Random-Intercept Cross-Lagged Panel Study | https://doi.org/10.3390/bs16122336 | Crossref works record read 2026-12-08; publisher page returned HTTP 403 to automated requests (not bypassed); first-disclosure date per Crossref published-online; no earlier version found
+Crossref: published-online 2026-12-06; Behavioral Sciences 16(12), article 2336 (open access CC BY 4.0); authors Qing Xue, Wenlan Zhang (Faculty of Education, Shaanxi Normal University, Xi’an, China)
+Crossref abstract sentence (structured abstract, Methods sentence 1, from the publisher-deposited Crossref abstract; not read from the publisher page):
+At baseline, 1286 Chinese students in Grades 7 to 9 from 27 classes participated.

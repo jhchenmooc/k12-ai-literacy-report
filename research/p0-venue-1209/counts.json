@@ -1,0 +1,84 @@
+[
+ {
+  "source": "IEEE Frontiers in Education Conference (FIE)",
+  "openalex": "S4363607793",
+  "doi_prefix": "10.1109/fie",
+  "requests": [
+   {
+    "query": "total",
+    "url": "https://api.openalex.org/works?filter=primary_location.source.id%3AS4363607793%2Cfrom_publication_date%3A2025-01-01%2Cto_publication_date%3A2026-12-09&per_page=1&select=id",
+    "utc": "2026-12-09T02:25:20Z",
+    "http": 200,
+    "count": 1107
+   },
+   {
+    "query": "ai",
+    "url": "https://api.openalex.org/works?filter=primary_location.source.id%3AS4363607793%2Cfrom_publication_date%3A2025-01-01%2Cto_publication_date%3A2026-12-09%2Ctitle_and_abstract.search%3A%28%22artificial+intelligence%22+OR+AI+OR+ChatGPT+OR+%22generative+AI%22%29&per_page=1&select=id",
+    "utc": "2026-12-09T02:25:20Z",
+    "http": 200,
+    "count": 286
+   },
+   {
+    "query": "ai_school",
+    "url": "https://api.openalex.org/works?filter=primary_location.source.id%3AS4363607793%2Cfrom_publication_date%3A2025-01-01%2Cto_publication_date%3A2026-12-09%2Ctitle_and_abstract.search%3A%28%22artificial+intelligence%22+OR+AI+OR+ChatGPT+OR+%22generative+AI%22%29+AND+%28%22K-12%22+OR+school+OR+schools+OR+pupils+OR+students+OR+teachers+OR+primary+OR+secondary+OR+elementary%29&per_page=1&select=id",
+    "utc": "2026-12-09T02:25:21Z",
+    "http": 200,
+    "count": 185
+   },
+   {
+    "query": "ai_k12",
+    "url": "https://api.openalex.org/works?filter=primary_location.source.id%3AS4363607793%2Cfrom_publication_date%3A2025-01-01%2Cto_publication_date%3A2026-12-09%2Ctitle_and_abstract.search%3A%28%22artificial+intelligence%22+OR+AI+OR+ChatGPT+OR+%22generative+AI%22%29+AND+%28school+OR+%22K-12%22+OR+primary+OR+secondary+OR+%22high+school%22+OR+%22middle+school%22+OR+pupils+OR+kindergarten%29&per_page=1&select=id",
+    "utc": "2026-12-09T02:25:21Z",
+    "http": 200,
+    "count": 38
+   }
+  ],
+  "results": {
+   "total": 1107,
+   "ai": 286,
+   "ai_school": 185,
+   "ai_k12": 38
+  }
+ },
+ {
+  "source": "ICERI Proceedings (IATED)",
+  "openalex": "S4220651900",
+  "doi_prefix": "10.21125/iceri",
+  "requests": [
+   {
+    "query": "total",
+    "url": "https://api.openalex.org/works?filter=primary_location.source.id%3AS4220651900%2Cfrom_publication_date%3A2025-01-01%2Cto_publication_date%3A2026-12-09&per_page=1&select=id",
+    "utc": "2026-12-09T02:25:22Z",
+    "http": 200,
+    "count": 3223
+   },
+   {
+    "query": "ai",
+    "url": "https://api.openalex.org/works?filter=primary_location.source.id%3AS4220651900%2Cfrom_publication_date%3A2025-01-01%2Cto_publication_date%3A2026-12-09%2Ctitle_and_abstract.search%3A%28%22artificial+intelligence%22+OR+AI+OR+ChatGPT+OR+%22generative+AI%22%29&per_page=1&select=id",
+    "utc": "2026-12-09T02:25:22Z",
+    "http": 200,
+    "count": 872
+   },
+   {
+    "query": "ai_school",
+    "url": "https://api.openalex.org/works?filter=primary_location.source.id%3AS4220651900%2Cfrom_publication_date%3A2025-01-01%2Cto_publication_date%3A2026-12-09%2Ctitle_and_abstract.search%3A%28%22artificial+intelligence%22+OR+AI+OR+ChatGPT+OR+%22generative+AI%22%29+AND+%28%22K-12%22+OR+school+OR+schools+OR+pupils+OR+students+OR+teachers+OR+primary+OR+secondary+OR+elementary%29&per_page=1&select=id",
+    "utc": "2026-12-09T02:25:23Z",
+    "http": 200,
+    "count": 772
+   },
+   {
+    "query": "ai_k12",
+    "url": "https://api.openalex.org/works?filter=primary_location.source.id%3AS4220651900%2Cfrom_publication_date%3A2025-01-01%2Cto_publication_date%3A2026-12-09%2Ctitle_and_abstract.search%3A%28%22artificial+intelligence%22+OR+AI+OR+ChatGPT+OR+%22generative+AI%22%29+AND+%28school+OR+%22K-12%22+OR+primary+OR+secondary+OR+%22high+school%22+OR+%22middle+school%22+OR+pupils+OR+kindergarten%29&per_page=1&select=id",
+    "utc": "2026-12-09T02:25:24Z",
+    "http": 200,
+    "count": 267
+   }
+  ],
+  "results": {
+   "total": 3223,
+   "ai": 872,
+   "ai_school": 772,
+   "ai_k12": 267
+  }
+ }
+]
