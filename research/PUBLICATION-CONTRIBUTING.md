@@ -41,7 +41,7 @@
     - 只有 `render-site.js` 的 `MONTHLY_ADDENDUM_NOTE` 有該期別鍵時才可有本段（節首說明即該值）；每次補遺都要走程式審查新增鍵。該常數以期別為鍵、永久保留（見 [exceptions.md](exceptions.md)）。
     - 上一個月須已登記為分段月報；`first_disclosed_on` 須是到日的日期，落在上一期月報的期別窗口內（2026-11 期為 2026-09-30～10-31），不得用 `date_precision`。首次公開早於本期的研究只能放本段，`research` 等段仍須在期內。
     - `kind: "research"`、`source_document_type` 為 `peer_reviewed_article` 或 `preprint`；`ai_lit_class` 只限 A、B；`audience` 只限 `k12`、`other_stakeholders`；不得帶 `region: "tw"`；可帶 `taiwan_sample: true`。
-    - 內文須含 `source_title`、以 AI 揭露句結尾；B 類去掉揭露句後至多 120 字。
+    - 內文須含 `source_title`、以 AI 揭露句結尾；B 類去掉揭露句與原文篇名（`source_title`）後至多 120 字（篇名屬書目、不計入，管理者 2026-12-03）。
     - 去重：不得與任何較早月報的所有段落（含背景、反思、趨勢依據、臺灣文件）、`indexed_through` 以前的每日短訊、以及在 `indexed_through` 以前開始的所有週報同一來源（正規化網址與 DOI）；也不得與本期其他項目（含另一則補遺）同一來源。
     - 反向：本段項目與政策、研究等段一樣，列入之後的每日短訊、週報（精選、其他短訊、上期補登、臺灣本週動態）與較晚月報的去重比對；只在本期月報登記 `indexed_through` 之後才生效，之前仍要人工比對。
 - 研習、座談、課程等活動公告只進每日短訊與週報，不進月報（管理者 2026-10-10 決定）；月報沒有活動分區，不要把活動放進政策動態。`research_group` 預設為學者代碼，見 [scholar-watchlist.md](scholar-watchlist.md) 第 0 節。
