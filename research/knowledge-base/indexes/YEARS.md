@@ -1979,6 +1979,9 @@
 | KB-2026-0668 — [How Is Teachers' AI Literacy Associated With Work Engagement? A Job Demands–Resources Theory Perspective on Sequential Indirect Associations](https://doi.org/10.1111/ejed.70964) | journal_article | 2026-12-06 | bibliographic_checked |
 | KB-2026-0669 — [Beyond Acceptance: Perceived AI Literacy and Teacher Self-Efficacy—Toward Developmentally Responsible AI Integration in Primary Education](https://doi.org/10.3390/educsci16122094) | journal_article | 2026-12-05 | bibliographic_checked |
 | KB-2026-0670 — [次期学習指導要領等の在り方及びその実現を支える方策等について（答申(案)）](https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo3/101/siryo/mext_00067.html) | consultation | 2026-12-07 | bibliographic_checked |
+| KB-2026-0671 — [Teachers’ Attitudes Towards Artificial Intelligence and Its Use in Professional Activities: A Cross-Sectional Survey in Romania with Implications for Sustainable Education](https://doi.org/10.3390/su182312432) | journal_article | 2026-12-04 | bibliographic_checked |
+| KB-2026-0672 — [Driven forward, held accountable: How Chinese school leaders steer artificial intelligence in school governance](https://doi.org/10.1177/17411432261509358) | journal_article | 2026-12-08 | bibliographic_checked |
+| KB-2026-0673 — [Which One Prevails in AI-Supported Adaptive Learning Environments: Critical Thinking or Decision-Making?](https://doi.org/10.53850/joltida.1922601) | journal_article | 2026-12-07 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown

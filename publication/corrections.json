@@ -3,6 +3,16 @@
   "note": "更正與改版紀錄（第二次三刊聯合評審 E3e，管理者 2026-10-17）。每筆列出舊說法、新說法、日期與原因；頁面 corrections/index.html 由 research/render-site.js 依本檔產生。",
   "entries": [
     {
+      "id": "daily-2026-12-09-r1",
+      "date": "2026-12-09",
+      "path": "daily/2026-12-09/",
+      "target": "每日短訊 2026-12-09",
+      "type": "補登",
+      "old": "D20261209 已發 1 則（日本中教審答申案）；Sustainability su182312432、Educational Management Administration & Leadership 17411432261509358、Journal of Learning and Teaching in Digital Age 1922601 三篇不在監測清單，列管理者決定，未發布。",
+      "new": "補登 D20261209-02～04：羅馬尼亞中小學教師對 AI 的態度與工作使用（Sustainability，書目）、中國學校領導者在學校治理中運用 AI（EMAL，書目）、土耳其高中生 AI 支援適性學習環境中的決策與批判思考（JOLTIDA，作者摘要）。",
+      "reason": "管理者 2026-12-09 經文獻 session 轉知「照建議」，並在每日短訊 session 確認收錄；三篇首次公開日 2026-12-04、2026-12-08、2026-12-07，均在本期前 7 天內。"
+    },
+    {
       "id": "daily-2026-12-03-r2",
       "date": "2026-12-03",
       "path": "daily/2026-12-03/",
