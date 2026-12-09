@@ -1978,6 +1978,7 @@
 | KB-2026-0667 — [Reciprocal Relations Between Generative AI Reliance and Self-Regulated Learning in Early Adolescence: A Three-Wave Random-Intercept Cross-Lagged Panel Study](https://doi.org/10.3390/bs16122336) | journal_article | 2026-12-06 | bibliographic_checked |
 | KB-2026-0668 — [How Is Teachers' AI Literacy Associated With Work Engagement? A Job Demands–Resources Theory Perspective on Sequential Indirect Associations](https://doi.org/10.1111/ejed.70964) | journal_article | 2026-12-06 | bibliographic_checked |
 | KB-2026-0669 — [Beyond Acceptance: Perceived AI Literacy and Teacher Self-Efficacy—Toward Developmentally Responsible AI Integration in Primary Education](https://doi.org/10.3390/educsci16122094) | journal_article | 2026-12-05 | bibliographic_checked |
+| KB-2026-0670 — [次期学習指導要領等の在り方及びその実現を支える方策等について（答申(案)）](https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo3/101/siryo/mext_00067.html) | consultation | 2026-12-07 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown
