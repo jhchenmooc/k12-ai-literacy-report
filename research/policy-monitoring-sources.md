@@ -2,6 +2,31 @@
 
 > 管理者 2026-10-17 決定提高週報政策比重，擴充政策來源，試行一週，10/23 週報出刊前檢查時回報各來源命中數，再決定留哪些（10-23 決定見下方「試行結果與去留」）。原有每日來源（GOV.UK、Federal Register、MEXT、中國教育部、香港、韓國 KICE／教育部／KERIS、UNESCO）不變。臺灣來源另見 [taiwan-monitoring-sources.md](taiwan-monitoring-sources.md)（2026-10-18 起）。每日排程指示已同步更新。
 
+## 日本中教審部會索引頁（管理者 2026-12-09 決定，每日加讀）
+
+**起因**：2026-12-09 E5a 補查發現，中教審有兩份答申案漏收：
+- 教育課程企畫特別部會第 24 回〈次期学習指導要領等の在り方…（答申(案)）〉，12-07 公開，已補發為 D20261209-01。
+- 教員養成部會答申案，12-03 公開，判為 teacher_ed，轉月報背景。
+
+中教審各部會的配付資料頁不會出現在文部科學省的新着 RSS，所以只讀 RSS 抓不到。
+
+**做法**：
+- 自 2026-12-10 起，每日短訊 session 每天另讀下列部會索引頁（curl 可讀，2026-12-09 實測 200）。
+- 有新的「第 N 回」開催與配付資料時，打開該回的資料頁，找與中小學 AI 有關的資料，例如答申、答申案、審議まとめ、指引修訂。
+- 首次公開日以資料頁或 PDF 實際上網日為準：先看頁面日期或 Last-Modified；會議當天才上網者，以會議日為準。
+- 依一般規則判讀與發布。若是其他會議轉載的資料，要回溯到最早上網的那一份。
+
+| 部會 | 索引頁 |
+|---|---|
+| 教員養成部會（002） | https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo3/002/index.html |
+| 教育課程部會（004） | https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo3/004/index.html |
+| 教育課程企畫特別部會（101） | https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo3/101/index.html |
+| 次期 ICT 環境整備方針等の在り方 WG（129） | https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo3/129/index.html |
+
+- 部會總表：https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo3/index.htm 。若新設與 AI、資訊教育、課程或教師有關的部會或 WG，在 daily-check 列出，請管理者決定是否加讀。
+- `…/chukyo3/<代碼>/siryo/index.htm` 這類路徑會回 404，不要用。
+- 每日 daily-check 的 MEXT 列要記：各索引頁的最新一回日期，以及當天有無新資料。
+
 ## 2026-10-17 讀取檢查
 
 每個網址以預設 curl 讀一次，不改 User-Agent、不重試、不繞過 403；404／轉址時以正確網址再讀一次。RSS 未實測。
