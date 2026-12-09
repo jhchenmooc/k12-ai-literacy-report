@@ -145,6 +145,7 @@ AI 直接讀取多半失敗：ScienceDirect 403、`linkinghub.elsevier.com` 只�
 | 香港 EDB 通告 | 列表需表單／JS；**通告 PDF 可直接讀** | 香港政府新聞公報可讀 |
 | 中國教育部（2026-11-09 確認欄目網址） | 可讀（用 http）；欄目網址以首頁導覽列為準，猜測的路徑常抓錯頁或回 404 | 教育要聞 http://www.moe.gov.cn/jyb_sy/sy_jyyw/ ；新聞發布會 http://www.moe.gov.cn/jyb_xwfb/xw_fbh/ ；最新文件（首頁「最新文件」）http://www.moe.gov.cn/was5/web/search?channelid=239993 ；時政要聞 http://www.moe.gov.cn/jyb_sy/shizheng/ 。不要用 /jyb_xwfb/s6052/moe_838/（時政文章目錄，非教育要聞列表）、/jyb_xwfb/xw_fbh/moe_2069/（空頁）、/jyb_xxgk/xxgk_jyta/（建議提案欄目）。2026-11-06～11-08 曾用錯網址，11-09 以正確欄目回查 11-02 起，無漏收 |
 | 日本 MEXT、中國教育部、韓國 MOE、臺灣教育部（臺灣來源 2026-10-18 起見 [taiwan-monitoring-sources.md](taiwan-monitoring-sources.md)） | 大致可讀；韓國 moe.go.kr 常 connection reset（需重試）；臺灣 `pads.moe.edu.tw`（AI 人才方舟計畫下載頁）伺服器未送中繼憑證，curl 驗證失敗（rc=60，**不得停用 TLS 驗證**），一般瀏覽器可開 | 臺灣 pads 頁請管理者以瀏覽器確認 |
+| 日本中教審各部會（2026-12-09 加讀） | 部會索引頁 curl 可讀（`…/chukyo3/<代碼>/index.html`；`/siryo/index.htm` 會 404）；配付資料頁不進 MEXT 新着 RSS | 每日讀 002、004、101、129 四個部會索引頁，見 [policy-monitoring-sources.md](policy-monitoring-sources.md)「日本中教審部會索引頁」 |
 | OECD 出版品全文（含 PISA 報告章節） | Cloudflare 403 | 請管理者以瀏覽器開啟另存或截圖（PISA 2025 引文即如此核對） |
 
 - WebSearch 索引有延遲，當天新頁常未收錄；WebSearch 摘要與 WebFetch 內容都是模型轉述，**只能當線索**，日期與摘錄要回到可讀的原頁核對。
