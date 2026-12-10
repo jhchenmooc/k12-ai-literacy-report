@@ -1982,6 +1982,8 @@
 | KB-2026-0671 — [Teachers’ Attitudes Towards Artificial Intelligence and Its Use in Professional Activities: A Cross-Sectional Survey in Romania with Implications for Sustainable Education](https://doi.org/10.3390/su182312432) | journal_article | 2026-12-04 | bibliographic_checked |
 | KB-2026-0672 — [Driven forward, held accountable: How Chinese school leaders steer artificial intelligence in school governance](https://doi.org/10.1177/17411432261509358) | journal_article | 2026-12-08 | bibliographic_checked |
 | KB-2026-0673 — [Which One Prevails in AI-Supported Adaptive Learning Environments: Critical Thinking or Decision-Making?](https://doi.org/10.53850/joltida.1922601) | journal_article | 2026-12-07 | bibliographic_checked |
+| KB-2026-0674 — [Examining factors in a professional development program on teachers’ implementation of integrated AI curriculum](https://doi.org/10.1007/s11423-026-10768-y) | journal_article | 2026-12-09 | bibliographic_checked |
+| KB-2026-0675 — [2026自主學習節暨AI賦能教與學研討會 展現數位教學成果與AI賦能學習新樣貌](https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=D51087B4DC7D7A36) | government_announcement | 2026-12-09 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown

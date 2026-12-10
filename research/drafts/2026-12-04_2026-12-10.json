@@ -492,6 +492,75 @@
       "doi": "10.53850/joltida.1922601",
       "screening_note": "Verified 2026-12-09 for daily brief 2026-12-09 (supplement).",
       "verification_completed_on": "2026-12-09"
+    },
+    {
+      "candidate_id": "W2026-12-04-A15",
+      "category": "research",
+      "source_url": "https://doi.org/10.1007/s11423-026-10768-y",
+      "source_title": "Examining factors in a professional development program on teachers’ implementation of integrated AI curriculum",
+      "source_organization": "Educational Technology Research and Development（Springer）",
+      "source_publication_date": "2026-12-09",
+      "source_locator": "Springer 文章頁（2026-12-10 讀取 200）：citation_online_date 2026/12/09、Published 09 December 2026；摘要歸屬：Abstract 第 3、4 句",
+      "discovered_on": "2026-12-10",
+      "discovery_batch_id": "2026-12-10-daily-1",
+      "first_disclosed_on": "2026-12-09",
+      "source_updates": [],
+      "original_excerpt": "This study investigated how teachers’ knowledge and attitudes developed during a professional development program were associated with their classroom implementation of integrated AI education. … Ten high school STEM teachers participated in a six-week program designed to develop their knowledge of integrating AI into STEM teaching with pedagogy and technology (AI-TPACK).",
+      "source_checked": true,
+      "claim_text": "來源機構：Educational Technology Research and Development（Springer）；資料標題：Examining factors in a professional development program on teachers’ implementation of integrated AI curriculum；來源刊登日：2026-12-09。作者摘要報告：研究探討教師在專業發展方案中所發展的知識與態度，與其在課堂實施整合式 AI 教育的關聯；10 名高中 STEM 教師參與為期六週的方案，旨在培養將 AI 結合教學法與科技融入 STEM 教學的知識（AI-TPACK）。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "同儕審查期刊論文（Educational Technology Research and Development，監測清單 J07）；10 名高中 STEM 教師、為期六週的 AI-TPACK 專業發展方案；作者單位在美國，摘要未寫施作地點；樣本小；全文需訂閱。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "監測清單 J07；第一輪 2026-12-10 國際研究子代理以 Crossref 監測期刊 ISSN 查詢列出，讀 Springer 文章頁（200）；本 session 擇摘要第 3、4 句撰寫中文摘要與中文譯名；第二輪 2026-12-10 由隔離子代理對照文章頁與 Crossref，判定需修正：作者順序更正（Bosarge 在 Eaton 前）、解讀說明刪除摘要未載的「未設對照組」、摘要改「旨在培養」、中文譯名「影響」改「相關」。依建議修正後定稿。同一模型，非獨立審閱。",
+      "ai_lit_class": "A",
+      "ai_lit_dims": [
+        "T-PD",
+        "T-TEA"
+      ],
+      "ai_lit_note": "高中 STEM 教師參與 AI-TPACK 專業發展方案及其課堂實施整合式 AI 教育，依準則教師 AI-TPACK 與教學培訓判 A，對應 T-PD「評估教師AI素養以規劃專業增能」、T-TEA「設計AI與教學法整合的策略」",
+      "audience": "k12",
+      "doi": "10.1007/s11423-026-10768-y",
+      "screening_note": "Verified 2026-12-10 for daily brief 2026-12-10.",
+      "verification_completed_on": "2026-12-10"
+    },
+    {
+      "candidate_id": "W2026-12-04-A16",
+      "category": "news_policy",
+      "source_url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=D51087B4DC7D7A36",
+      "source_title": "2026自主學習節暨AI賦能教與學研討會 展現數位教學成果與AI賦能學習新樣貌",
+      "source_organization": "教育部",
+      "source_publication_date": "2026-12-09",
+      "source_locator": "教育部即時新聞（2026-12-10 讀取 200）：上版日期 115-12-09，RSS 時間 2026-12-09 14:24（臺灣時間）；摘要歸屬：新聞第 1 段、第 3 段後半（政務次長發言）、第 6 段",
+      "discovered_on": "2026-12-10",
+      "discovery_batch_id": "2026-12-10-daily-1",
+      "first_disclosed_on": "2026-12-09",
+      "source_updates": [],
+      "original_excerpt": "教育部今（9）日於大臺南會展中心舉辦「2026自主學習節暨AI賦能教與學研討會」，匯集全國教育工作者、學者專家及教育夥伴，共同分享自主學習與科技融入教學成果，並透過公開授課、專題講座及教學成果展示，呈現數位科技與人工智慧在教育現場的創新應用。 … 同時推動「中小學教師教學創新行動計畫－AI前瞻教學創新計畫」，鼓勵教師從教學現場出發，發展新型態AI融入教學與學習模式，並提供最高12萬元實質經費及專業支持，徵件至116年2月28日止 … 教育部表示，推動AI融入教育不僅是導入新科技，更重要的是培養學生正確使用AI的能力與態度，面對生成式AI的快速發展，教育工作者應持續引導學生建立資訊查證、獨立思考及數位素養觀念，理解AI的能力與限制，避免過度依賴科技，讓人工智慧成為支持學習與激發創新的工具。",
+      "source_checked": true,
+      "claim_text": "來源機構：教育部；資料標題：2026自主學習節暨AI賦能教與學研討會 展現數位教學成果與AI賦能學習新樣貌；來源刊登日：2026-12-09。官方文件表示：教育部 12 月 9 日在大臺南會展中心舉辦「2026自主學習節暨AI賦能教與學研討會」，分享自主學習與科技融入教學成果；政務次長並說明推動「AI前瞻教學創新計畫」，鼓勵中小學教師發展 AI 融入教學與學習模式，最高提供 12 萬元經費，徵件至 2027 年 2 月 28 日；教育部表示教育工作者應引導學生理解 AI 的能力與限制、避免過度依賴科技。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "臺灣中央教育主管機關的研討會活動新聞，對象為中小學教師與學生；新聞同時涵蓋自主學習節與數位學習績優表揚，AI 賦能教與學為活動標題與政策敘述主軸；AI 前瞻教學創新為 11-18 教育部「中小學教師教學創新行動計畫」新聞所列四個推動焦點之一（該則已載最高補助 12 萬元），本則新增徵件期限；新聞自述學習成效，未附評估資料。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "第一輪 2026-12-10 臺灣中央來源子代理讀教育部即時新聞 RSS 與原頁（200）；本 session 擇第 1、3、6 段撰寫中文摘要；第二輪 2026-12-10 由隔離子代理逐句對照原頁與 RSS，判定需修正：計畫段改標政務次長發言、補回主詞「教育工作者」、「最高補助」改「最高提供 12 萬元經費」；因原文自述學習成效（本刊未轉述）加 self_reported_outcome；範圍說明更正「新增」內容（補助上限已見於 11-18 新聞）；分類理由加註邊界。依建議修正後定稿。同一模型，非獨立審閱。",
+      "ai_lit_class": "A",
+      "ai_lit_dims": [
+        "T-TEA",
+        "S-BAS"
+      ],
+      "ai_lit_note": "中央主辦 AI 賦能教與學研討會，並推動鼓勵中小學教師發展 AI 融入教學模式的計畫、強調引導學生理解 AI 能力與限制，屬師生 AI 素養（A），對應 T-TEA「設計AI與教學法整合的策略」、S-BAS「理解AI運作原理與限制」（活動同時涵蓋自主學習節與數位學習績優表揚，AI 賦能教與學為標題與政策敘述主軸，邊界案例）",
+      "audience": "k12",
+      "screening_note": "Verified 2026-12-10 for daily brief 2026-12-10.",
+      "verification_completed_on": "2026-12-10"
     }
   ],
   "search_runs": [
@@ -629,6 +698,32 @@
       ],
       "discovered": 3,
       "added": 3,
+      "duplicates": 0
+    },
+    {
+      "batch_id": "2026-12-10-daily-1",
+      "searched_on": "2026-12-10",
+      "lookback_days": 7,
+      "lookback_days_target": 30,
+      "sources": [
+        {
+          "group": "research-doi",
+          "query": "Crossref filter=from-created-date:2026-12-09,until-created-date:2026-12-10,type:journal-article, six query.bibliographic sets, proceedings-article set, watchlist-ISSN sets (J01-J53); pedagogical AI agent sets on Crossref, OpenAlex and arXiv; arXiv API four sets (HTTP 200); cs.CY/cs.HC new listings (9 Dec batch); publisher pages one try each (ScienceDirect, T&F, SAGE, ACS, MDPI and ACM 403, not bypassed)",
+          "status": "ok"
+        },
+        {
+          "group": "official-policy",
+          "query": "GOV.UK DfE/Ofqual/Ofsted Content API and AI cross-search, DfE consultation hub, Federal Register (ED filter, ED x AI, 'AI literacy', 12-10 and 12-11 issues, public inspection), MEXT RSS and press, MEXT Central Council for Education subcommittee index pages 002/004/101/129, China MOE and gov.cn, HK info.gov.hk 12-09 and 12-10, MOE Korea, KICE, KERIS, UNESCO newsroom, Eurydice; Thursday trial sources (KMK, Estonia RSS, F2, second-batch national ministries, think tanks and unions); seven-day look-back",
+          "status": "ok"
+        },
+        {
+          "group": "taiwan-central",
+          "query": "MOE RSS, ED2700/ED2600/ED2800 RSS, K12EA news, Executive Yuan gazette open data (115-12-09), Executive Yuan news RSS and HTML list, NSTC RSS, MODA press releases page 1; Thursday: MOE law database, NAER news, NSTC AI Basic Act page, OpenAlex TW institutions, three Taiwan education journals",
+          "status": "ok"
+        }
+      ],
+      "discovered": 2,
+      "added": 2,
       "duplicates": 0
     }
   ],
