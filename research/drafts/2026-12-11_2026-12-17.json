@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "period": {
+    "start": "2026-12-11",
+    "end": "2026-12-17"
+  },
+  "status": "draft_pending_source_verification",
+  "notice": "Planning worksheet only. NOT registered in publication/issues.json, NOT certified or published.",
+  "editorial_rules": {
+    "target_items": "3–5, fewer when evidence is insufficient",
+    "high_risk": "hold",
+    "source_required": true
+  },
+  "items": [
+    {
+      "candidate_id": "W2026-12-11-A01",
+      "category": "research",
+      "source_url": "https://doi.org/10.3390/educsci16122128",
+      "source_title": "Teacher Profiles in AI and Data Literacy: A Person-Centred Analysis",
+      "source_organization": "Education Sciences（MDPI）",
+      "source_publication_date": "2026-12-10",
+      "source_locator": "首發日依 Crossref published-online（出版社頁讀取失敗：MDPI 回 403）：2026-12-10；Crossref 摘要第 3 句（出版者存入，未讀出版社頁）",
+      "discovered_on": "2026-12-11",
+      "discovery_batch_id": "2026-12-11-daily-1",
+      "first_disclosed_on": "2026-12-10",
+      "source_updates": [],
+      "original_excerpt": "Latent profile analysis was conducted with 372 teachers in Catalonia, Spain, using five validated composite indicators.",
+      "source_checked": true,
+      "claim_text": "來源機構：Education Sciences（MDPI）；資料標題：Teacher Profiles in AI and Data Literacy: A Person-Centred Analysis；來源刊登日：2026-12-10。",
+      "claim_class": "bibliographic",
+      "risk_tier": "low",
+      "scope_limitation": "同儕審查期刊論文（Education Sciences，監測清單 J47）；Crossref 摘要所述為西班牙加泰隆尼亞 372 名中學教師的潛在剖面分析，探討 AI 知識、採用、顧慮與資料能力的組合；作者自述題項作答缺漏 29.62%（含 46 人全數未答），結果為探索性描述；本則只為書目事實。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "監測清單 J47；第一輪 2026-12-11 子代理以 Crossref 監測期刊 ISSN 查詢列出（MDPI 403，未繞過）；本 session 讀 Crossref 紀錄（published-online 2026-12-10）並取出版者存入的摘要第 3 句；OpenAlex 篇名查詢（片語篩選 0 筆、相關度前 10 筆皆非同文）未見更早版本，查詢結果存檔；第二輪 2026-12-11 由隔離子代理對照 Crossref 紀錄，判定有條件通過：補存 OpenAlex 查詢、範圍說明的缺漏比例照原文改寫、分類理由補註資料能力與 T-BAS 的對應。只發書目，列入瀏覽器清單待補摘要。同一模型，非獨立審閱。",
+      "ai_lit_class": "A",
+      "ai_lit_dims": [
+        "T-BAS",
+        "T-PD"
+      ],
+      "ai_lit_note": "中學教師 AI 知識、AI 工具採用、顧慮與資料能力的組合剖面，屬教師 AI 素養（A；依篇名與 Crossref 摘要判讀），對應 T-BAS「理解AI的數據與運作」、T-PD「評估教師AI素養以規劃專業增能」（資料能力指教師的資料運用，T-BAS 依 AI 知識對應）",
+      "audience": "k12",
+      "doi": "10.3390/educsci16122128",
+      "screening_note": "Verified 2026-12-11 for daily brief 2026-12-11.",
+      "verification_completed_on": "2026-12-11"
+    },
+    {
+      "candidate_id": "W2026-12-11-A02",
+      "category": "research",
+      "source_url": "https://arxiv.org/abs/2612.14109",
+      "source_title": "Family-Facing Learning Analytics in AI-Supported Math Homework: Between Visibility and Agency",
+      "source_organization": "arXiv",
+      "source_publication_date": "2026-12-09",
+      "source_locator": "arXiv abs 頁 Submission history：[v1] Wed, 9 Dec 2026 00:02:44 UTC；摘要歸屬：arXiv abs 頁 Abstract 第 1、2、5 句（2026-12-11 讀取）",
+      "discovered_on": "2026-12-11",
+      "discovery_batch_id": "2026-12-11-daily-1",
+      "first_disclosed_on": "2026-12-09",
+      "source_updates": [],
+      "original_excerpt": "Caregivers play an important role in middle school learning, yet learning analytics research has rarely examined how tutoring-system data should be represented when students and caregivers use the same information at home. … We studied two AI-supported homework prototypes. … We conducted two design workshops and six remote interviews with 16 middle school students and 10 caregivers.",
+      "source_checked": true,
+      "claim_text": "來源機構：arXiv；資料標題：Family-Facing Learning Analytics in AI-Supported Math Homework: Between Visibility and Agency；來源刊登日：2026-12-09。作者摘要報告：作者指出照顧者在國中學習中扮演重要角色，但學習分析研究少有探討學生與照顧者在家共用同一資訊時，家教系統資料應如何呈現；研究團隊探討兩個 AI 支援的作業原型，並與 16 名國中生及 10 名照顧者進行兩場設計工作坊與六場遠距訪談。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "預印本 v1，未經同儕審查（作者註明 Accepted as a short paper at LAK27）；16 名國中生與 10 名照顧者的設計工作坊與訪談，非介入研究；摘要未寫國別。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "arXiv 預印本；第一輪 2026-12-11 子代理讀 cs.CY /new（12-10 批次）與 arXiv abs 頁（200）；本 session 擇摘要第 1、2、5 句撰寫中文摘要與中文譯名；第二輪 2026-12-11 由隔離子代理逐句對照 abs 頁，判定需小修：摘要開頭改為「作者指出」並補回研究缺口、刪去原文未見的「意見」，分類理由刪去「在家使用」的推衍。依建議修正後定稿。同一模型，非獨立審閱。",
+      "ai_lit_class": "B",
+      "ai_lit_dims": [
+        "S-LRN"
+      ],
+      "ai_lit_note": "研究 AI 支援的國中數學作業原型中，學習分析資訊應如何呈現給在家共用資訊的學生與照顧者，屬 AI 工具在學習中的使用（B），對應 S-LRN「應用AI工具強化領域學習」",
+      "audience": "k12",
+      "screening_note": "Verified 2026-12-11 for daily brief 2026-12-11.",
+      "verification_completed_on": "2026-12-11"
+    },
+    {
+      "candidate_id": "W2026-12-11-A03",
+      "category": "news_policy",
+      "source_url": "https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/moe_1485/202612/t20261210_1461971.html",
+      "source_title": "未来教师公益计划工作推进会召开",
+      "source_organization": "中國教育部",
+      "source_publication_date": "2026-12-10",
+      "source_locator": "中國教育部工作動態頁（2026-12-11 讀取 200）：頁面日期 2026-12-10，meta PubDate 2026-12-10 20:29（頁面未標時區）；摘要歸屬：正文第 1 段、第 2 段第 2、3 句、第 3 段",
+      "discovered_on": "2026-12-11",
+      "discovery_batch_id": "2026-12-11-daily-1",
+      "first_disclosed_on": "2026-12-10",
+      "source_updates": [],
+      "original_excerpt": "12月9日，未来教师公益计划工作推进会在京召开。教育部党组成员、副部长杜江峰出席并讲话。 … 当前，人工智能正深刻重塑教育形态，改变知识获取的方式、教学组织的方式和师生互动的方式，充分发挥教师的育人主导作用、提升教师人工智能素养尤为重要。会议强调，要坚持标准引领、应用导向、贯通培养、底线思维，准确把握教师人工智能素养提升的关键要求，稳慎推进人工智能应用。 … 该计划由教育部教师工作司指导，北京字节跳动公益基金会捐赠支持，中国教师发展基金会立项实施，聚焦教师人工智能素养提升、学科教学课程资源研发、研训组织实施和课题研究，探索人工智能与教育教学深度融合的应用范式和实践路径。会上发布了《未来教师公益计划中小学教师人工智能教学应用报告（2026年度）》《未来教师公益计划人工智能赋能中小学学科教学参考指南（2026年版）》以及未来教师公益计划教学案例等成果。",
+      "source_checked": true,
+      "claim_text": "來源機構：中國教育部；資料標題：未来教师公益计划工作推进会召开；來源刊登日：2026-12-10。官方文件表示：中國教育部報導，未來教師公益計畫工作推進會 12 月 9 日在北京召開；會議指出人工智慧正深刻重塑教育形態，提升教師人工智慧素養尤為重要，並強調穩慎推進人工智慧應用；該計畫由中國教育部教師工作司指導、北京字節跳動公益基金會捐贈支持，會上發布《中小學教師人工智慧教學應用報告（2026年度）》《人工智慧賦能中小學學科教學參考指南（2026年版）》等成果。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "中國中央教育主管機關的工作動態新聞稿（會議報導），對象為中小學教師；計畫由北京字節跳動公益基金會捐贈支持、中國教師發展基金會立項實施；所發布報告與參考指南全文未見於中國教育部網站，本則只依新聞稿。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "第一輪 2026-12-11 國際政策子代理讀中國教育部工作動態列表與單篇頁（200）；本 session 擇正文第 1、2、3 段撰寫中文摘要；WebSearch 未見 12-09 較早同事件報導（索引有延遲）；第二輪 2026-12-11 由隔離子代理逐句對照原頁，判定需小修：基金會名稱照原文、補指南全名與實施單位、範圍說明刪「公私協作」、meta 時區改為未標、分類理由註推定。依建議修正後定稿。同一模型，非獨立審閱。",
+      "ai_lit_class": "A",
+      "ai_lit_dims": [
+        "T-PD",
+        "T-TEA"
+      ],
+      "ai_lit_note": "中央教育主管機關指導、聚焦中小學教師人工智慧素養提升與學科教學應用的計畫推進會，屬教師 AI 素養（A），對應 T-PD「評估教師AI素養以規劃專業增能」、T-TEA「設計AI與教學法整合的策略」（報告與指南未讀，維度依新聞稿所述計畫取向歸類推定）",
+      "audience": "k12",
+      "screening_note": "Verified 2026-12-11 for daily brief 2026-12-11.",
+      "verification_completed_on": "2026-12-11"
+    },
+    {
+      "candidate_id": "W2026-12-11-A04",
+      "category": "news_policy",
+      "source_url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&lev=0&m=020402&s=moe&boardSeq=108058",
+      "source_title": "인공지능·융합교육의 결실을 나눈다",
+      "source_organization": "韓國教育部",
+      "source_publication_date": "2026-12-10",
+      "source_locator": "韓國教育部 보도자료頁（2026-12-11 讀取 200）：列表登記日 2026-12-10，附件 hwpx「보도시점 (인터넷)2026. 12. 10.(목)12:00」；摘要歸屬：附件副題第 2 行、正文第 1 段、正文第 4 段（概要表後第 2 段）第 2 句",
+      "discovered_on": "2026-12-11",
+      "discovery_batch_id": "2026-12-11-daily-1",
+      "first_disclosed_on": "2026-12-10",
+      "source_updates": [],
+      "original_excerpt": "초중고 학교급별 정보수업 실천 사례 및 인공지능(AI) 활용·윤리 등 수업모델 공유, 융합교육(STEAM) 학생동아리의 융합형 연구과제 성과 발표 등 … 교육부(장관 직무대행 최은옥)와 한국과학창의재단(이사장 정우성)은 12월 11일(금)부터 12일(토)까지 한국과학기술회관(서울)에서 「2026년 인공지능(AI)·융합교육 성과공유회」를 개최한다. … 또한, 전국 100개의 ‘인공지능(AI)·융합교육 교사연구회’가 인공지능(AI) 활용·윤리 등 수업모델별 연구 성과를 발표한다.",
+      "source_checked": true,
+      "claim_text": "來源機構：韓國教育部；資料標題：인공지능·융합교육의 결실을 나눈다；來源刊登日：2026-12-10。官方文件表示：韓國教育部與韓國科學創意財團 12 月 11 日至 12 日在首爾韓國科學技術會館舉辦「2026年人工智慧（AI）·融合教育成果分享會」，分享國小至高中各學段資訊課實踐案例與 AI 運用、倫理等教學模式；全國 100 個 AI·融合教育教師研究會依 AI 運用、倫理等教學模式發表研究成果，並有融合教育（STEAM）學生社團的融合型研究課題成果發表。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "韓國中央教育主管機關與韓國科學創意財團的活動新聞稿（成果分享會預告），對象為中小學教師與學生；內容兼含 AI 教育與融合教育（STEAM），AI 運用與倫理教學模式為分享內容之一；學生 STEAM 社團展示與發表共 219 隊。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "第一輪 2026-12-11 國際政策子代理讀韓國教育部 보도자료列表與單篇頁（200）並下載附件 hwpx；本 session 擇副題、正文第 1 段與第 4 段撰寫中文摘要與中文譯名；第二輪 2026-12-11 由隔離子代理逐句對照單篇頁與 hwpx，判定需小修：摘要末句補「（STEAM）」「融合型」並照原文寫教學模式、T-ETH 內涵改為「創新AI倫理教學模式」並註推定、段落位置加註概要表後計數。依建議修正後定稿。同一模型，非獨立審閱。",
+      "ai_lit_class": "A",
+      "ai_lit_dims": [
+        "T-TEA",
+        "T-ETH"
+      ],
+      "ai_lit_note": "中央主管機關主辦、分享中小學 AI 運用與倫理教學模式及教師研究會成果的活動公告，屬 AI 素養活動（A），對應 T-TEA「設計AI與教學法整合的策略」、T-ETH「創新AI倫理教學模式」（活動兼含融合教育（STEAM），學生研究課題部分不計入對應；教學模式內容未公開，維度依新聞稿所述歸類推定）",
+      "audience": "k12",
+      "screening_note": "Verified 2026-12-11 for daily brief 2026-12-11.",
+      "verification_completed_on": "2026-12-11"
+    }
+  ],
+  "search_runs": [
+    {
+      "batch_id": "2026-12-11-daily-1",
+      "searched_on": "2026-12-11",
+      "lookback_days": 7,
+      "lookback_days_target": 30,
+      "sources": [
+        {
+          "group": "research-doi",
+          "query": "Crossref filter=from-created-date:2026-12-10,until-created-date:2026-12-11,type:journal-article, six query.bibliographic sets, proceedings-article set, watchlist-ISSN sets (J01-J53); pedagogical AI agent sets on Crossref, OpenAlex and arXiv; arXiv API four sets (HTTP 200); cs.CY/cs.HC new listings (10 Dec batch); publisher pages one try each (MDPI, T&F and IADIS 403, not bypassed)",
+          "status": "ok"
+        },
+        {
+          "group": "official-policy",
+          "query": "GOV.UK DfE/Ofqual/Ofsted Content API and AI cross-search, DfE consultation hub, Federal Register (ED filter, ED x AI, 'AI literacy', public inspection), MEXT RSS and press, MEXT Central Council for Education subcommittee index pages 002/004/101/129, China MOE and gov.cn, HK info.gov.hk, MOE Korea, KICE, KERIS, UNESCO newsroom, Eurydice; seven-day look-back",
+          "status": "ok"
+        },
+        {
+          "group": "taiwan-central",
+          "query": "MOE RSS, ED2700/ED2600/ED2800 RSS, K12EA news, Executive Yuan gazette open data (115-12-10), Executive Yuan news RSS and HTML list, NSTC RSS, MODA press releases page 1",
+          "status": "ok"
+        }
+      ],
+      "discovered": 4,
+      "added": 4,
+      "duplicates": 0
+    }
+  ],
+  "item_template": {
+    "candidate_id": "",
+    "category": "news_policy_or_research",
+    "source_url": "",
+    "source_title": "",
+    "source_publication_date": "",
+    "source_locator": "",
+    "original_excerpt": "",
+    "source_checked": false,
+    "claim_text": "",
+    "claim_class": "bibliographic_or_descriptive_or_high_impact",
+    "risk_tier": "low_or_medium_or_high",
+    "scope_limitation": "",
+    "translation_reviewed": false,
+    "conflict_unresolved": null,
+    "decision": "hold",
+    "ai_crosscheck_status": "not_started",
+    "ai_crosscheck_passes": 0,
+    "ai_crosscheck_record": ""
+  }
+}

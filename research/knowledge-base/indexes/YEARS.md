@@ -1984,6 +1984,10 @@
 | KB-2026-0673 — [Which One Prevails in AI-Supported Adaptive Learning Environments: Critical Thinking or Decision-Making?](https://doi.org/10.53850/joltida.1922601) | journal_article | 2026-12-07 | bibliographic_checked |
 | KB-2026-0674 — [Examining factors in a professional development program on teachers’ implementation of integrated AI curriculum](https://doi.org/10.1007/s11423-026-10768-y) | journal_article | 2026-12-09 | bibliographic_checked |
 | KB-2026-0675 — [2026自主學習節暨AI賦能教與學研討會 展現數位教學成果與AI賦能學習新樣貌](https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=D51087B4DC7D7A36) | government_announcement | 2026-12-09 | bibliographic_checked |
+| KB-2026-0676 — [Teacher Profiles in AI and Data Literacy: A Person-Centred Analysis](https://doi.org/10.3390/educsci16122128) | journal_article | 2026-12-10 | bibliographic_checked |
+| KB-2026-0677 — [Family-Facing Learning Analytics in AI-Supported Math Homework: Between Visibility and Agency](https://arxiv.org/abs/2612.14109) | preprint | 2026-12-09 | bibliographic_checked |
+| KB-2026-0678 — [未来教师公益计划工作推进会召开](https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/moe_1485/202612/t20261210_1461971.html) | government_announcement | 2026-12-10 | bibliographic_checked |
+| KB-2026-0679 — [인공지능·융합교육의 결실을 나눈다](https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&lev=0&m=020402&s=moe&boardSeq=108058) | government_announcement | 2026-12-10 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown
