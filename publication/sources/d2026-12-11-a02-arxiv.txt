@@ -1,0 +1,4 @@
+arXiv | 2026-12-09 | Family-Facing Learning Analytics in AI-Supported Math Homework: Between Visibility and Agency | https://arxiv.org/abs/2612.14109 | arXiv abs page (read 2026-12-11); preprint, not peer reviewed; comments: Accepted as a short paper at the 17th International Conference on Learning Analytics and Knowledge (LAK27)
+Submission history: [v1] Wed, 9 Dec 2026 00:02:44 UTC (983 KB); authors Conrad Borchers, Ziwen Yan, Cindy Peng, LuEttaMae Lawrence, Vincent Aleven; subject cs.CY
+Abstract excerpt (abstract sentences 1, 2 and 5, from the arXiv abs page; joined by " … "):
+Caregivers play an important role in middle school learning, yet learning analytics research has rarely examined how tutoring-system data should be represented when students and caregivers use the same information at home. … We studied two AI-supported homework prototypes. … We conducted two design workshops and six remote interviews with 16 middle school students and 10 caregivers.
