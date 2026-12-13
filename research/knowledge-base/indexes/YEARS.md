@@ -1988,6 +1988,10 @@
 | KB-2026-0677 — [Family-Facing Learning Analytics in AI-Supported Math Homework: Between Visibility and Agency](https://arxiv.org/abs/2612.14109) | preprint | 2026-12-09 | bibliographic_checked |
 | KB-2026-0678 — [未来教师公益计划工作推进会召开](https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/moe_1485/202612/t20261210_1461971.html) | government_announcement | 2026-12-10 | bibliographic_checked |
 | KB-2026-0679 — [인공지능·융합교육의 결실을 나눈다](https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&lev=0&m=020402&s=moe&boardSeq=108058) | government_announcement | 2026-12-10 | bibliographic_checked |
+| KB-2026-0680 — [Who makes pedagogical decisions? Teachers’ perspectives on generative AI–supported instructional design: a Q methodology study](https://doi.org/10.3389/fpsyg.2026.2057601) | journal_article | 2026-12-11 | bibliographic_checked |
+| KB-2026-0681 — [Designing an AI book discussion companion to foster cognitive engagement and reflective dialogue: a design-based study on elementary reading practices](https://doi.org/10.1007/s40692-026-00411-3) | journal_article | 2026-12-12 | bibliographic_checked |
+| KB-2026-0682 — [An empirical exploration of school leadership practices in the age of artificial intelligence](https://doi.org/10.1177/17411432261510866) | journal_article | 2026-12-09 | bibliographic_checked |
+| KB-2026-0683 — [Empowering High School Students in Chemical Inquiry: Using the Qianwen Large Language Model as a Cognitive Tool for Data Analysis in a Ferric Hydroxide Colloid Preparation Experiment](https://doi.org/10.1021/acs.jchemed.6c00659) | journal_article | 2026-12-09 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown
