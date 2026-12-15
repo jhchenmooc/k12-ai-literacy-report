@@ -285,6 +285,39 @@
       "doi": "10.1021/acs.jchemed.6c00659",
       "screening_note": "Verified 2026-12-13 for daily brief 2026-12-13.",
       "verification_completed_on": "2026-12-13"
+    },
+    {
+      "candidate_id": "W2026-12-11-A09",
+      "category": "news_policy",
+      "source_url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&lev=0&m=020402&s=moe&boardSeq=108091",
+      "source_title": "인공지능(AI) 기술로 세상을 이롭게, 디지털새싹 문제해결 경진대회 성황리에 마쳐",
+      "source_organization": "韓國教育部",
+      "source_publication_date": "2026-12-15",
+      "source_locator": "韓國教育部 보도자료頁（2026-12-15 讀取 200）：列表登記日 2026-12-15，附件 hwpx「보도시점 (인터넷)2026. 12. 15.(화)06:00」；摘要歸屬：附件正文第 1 段、第 2 段、決賽評審段第 1、2 句",
+      "discovered_on": "2026-12-15",
+      "discovery_batch_id": "2026-12-15-daily-1",
+      "first_disclosed_on": "2026-12-15",
+      "source_updates": [],
+      "original_excerpt": "교육부(장관 직무대행 최은옥)와 한국과학창의재단(이사장 정우성)은 12월 11일(금)부터 13일(일)까지 서울 동대문디자인플라자(DDP)에서 「2026 디지털새싹 문제해결 경진대회(2026 C.O.D.E.*)」 결선을 성공적으로 개최했다. … 이번 경진대회는 중·고등학생이 참여 대상으로, ‘세상을 이롭게 하는 코드(C.O.D.E.), 미래를 디자인(Design)하다’를 주제로 열렸다. 지난 8월부터 ‘도전’, ‘성장’, ‘상상’ 3개의 부문으로 나누어 공모*와 서면 심사를 실시하고, 총 45개 본선 진출 팀(부문별 15팀)을 선발하였다. 이들은 직접 선정한 사회 문제를 실전형 연구과제(프로젝트)로 삼아, 3개월(9~11월) 간 인공지능(AI) 기술을 활용하여 연구과제(프로젝트) 해결을 위한 시제품을 제작하였다. … 3일간 치러진 부문별 결선에서는 참가 학생들의 무대 발표와 시연, 결과물 전시가 이어졌다. 이를 문제 인식의 창의성, 해결 방안의 구체성, 구현 완성도 등을 기준으로 종합 평가하고, 부문별 1위(대상) 3개 팀에 교육부 장관상을 수여하였다.",
+      "source_checked": true,
+      "claim_text": "來源機構：韓國教育部；資料標題：인공지능(AI) 기술로 세상을 이롭게, 디지털새싹 문제해결 경진대회 성황리에 마쳐；來源刊登日：2026-12-15。官方文件表示：韓國教育部與韓國科學創意財團 12 月 11 日至 13 日在首爾東大門設計廣場舉辦「2026 數位新芽問題解決競賽」決賽；競賽對象為國中與高中生，分三個組別選出 45 隊進入本賽，各隊以自選的社會問題為專題，在 9 至 11 月的三個月間運用人工智慧（AI）技術製作原型；決賽有舞台發表、示範與成果展示，綜合評分後各組第一名共 3 隊獲韓國教育部長獎。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "韓國中央教育主管機關與韓國科學創意財團的競賽結果新聞稿，對象為國中與高中學生（每隊學生 3 人、指導教師 1 人）；民間企業擔任各組贊助並參與專題指導，各組第一名隊伍另獲企業後續支援；新聞稿關聯國政課題「99-1. 強化中小學人工智慧教育並建構以資料為基礎的未來教育體制」；新聞稿對活動成效與學生收穫的敘述屬機構自述，本則不轉述。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "第一輪 2026-12-15 國際政策子代理讀韓國教育部 보도자료列表與單篇頁（200）並下載附件 hwpx；本 session 擇正文第 1、2 段與決賽評審段撰寫中文摘要與中文譯名；第二輪 2026-12-15 由隔離子代理逐句對照單篇頁與 hwpx，判定需小修：書目行拆開列表頁、單篇頁與附件的讀取紀錄；摘要改用臺灣用語（組別、本賽、原型、教育部長獎）；發布閘門要求外國機構冠國名，「教育部長獎」改為「韓國教育部長獎」並照原文寫決賽評分方式；範圍說明補國政課題全名與機構自述成效不轉述，加註機構自述成效；分類理由刪去原文未明寫的「全國」。同一模型，非獨立審閱。",
+      "ai_lit_class": "A",
+      "ai_lit_dims": [
+        "S-BAS"
+      ],
+      "ai_lit_note": "中央主管機關主辦、國高中學生自選社會問題並運用 AI 技術製作雛形的 AI 專題競賽（中央與 16 個市道教育廳主辦），屬 AI 素養活動（A，比照 D20261114-02），對應 S-BAS「活用AI解決在地問題」",
+      "audience": "k12",
+      "screening_note": "Verified 2026-12-15 for daily brief 2026-12-15.",
+      "verification_completed_on": "2026-12-15"
     }
   ],
   "search_runs": [
@@ -328,6 +361,32 @@
       ],
       "discovered": 4,
       "added": 4,
+      "duplicates": 0
+    },
+    {
+      "batch_id": "2026-12-15-daily-1",
+      "searched_on": "2026-12-15",
+      "lookback_days": 7,
+      "lookback_days_target": 30,
+      "sources": [
+        {
+          "group": "research-doi",
+          "query": "Crossref filter=from-created-date:2026-12-14,until-created-date:2026-12-15,type:journal-article, six query.bibliographic sets, proceedings-article set, watchlist-ISSN sets (J01-J53); pedagogical AI agent sets on Crossref, OpenAlex and arXiv; arXiv API four sets (HTTP 200); cs.CY/cs.HC new listings (14 Dec batch) and pastweek listings; publisher pages one try each (T&F 403 and Elsevier redirect script, not bypassed)",
+          "status": "ok"
+        },
+        {
+          "group": "official-policy",
+          "query": "GOV.UK DfE/Ofqual/Ofsted Content API and AI cross-search, DfE consultation hub, Federal Register (ED filter, ED x AI, AI literacy, public inspection), MEXT RSS and press, MEXT Central Council for Education subcommittee index pages 002/004/101/129 and council report list, China MOE and gov.cn, HK info.gov.hk, MOE Korea (list page third try after two curl connection errors), KICE, KERIS, UNESCO newsroom, Eurydice; seven-day look-back",
+          "status": "ok"
+        },
+        {
+          "group": "taiwan-central",
+          "query": "MOE RSS, ED2700/ED2600/ED2800 RSS, K12EA news, Executive Yuan gazette open data (115-12-14; 12-12 and 12-13 not issued), Executive Yuan news RSS and HTML list, NSTC RSS, MODA press releases page 1",
+          "status": "ok"
+        }
+      ],
+      "discovered": 1,
+      "added": 1,
       "duplicates": 0
     }
   ],
