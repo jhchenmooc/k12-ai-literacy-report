@@ -318,6 +318,75 @@
       "audience": "k12",
       "screening_note": "Verified 2026-12-15 for daily brief 2026-12-15.",
       "verification_completed_on": "2026-12-15"
+    },
+    {
+      "candidate_id": "W2026-12-11-A10",
+      "category": "research",
+      "source_url": "https://doi.org/10.1007/s11423-026-10770-4",
+      "source_title": "Beyond revision: understanding collaborative feedback processing with AI-enabled multimodal feedback",
+      "source_organization": "Educational Technology Research and Development（Springer）",
+      "source_publication_date": "2026-12-15",
+      "source_locator": "Springer 文章頁（2026-12-16 讀取 200）：Published 15 December 2026，meta citation_online_date 2026/12/15；摘要歸屬：Abstract 第 3、4、5 句",
+      "discovered_on": "2026-12-16",
+      "discovery_batch_id": "2026-12-16-daily-1",
+      "first_disclosed_on": "2026-12-15",
+      "source_updates": [],
+      "original_excerpt": "While GenAI-enabled multimodal feedback creates new opportunities for feedback processing, little is known about how young learners engage with such feedback collaboratively or how different feedback-processing trajectories are associated with their learning outcomes. … This explanatory mixed-methods study examined 82 lower-primary students from four classes across two Singapore schools. … Group interactions during GenAI-supported learning activities were analysed using content analysis and Ordered Network Analysis, alongside pre- and post-tests of learning outcomes.",
+      "source_checked": true,
+      "claim_text": "來源機構：Educational Technology Research and Development（Springer）；資料標題：Beyond revision: understanding collaborative feedback processing with AI-enabled multimodal feedback；來源刊登日：2026-12-15。作者摘要報告：作者指出，生成式 AI 多模態回饋為回饋處理帶來新機會，但少有研究探討年幼學習者如何協作處理這類回饋；本研究以解釋性混合方法，探討新加坡兩所學校四個班級的 82 名國小低年級學生，以內容分析與有序網路分析檢視學生在生成式 AI 支援學習活動中的小組互動，並搭配學習成果前後測。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "同儕審查期刊論文（Educational Technology Research and Development，監測清單 J07）；新加坡兩校四班 82 名國小低年級學生，解釋性混合方法，並有學習成果前後測（摘要未說明是否設對照組）；同團隊另有一篇以兩個小組為對象的質性個案研究刊於 Computer Assisted Language Learning（2026-10-19），非本篇早期版本。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "監測清單 J07；第一輪 2026-12-16 子代理以 Crossref 監測期刊 ISSN 查詢列出並讀 Springer 文章頁（200）；本 session 擇摘要第 3、4、5 句撰寫中文摘要與中文譯名，發現與建議不寫入；OpenAlex 篇名查詢未見更早版本，查詢結果存檔；第二輪 2026-12-16 由隔離子代理逐句對照 Springer 頁，判定需小修：範圍說明刪去摘要未寫的「單組」「沒有對照組」、摘要改「年幼學習者」與「有序網路分析」、知識庫加 TOPIC_INTERVENTION。同一模型，非獨立審閱。",
+      "ai_lit_class": "B",
+      "ai_lit_dims": [
+        "S-LRN"
+      ],
+      "ai_lit_note": "國小低年級學生在生成式 AI 支援的學習活動中協作處理 AI 產生的多模態回饋，屬 AI 工具在學習中的使用（B），對應 S-LRN「應用AI工具強化領域學習」",
+      "audience": "k12",
+      "doi": "10.1007/s11423-026-10770-4",
+      "screening_note": "Verified 2026-12-16 for daily brief 2026-12-16.",
+      "verification_completed_on": "2026-12-16"
+    },
+    {
+      "candidate_id": "W2026-12-11-A11",
+      "category": "research",
+      "source_url": "https://doi.org/10.3389/feduc.2026.1942090",
+      "source_title": "AI-first help-seeking: development and validation of a scale for measuring instrumental and executive AI help-seeking",
+      "source_organization": "Frontiers in Education（Frontiers）",
+      "source_publication_date": "2026-12-15",
+      "source_locator": "Frontiers 文章頁（2026-12-16 讀取 200）：Published 15 December 2026（meta citation_online_date 2026/11/04 為接受日）；摘要歸屬：Abstract 第 2、3、4、6 句",
+      "discovered_on": "2026-12-16",
+      "discovery_batch_id": "2026-12-16-daily-1",
+      "first_disclosed_on": "2026-12-15",
+      "source_updates": [],
+      "original_excerpt": "Currently, existing measures do not capture their tendency to use AI before engaging their own cognitive effort. … Drawing on traditional theories of self-regulated learning and adaptive Help-Seeking, the study developed and validated the AI-First Help-Seeking Scale. … The validation process followed established psychometric procedures, including construct conceptualization, item generation, expert review, pilot testing (n = 60), exploratory factor analysis (n = 252), and confirmatory factor analysis (n = 253). … The results supported a two-factor structure representing Instrumental and Executive AI-First Help-Seeking.",
+      "source_checked": true,
+      "claim_text": "來源機構：Frontiers in Education（Frontiers）；資料標題：AI-first help-seeking: development and validation of a scale for measuring instrumental and executive AI help-seeking；來源刊登日：2026-12-15。作者摘要報告：作者指出，現有測量工具未能捕捉在投入自身認知努力前就先使用 AI 的傾向；研究依自我調節學習與適應性求助理論，發展並驗證「AI 優先求助量表」，程序包括建構概念化、題目編擬、專家審查、預試（60 人）、探索性因素分析（252 人）與驗證性因素分析（253 人），作者報告結果支持「工具性」與「執行性」AI 優先求助的兩因素結構。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "同儕審查期刊論文（Frontiers in Education，監測清單 J29）；依全文為巴勒斯坦中學生與教師，最終驗證樣本 505 人（學生 297 人、15–19 歲；教師 208 人），另有 60 人預試；量表發展與驗證研究，非介入研究；作者自述聚合效度與區辨效度證據不一。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "監測清單 J29；第一輪 2026-12-16 子代理以 Crossref 監測期刊 ISSN 查詢列出並讀 Frontiers 文章頁（200）；本 session 擇摘要第 2、3、4、6 句撰寫中文摘要與中文譯名；OpenAlex 篇名查詢未見更早版本，查詢結果存檔；第二輪 2026-12-16 由隔離子代理逐句對照 Frontiers 頁與全文，判定需小修：摘要刪去所引句未寫的「師生」、結果句加「作者報告」，學段代碼依學生 15–19 歲改為 STAGE_UPPER_SECONDARY；摘要未寫國別，國別碼不在既有對照表，知識庫不標研究國別，國別寫在範圍說明。同一模型，非獨立審閱。",
+      "ai_lit_class": "A",
+      "ai_lit_dims": [
+        "S-LRN",
+        "S-ETH"
+      ],
+      "ai_lit_note": "測量中學師生在投入自身認知努力前先使用 AI 求助的傾向，研究重點是使用 AI 時的依賴與求助行為，依準則判 A，對應 S-LRN「理解AI輔助學習的角色功能」、S-ETH「落實AI使用規範與責任」",
+      "audience": "k12",
+      "doi": "10.3389/feduc.2026.1942090",
+      "screening_note": "Verified 2026-12-16 for daily brief 2026-12-16.",
+      "verification_completed_on": "2026-12-16"
     }
   ],
   "search_runs": [
@@ -387,6 +456,32 @@
       ],
       "discovered": 1,
       "added": 1,
+      "duplicates": 0
+    },
+    {
+      "batch_id": "2026-12-16-daily-1",
+      "searched_on": "2026-12-16",
+      "lookback_days": 7,
+      "lookback_days_target": 30,
+      "sources": [
+        {
+          "group": "research-doi",
+          "query": "Crossref filter=from-created-date:2026-12-15,until-created-date:2026-12-16,type:journal-article, six query.bibliographic sets, proceedings-article set, watchlist-ISSN sets (J01-J53); pedagogical AI agent sets on Crossref, OpenAlex and arXiv; arXiv API four sets (HTTP 200); cs.CY/cs.HC new and pastweek listings (15 Dec batch); publisher pages one try each (T&F and Emerald 403, REDIMAT verification page, IEEE 202 empty, not bypassed)",
+          "status": "ok"
+        },
+        {
+          "group": "official-policy",
+          "query": "GOV.UK DfE/Ofqual/Ofsted Content API and AI cross-search, DfE consultation hub, Federal Register (ED filter, ED x AI, AI literacy, public inspection), MEXT RSS, press and minister press conference text, MEXT Central Council for Education subcommittee index pages 002/004/101/129 and council report list, China MOE and gov.cn, HK info.gov.hk, MOE Korea (second try after one curl connection error), KICE, KERIS, UNESCO newsroom, Eurydice; seven-day look-back",
+          "status": "ok"
+        },
+        {
+          "group": "taiwan-central",
+          "query": "MOE RSS, ED2700/ED2600/ED2800 RSS, K12EA news, Executive Yuan gazette open data (115-12-15; 12-16 not yet posted), Executive Yuan news RSS and HTML list, NSTC RSS, MODA press releases page 1",
+          "status": "ok"
+        }
+      ],
+      "discovered": 2,
+      "added": 2,
       "duplicates": 0
     }
   ],

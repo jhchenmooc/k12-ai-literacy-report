@@ -1993,6 +1993,8 @@
 | KB-2026-0682 — [An empirical exploration of school leadership practices in the age of artificial intelligence](https://doi.org/10.1177/17411432261510866) | journal_article | 2026-12-09 | bibliographic_checked |
 | KB-2026-0683 — [Empowering High School Students in Chemical Inquiry: Using the Qianwen Large Language Model as a Cognitive Tool for Data Analysis in a Ferric Hydroxide Colloid Preparation Experiment](https://doi.org/10.1021/acs.jchemed.6c00659) | journal_article | 2026-12-09 | bibliographic_checked |
 | KB-2026-0684 — [인공지능(AI) 기술로 세상을 이롭게, 디지털새싹 문제해결 경진대회 성황리에 마쳐](https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&lev=0&m=020402&s=moe&boardSeq=108091) | government_announcement | 2026-12-15 | bibliographic_checked |
+| KB-2026-0685 — [Beyond revision: understanding collaborative feedback processing with AI-enabled multimodal feedback](https://doi.org/10.1007/s11423-026-10770-4) | journal_article | 2026-12-15 | bibliographic_checked |
+| KB-2026-0686 — [AI-first help-seeking: development and validation of a scale for measuring instrumental and executive AI help-seeking](https://doi.org/10.3389/feduc.2026.1942090) | journal_article | 2026-12-15 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown
