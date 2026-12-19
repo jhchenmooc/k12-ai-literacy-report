@@ -216,6 +216,74 @@
       "audience": "k12",
       "screening_note": "Verified 2026-12-18 for daily brief 2026-12-18.",
       "verification_completed_on": "2026-12-18"
+    },
+    {
+      "candidate_id": "W2026-12-18-A07",
+      "category": "research",
+      "source_url": "https://doi.org/10.1007/s44217-026-02597-1",
+      "source_title": "Exploring the use of a customized AI chatbot to support self-regulated learning in high school mathematics classrooms",
+      "source_organization": "Discover Education（Springer）",
+      "source_publication_date": "2026-12-18",
+      "source_locator": "Springer 文章頁（2026-12-19 讀取 200）：Published 18 December 2026，meta citation_online_date 2026/12/18；摘要歸屬：Abstract Introduction 第 1、2 句、Methods 第 1、2、3 句",
+      "discovered_on": "2026-12-19",
+      "discovery_batch_id": "2026-12-19-daily-1",
+      "first_disclosed_on": "2026-12-18",
+      "source_updates": [],
+      "original_excerpt": "AI chatbots are increasingly used by secondary students, yet little is known about how to integrate them into learning practices that promote self-regulated learning in K–12 settings. … This exploratory study investigated a mathematics intervention embedding a customized AI chatbot within the Self-Regulated Strategy Development framework to support high school geometry learning. … Fifty-three high school students participated in a six-lesson AI-supported mathematics intervention featuring a customized AI chatbot focused on the Pythagorean theorem. … Students solved word problems assessing a trained concept (the Pythagorean theorem) and an untaught novel concept (trigonometry), both with and without AI access. … Student-chatbot interaction logs were qualitatively coded, mathematics outcomes were analyzed using repeated-measures ANOVA, and student perceptions were examined through survey data.",
+      "source_checked": true,
+      "claim_text": "來源機構：Discover Education（Springer）；資料標題：Exploring the use of a customized AI chatbot to support self-regulated learning in high school mathematics classrooms；來源刊登日：2026-12-18。作者摘要報告：作者指出，中學生日益使用 AI 聊天機器人，但如何把它融入促進自我調節學習的學習做法所知甚少；本探索性研究在自我調節策略發展架構中嵌入客製 AI 聊天機器人，53 名高中生參加以畢氏定理為主題的六堂數學課，在可用與不可用 AI 的情況下解答已教與未教概念的文字題；研究分析互動紀錄、數學表現與學生問卷。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "同儕審查期刊論文（Discover Education，監測清單 J32）；全文說明研究在美國東南部一所郊區公立學校進行，53 名高中生，探索性研究，未設對照組（同一批學生在可用與不可用 AI 兩種條件下作答）。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "監測清單 J32；第一輪 2026-12-19 子代理以 Crossref 監測期刊 ISSN 查詢列出並讀 Springer 文章頁（200）；本 session 擇摘要 Introduction 第 1、2 句與 Methods 第 1–3 句撰寫中文摘要與中文譯名，並在全文確認國別與學校；結果與結論不寫入；OpenAlex 篇名查詢未見更早版本；第二輪 2026-12-19 由隔離子代理逐句對照 Springer 頁與全文，判定需小修：依範圍準則「學生以 AI 自主學習的策略與自我調節」改判 A 並補 S-LRN 內涵；摘要「少有研究」改「所知甚少」。同一模型，非獨立審閱。",
+      "ai_lit_class": "A",
+      "ai_lit_dims": [
+        "S-LRN"
+      ],
+      "ai_lit_note": "高中生在自我調節策略發展（SRSD）數學課中使用客製 AI 聊天機器人，研究其與聊天機器人的對話模式與自我調節學習，屬學生以 AI 學習的策略與自我調節（A；兼有工具成效，依「兩者兼有時判 A」），對應 S-LRN「AI轉化自我、共同與社會調節」「應用AI工具強化領域學習」",
+      "audience": "k12",
+      "doi": "10.1007/s44217-026-02597-1",
+      "screening_note": "Verified 2026-12-19 for daily brief 2026-12-19.",
+      "verification_completed_on": "2026-12-19"
+    },
+    {
+      "candidate_id": "W2026-12-18-A08",
+      "category": "research",
+      "source_url": "https://doi.org/10.1002/jcal.70399",
+      "source_title": "Enhancing Computational Thinking and Academic Achievement With Generative Artificial Intelligence and Personalized Recommendations",
+      "source_organization": "Journal of Computer Assisted Learning（Wiley）",
+      "source_publication_date": "2026-12-18",
+      "source_locator": "首發日依 Crossref published-online（出版社頁讀取失敗：Wiley 回 403）：2026-12-18；Crossref 摘要 Methods 第 1 句（出版者存入，未讀出版社頁）",
+      "discovered_on": "2026-12-19",
+      "discovery_batch_id": "2026-12-19-daily-1",
+      "first_disclosed_on": "2026-12-18",
+      "source_updates": [],
+      "original_excerpt": "A 12‐week quasi‐experiment was conducted with 410 high school students from eight classes.",
+      "source_checked": true,
+      "claim_text": "來源機構：Journal of Computer Assisted Learning（Wiley）；資料標題：Enhancing Computational Thinking and Academic Achievement With Generative Artificial Intelligence and Personalized Recommendations；來源刊登日：2026-12-18。",
+      "claim_class": "bibliographic",
+      "risk_tier": "low",
+      "scope_limitation": "同儕審查期刊論文（Journal of Computer Assisted Learning，監測清單 J06）；Crossref 摘要所述為 8 班 410 名高中生、為期 12 週的準實驗（資訊科專題式學習，4 班使用結合生成式 AI 與個人化推薦的課程助理、另 4 班僅專題式學習為對照組），屬介入研究；作者單位在中國；本則只為書目事實。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "監測清單 J06；第一輪 2026-12-19 子代理以 Crossref 監測期刊 ISSN 查詢列出（Wiley 403，未繞過）；本 session 讀 Crossref 紀錄（published-online 2026-12-18）並取出版者存入的摘要 Methods 第 1 句；只發書目，列入瀏覽器清單待補摘要；第二輪 2026-12-19 由隔離子代理對照 Crossref 紀錄，判定通過（範圍說明補對照組）；發布閘門不允許中文譯名含「推薦」，譯名改為「個人化推送」。同一模型，非獨立審閱。",
+      "ai_lit_class": "B",
+      "ai_lit_dims": [
+        "S-LRN"
+      ],
+      "ai_lit_note": "高中生在資訊科專題式學習中使用結合生成式 AI 與個人化推薦的課程助理，屬 AI 工具在學習中的使用（B；依篇名與 Crossref 摘要判讀），對應 S-LRN「應用AI工具強化領域學習」",
+      "audience": "k12",
+      "doi": "10.1002/jcal.70399",
+      "screening_note": "Verified 2026-12-19 for daily brief 2026-12-19.",
+      "verification_completed_on": "2026-12-19"
     }
   ],
   "search_runs": [
@@ -248,6 +316,32 @@
       ],
       "discovered": 6,
       "added": 6,
+      "duplicates": 0
+    },
+    {
+      "batch_id": "2026-12-19-daily-1",
+      "searched_on": "2026-12-19",
+      "lookback_days": 7,
+      "lookback_days_target": 30,
+      "sources": [
+        {
+          "group": "research-doi",
+          "query": "Crossref filter=from-created-date:2026-12-18,until-created-date:2026-12-19,type:journal-article and proceedings-article, six query.bibliographic sets, watchlist-ISSN sets (J01-J53, with and without AI terms); pedagogical AI agent sets on Crossref, OpenAlex and arXiv; arXiv API four sets (HTTP 200); cs.CY/cs.HC new and pastweek listings (18 Dec batch; no announcement on 19 Dec); publisher pages one try each (Wiley, MDPI, SAGE, SSRN 403, Elsevier redirect script, not bypassed)",
+          "status": "ok"
+        },
+        {
+          "group": "official-policy",
+          "query": "GOV.UK DfE/Ofqual/Ofsted Content API and AI cross-search, DfE consultation hub, Federal Register (ED filter, ED x AI, AI literacy, 18 Dec issue, public inspection), MEXT RSS and press, Central Council for Education index pages 002/004/101/129, council page and chukyo3 list, China MOE and gov.cn, HK info.gov.hk (18 Dec full day), MOE Korea (list after connection resets; items 108102 and 108115 read), KICE, KERIS, UNESCO newsroom (HTTP 200; unesdoc PDFs 403, not bypassed), Eurydice; look-back from 2026-12-18T00:23Z",
+          "status": "ok"
+        },
+        {
+          "group": "taiwan-central",
+          "query": "MOE RSS, ED2700/ED2600/ED2800 RSS, K12EA news, Executive Yuan gazette open data (115-12-18; 12-19 not published), Executive Yuan news RSS and HTML list, NSTC RSS, MODA press releases page 1",
+          "status": "ok"
+        }
+      ],
+      "discovered": 2,
+      "added": 2,
       "duplicates": 0
     }
   ],
