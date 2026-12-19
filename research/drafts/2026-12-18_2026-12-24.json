@@ -284,6 +284,74 @@
       "doi": "10.1002/jcal.70399",
       "screening_note": "Verified 2026-12-19 for daily brief 2026-12-19.",
       "verification_completed_on": "2026-12-19"
+    },
+    {
+      "candidate_id": "W2026-12-18-A09",
+      "category": "research",
+      "source_url": "https://arxiv.org/abs/2612.28477",
+      "source_title": "How is AI Relevant to My Future Career? Students' Perceptions of AI Capabilities, Limitations, Ethics, and Human-AI Collaboration Across Career Fields",
+      "source_organization": "arXiv",
+      "source_publication_date": "2026-12-18",
+      "source_locator": "arXiv abs 頁（2026-12-19 讀取 200）Submission history：[v1] Tue, 6 Oct 2026 17:00:12 UTC；首發日依 arXiv 公告日（cs.HC 2026-12-18 週五 new 列表「New submissions」，管理者 2026-12-19 決定）；摘要歸屬：Abstract 第 2、3、7 句",
+      "discovered_on": "2026-12-19",
+      "discovery_batch_id": "2026-12-19-daily-2",
+      "first_disclosed_on": "2026-12-18",
+      "source_updates": [],
+      "original_excerpt": "We examined surveys from 399 students in grades 7-12 at five U.S. schools before and after a two-hour lesson about AI. … Students rated AI's connection to seven career fields and explained its role in fields that interested them. … Across fields, students considered both what AI could contribute and what work should remain human.",
+      "source_checked": true,
+      "claim_text": "來源機構：arXiv；資料標題：How is AI Relevant to My Future Career? Students' Perceptions of AI Capabilities, Limitations, Ethics, and Human-AI Collaboration Across Career Fields；來源刊登日：2026-12-18。作者摘要報告：作者以美國 5 所學校 399 名 7 至 12 年級學生在一堂兩小時 AI 課程前後填寫的問卷為材料，學生評估 AI 與七個職涯領域的關聯，並說明 AI 在自己感興趣領域中的角色；作者報告，各領域的學生都同時考量 AI 能貢獻什麼，以及哪些工作應由人來做。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "預印本 v1，未經同儕審查；arXiv 頁 v1 提交日為 2026-10-06，但 2026-12-18 才首次列入公告，依管理者決定以公告日為首發日；美國 5 州 5 校 399 名 7 至 12 年級學生，單一課程前後問卷（兩個實施年度、15 名教師授課；開放題前後回答並非完全配對），作者說明前後比較屬描述性。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "arXiv 預印本；第一輪 2026-12-19 子代理讀 cs.HC /new（12-18 批次）、arXiv API 與 abs 頁（200）；v1 提交日 10-06 與公告日 12-18 不同，列管理者決定，管理者 2026-12-19 在每日短訊 session 回覆「arXiv 以公告日收」；本 session 擇摘要第 2、3、7 句撰寫中文摘要與中文譯名，並在全文確認 5 州 5 校；評分變化不寫入；第二輪 2026-12-19 由隔離子代理逐句對照 abs 頁、全文與 cs.HC 列表，判定需小修：解讀說明刪去重複句，範圍說明補實施年度與授課教師數。同一模型，非獨立審閱。",
+      "ai_lit_class": "A",
+      "ai_lit_dims": [
+        "S-BAS",
+        "S-ETH"
+      ],
+      "ai_lit_note": "國高中學生上 AI 課程前後評估 AI 與職涯領域的關聯，並思考 AI 的能力、限制與哪些工作應由人來做，屬學生 AI 素養研究（A），對應 S-BAS「理解AI運作原理與限制」、S-ETH「思辨AI中的應用與取捨」",
+      "audience": "k12",
+      "screening_note": "Verified 2026-12-19 for daily brief 2026-12-19.",
+      "verification_completed_on": "2026-12-19"
+    },
+    {
+      "candidate_id": "W2026-12-18-A10",
+      "category": "research",
+      "source_url": "https://arxiv.org/abs/2612.28468",
+      "source_title": "NoticeMore: Human-GenAI Co-Reflection on Classroom Challenges and Teachers' Blind Spots",
+      "source_organization": "arXiv",
+      "source_publication_date": "2026-12-18",
+      "source_locator": "arXiv abs 頁（2026-12-19 讀取 200）Submission history：[v1] Tue, 6 Oct 2026 16:48:16 UTC；首發日依 arXiv 公告日（cs.HC 2026-12-18 週五 new 列表「New submissions」，管理者 2026-12-19 決定）；摘要歸屬：Abstract 第 1、2、3、4 句",
+      "discovered_on": "2026-12-19",
+      "discovery_batch_id": "2026-12-19-daily-2",
+      "first_disclosed_on": "2026-12-18",
+      "source_updates": [],
+      "original_excerpt": "Teachers' interpretations of classroom difficulties shape how they respond, yet their initial accounts may overlook relevant perspectives. … We designed NoticeMore, a Human--GenAI co-reflection system that generates potential blind spots for teachers to evaluate and explore. … In an exploratory study of 70 reflection sessions from 37 teachers, teachers rated 81.3% of blind-spot cards as at least partially fitting and sometimes explored cards they considered only a partial fit. … Evaluating fit itself became part of reflection: teachers compared generated perspectives with classroom experience, identified what the AI had missed, and reconsidered why challenges occurred and what they might try next.",
+      "source_checked": true,
+      "claim_text": "來源機構：arXiv；資料標題：NoticeMore: Human-GenAI Co-Reflection on Classroom Challenges and Teachers' Blind Spots；來源刊登日：2026-12-18。作者摘要報告：作者指出，教師對課堂困難的最初解讀可能忽略相關觀點；研究團隊設計 NoticeMore 系統，由生成式 AI 產生教師可能的盲點供教師評估與探索；在 37 名教師共 70 次反思的探索性研究中，作者報告，判斷這些觀點是否貼切本身就成為反思的一部分，教師會對照課堂經驗、找出 AI 遺漏之處。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "預印本 v1，未經同儕審查；arXiv 頁 v1 提交日為 2026-10-06，但 2026-12-18 才首次列入公告，依管理者決定以公告日為首發日；37 名教師、70 次反思的探索性研究，無對照組；學段依全文（主要任教於中小學數學與 STEM 學科），摘要未寫；國別未寫，作者單位在美國。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "arXiv 預印本；第一輪 2026-12-19 子代理讀 cs.HC /new（12-18 批次）、arXiv API 與 abs 頁（200）；v1 提交日 10-06 與公告日 12-18 不同，列管理者決定，管理者 2026-12-19 在每日短訊 session 回覆「arXiv 以公告日收」；本 session 擇摘要第 1–4 句撰寫中文摘要與中文譯名，並在全文確認學段；貼切比例不寫入；第二輪 2026-12-19 由隔離子代理逐句對照 abs 頁、全文與 cs.HC 列表，判定需小修：範圍說明「非介入研究」改為「無對照組」（教師實際使用系統）。同一模型，非獨立審閱。",
+      "ai_lit_class": "A",
+      "ai_lit_dims": [
+        "T-PD",
+        "T-BAS"
+      ],
+      "ai_lit_note": "在職教師使用生成式 AI 產生的觀點進行教學反思，並評估、檢核 AI 產出，屬教師 AI 素養與專業發展研究（A），對應 T-PD「辨識與選用促進教師專業發展的AI教練」、T-BAS「執行監督以檢核AI產出」",
+      "audience": "k12",
+      "screening_note": "Verified 2026-12-19 for daily brief 2026-12-19.",
+      "verification_completed_on": "2026-12-19"
     }
   ],
   "search_runs": [
@@ -337,6 +405,22 @@
         {
           "group": "taiwan-central",
           "query": "MOE RSS, ED2700/ED2600/ED2800 RSS, K12EA news, Executive Yuan gazette open data (115-12-18; 12-19 not published), Executive Yuan news RSS and HTML list, NSTC RSS, MODA press releases page 1",
+          "status": "ok"
+        }
+      ],
+      "discovered": 2,
+      "added": 2,
+      "duplicates": 0
+    },
+    {
+      "batch_id": "2026-12-19-daily-2",
+      "searched_on": "2026-12-19",
+      "lookback_days": 7,
+      "lookback_days_target": 30,
+      "sources": [
+        {
+          "group": "research-doi",
+          "query": "Supplement after manager decision 2026-12-19: arXiv cs.HC new listings for Friday 18 Dec 2026 and abs pages for 2612.28477 and 2612.28468 (HTTP 200); first disclosure dated by announcement per manager decision",
           "status": "ok"
         }
       ],
