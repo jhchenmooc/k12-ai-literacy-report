@@ -2001,6 +2001,8 @@
 | KB-2026-0690 — [Ny AI-strakspakke ændrer prøverne og undervisningen i gymnasiet](https://uvm.dk/aktuelt/nyheder/2026/december/261217-ny-ai-strakspakke-aendrer-proeverne-og-undervisningen-i-gymnasiet/) | government_announcement | 2026-12-17 | bibliographic_checked |
 | KB-2026-0691 — [From technology users to digital leaders: Uzbekistan’s teachers embrace AI for better learning](https://www.unesco.org/en/articles/technology-users-digital-leaders-uzbekistans-teachers-embrace-ai-better-learning) | government_announcement | 2026-12-17 | bibliographic_checked |
 | KB-2026-0692 — [‘교육분야 인공지능 윤리원칙’ 개정안 시안 발표](https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&lev=0&m=020402&s=moe&boardSeq=108103) | government_announcement | 2026-12-16 | bibliographic_checked |
+| KB-2026-0693 — [Exploring the use of a customized AI chatbot to support self-regulated learning in high school mathematics classrooms](https://doi.org/10.1007/s44217-026-02597-1) | journal_article | 2026-12-18 | bibliographic_checked |
+| KB-2026-0694 — [Enhancing Computational Thinking and Academic Achievement With Generative Artificial Intelligence and Personalized Recommendations](https://doi.org/10.1002/jcal.70399) | journal_article | 2026-12-18 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown
