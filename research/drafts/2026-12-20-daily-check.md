@@ -1,4 +1,4 @@
-# 每日短訊查核紀錄：2026-12-20（0 則）
+# 每日短訊查核紀錄：2026-12-20（8 則，管理者決定後發布）
 
 > 每日短訊例行作業，由排程觸發，在每日短訊專用 session 執行。今天週日，候選池沿用 `2026-12-18_2026-12-24.json`。
 > - **檢索：** 三個子代理分頭執行（國際研究、國際政策、臺灣中央來源），判讀由本 session 複核。每個來源原則上只查一次，例外見下。
@@ -7,7 +7,7 @@
 >   - 都沒帶 email 或 mailto，沒換 User-Agent，沒用無頭瀏覽器。
 >   - T&F 回 403，Elsevier 只回轉址腳本，JoVE 回 202 空頁，PsyCraft 只有程式殼頁，都未繞過。
 >   - 例外：韓國教育部列表第 2 次才取得（第 1 次 rc=35）；站內搜尋「생성형」連續 5 次 rc=35，讀取失敗。行政院公報開放資料回 521（伺服器無回應），重試一次仍 521，與「只查一次」不一致，照實記錄。
-> - **結果：國際 0 則，臺灣 0 則。** 不建頁、不登記。
+> - **結果（例行檢索）：國際 0 則，臺灣 0 則。** 管理者決定後另發 8 則，見文末「管理者決定後發布」。
 > - **管理者決定待確認：** 文獻 session 12-19 轉知管理者對累積待決項目回覆「照建議」。依規則，轉達的決定須管理者在本 session 直接確認才發布；本次作業開始時尚未確認，相關項目未發。
 > - **GitHub：** 本 session 的 git 推送仍回 403；依管理者 12-05 指示，經管理者帳號的 Composio GitHub 連線提交、開 PR 與合併。
 
@@ -98,3 +98,21 @@
 
 - 撤下：CHB Reports `10.1016/j.chbr.2026.101552`（有 2026-07-01 預印本，已過 7 天）。
 - 已過期移除：J40 EduAIF `10.1080/10494820.2026.2774926`（期限 12-19），轉週報或月報背景。
+
+## 管理者決定後發布（2026-12-20）
+
+- **管理者決定：** 2026-12-20 在每日短訊 session 回覆「6 篇照建議發」，再回覆「arXiv 2612.24037 不收，Quaderns d'Italià 和 JESM 收」。
+- **發布 8 則**（KB-2026-0697～0704，候選 W2026-12-18-A11～A18；本期新建頁面）：
+  - D20261220-01 European Journal of Educational Research〈Artificial Intelligence Competencies and Perceptions Toward AI Integration Among Islamic Education Teachers in Jordan …〉（A，作者摘要型）
+  - D20261220-02 Frontiers in Psychology〈How do the cognitive and behavioral patterns of primary school students with high and low self-efficacy differ …〉（A，作者摘要型；12-15 初判 B，依「學生使用 AI 時的提問、依賴行為」與「兩者兼有時判 A」改判 A）
+  - D20261220-03 Early Childhood Education Journal〈Enhancing Kindergarten Teachers’ Generative AI Literacy Through Co-Designed Professional Development …〉（A，作者摘要型；成效不寫入）
+  - D20261220-04 Journal of Computer and Education Research〈The Effect of Structured AI-Supported Vocabulary Learning …〉（B，作者摘要型；成效不寫入；B 屬邊界）
+  - D20261220-05 International Journal of TESOL Studies〈Pedagogically Customized AI and Teacher-Mediated Scaffolding …〉（A，作者摘要型；成效不寫入）
+  - D20261220-06 Power and Education〈Developing and validating the AI literacy instrument for teachers in inclusive STEM education (AILI-TISE) …〉（A，書目型；SAGE 403）
+  - D20261220-07 Quaderns d’Italià〈Traduzione automatica e alfabetizzazione all’intelligenza artificiale …〉（A，作者摘要型；義大利文摘要）
+  - D20261220-08 Journal of Education, Society & Multiculturalism〈How do teachers keep their pedagogical compass facing generative AI?〉（A，作者摘要型）
+- **原文重讀：** 12-15、12-16 列的四篇原存檔隨容器重建遺失，2026-12-20 由子代理重讀出版社頁（皆 200）；Early Childhood Education Journal 全文為付費牆，只用摘要。
+- **首發日：** 皆在本期前 7 天內（12-14～12-18）。
+- **第二輪：** 隔離子代理逐句對照原文，同一模型，非獨立審閱。01 通過；其餘 7 則需小修：02、06 書目行作者順序照 Crossref；03 中文譯名刪去帶評價意味的「增進」；04 中文譯名改為「字彙成就與學習者自主性」；05 摘要首句照原文語氣、刪去原文沒有的「只」，範圍說明刪去未經證實的「作者為教師研究者」；07 範圍說明改為「摘要未寫有無對照組」；08 出版者改為 Valahia University of Targoviste（Sciendo 為託管平台）。
+- **不收：** arXiv 2612.24037（管理者決定）。
+- **瀏覽器清單新增：** https://doi.org/10.1177/17577438261515464 （D20261220-06 書目型）SAGE 文章頁摘要截圖，可升為作者摘要型，期限 12-23。
