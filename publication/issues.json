@@ -2,6 +2,32 @@
   "schema_version": 1,
   "editions": [
     {
+      "path": "daily/2026-12-19/index.html",
+      "claims_file": "publication/claims/daily-2026-12-19.json",
+      "publication_mode": "ai_low_risk_source_facts",
+      "revised_on": "2026-12-19"
+    },
+    {
+      "path": "daily/2026-12-18/index.html",
+      "claims_file": "publication/claims/daily-2026-12-18.json",
+      "publication_mode": "ai_low_risk_source_facts"
+    },
+    {
+      "path": "daily/2026-12-16/index.html",
+      "claims_file": "publication/claims/daily-2026-12-16.json",
+      "publication_mode": "ai_low_risk_source_facts"
+    },
+    {
+      "path": "daily/2026-12-15/index.html",
+      "claims_file": "publication/claims/daily-2026-12-15.json",
+      "publication_mode": "ai_low_risk_source_facts"
+    },
+    {
+      "path": "daily/2026-12-13/index.html",
+      "claims_file": "publication/claims/daily-2026-12-13.json",
+      "publication_mode": "ai_low_risk_source_facts"
+    },
+    {
       "path": "daily/2026-12-11/index.html",
       "claims_file": "publication/claims/daily-2026-12-11.json",
       "publication_mode": "ai_low_risk_source_facts"

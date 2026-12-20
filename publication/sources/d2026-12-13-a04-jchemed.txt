@@ -1,0 +1,4 @@
+Journal of Chemical Education (ACS) | 2026-12-09 | Empowering High School Students in Chemical Inquiry: Using the Qianwen Large Language Model as a Cognitive Tool for Data Analysis in a Ferric Hydroxide Colloid Preparation Experiment | https://doi.org/10.1021/acs.jchemed.6c00659 | Crossref works record read 2026-12-10; publisher page returned HTTP 403 to automated requests (not bypassed); first-disclosure date per Crossref published-online
+Crossref: published-online 2026-12-09; authors Xinbo Xiong (Shenzhen University), XiaoJiang Zhou (Shenzhen Xin’an Middle School (Group)); Crossref title line breaks normalised to spaces
+Crossref abstract sentence (abstract sentence 4, from the publisher-deposited Crossref abstract; not read from the publisher page):
+Specifically, an examination was conducted on whether untrained students could perform three-factor, four-level orthogonal experiment data analysis via natural language interaction with Qianwen.

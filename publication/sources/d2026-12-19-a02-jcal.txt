@@ -1,0 +1,4 @@
+Journal of Computer Assisted Learning (Wiley) | 2026-12-18 | Enhancing Computational Thinking and Academic Achievement With Generative Artificial Intelligence and Personalized Recommendations | https://doi.org/10.1002/jcal.70399 | Crossref works record read 2026-12-19; publisher page returned HTTP 403 to automated requests (not bypassed); first-disclosure date per Crossref published-online 2026-12-18 (record created 2026-12-18T11:51Z); no earlier preprint found in OpenAlex
+Crossref: Journal of Computer Assisted Learning vol. 43 issue 1; authors Longjiang Guo, Guowei Liu, Bin Jing, Jie Yang, Hongliang Ma (Shaanxi Normal University, Xi’an, China)
+Crossref abstract sentence (Methods sentence 1, from the publisher-deposited Crossref abstract; not read from the publisher page):
+A 12‐week quasi‐experiment was conducted with 410 high school students from eight classes.

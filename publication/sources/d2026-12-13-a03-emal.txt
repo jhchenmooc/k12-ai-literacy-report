@@ -1,0 +1,4 @@
+Educational Management Administration & Leadership (SAGE) | 2026-12-09 | An empirical exploration of school leadership practices in the age of artificial intelligence | https://doi.org/10.1177/17411432261510866 | Crossref works record read 2026-12-10; publisher page returned HTTP 403 to automated requests (not bypassed); first-disclosure date per Crossref published-online
+Crossref: published-online 2026-12-09; licence CC BY-NC 4.0; authors Michalis Constantinides, Clive Dimmock (University of Glasgow)
+Crossref abstract sentence (abstract sentence 2, from the publisher-deposited Crossref abstract; not read from the publisher page):
+Drawing on interviews with 41 leaders across primary and secondary schools, the analysis explores how AI is introduced, incorporated into everyday decision-making, and begins to influence patterns of communication within leadership practice.
