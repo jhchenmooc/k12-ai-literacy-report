@@ -1,0 +1,4 @@
+Power and Education (SAGE) | 2026-12-16 | Developing and validating the AI literacy instrument for teachers in inclusive STEM education (AILI-TISE): Evidence from Indonesia | https://doi.org/10.1177/17577438261515464 | Crossref works record read 2026-12-18; publisher page returned HTTP 403 to automated requests (not bypassed); first-disclosure date per Crossref published-online 2026-12-16 (record created 2026-12-16T23:04Z)
+Crossref: authors I Wayan Sumandya (Universitas PGRI Mahadewa Indonesia), Akhmad Habibi (Korea University), Robi Hendra (Universitas Jambi), A. A. Istri Mirah Dharmadewi, I Wayan Widana, Gde Iwan Setiawan (Universitas PGRI Mahadewa Indonesia); journal not on the watchlist, included by manager decision 2026-12-20
+Crossref abstract sentence (abstract sentence 4, from the publisher-deposited Crossref abstract; not read from the publisher page):
+A large-scale survey of 1,042 secondary school teachers across five Indonesian provinces followed.
