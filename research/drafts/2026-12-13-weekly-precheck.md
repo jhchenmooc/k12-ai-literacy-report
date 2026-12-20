@@ -299,3 +299,30 @@ R1：
 - **兩輪對照**：新撰各則（精選 01–05、臺灣對照 29–30、對照說明 31–32、導讀 33–35）的 `ai_crosscheck_record` 寫「第一輪撰寫（同 session 自核）」與「第二輪待隔離子代理對照」；`ai_crosscheck_passes` 依閘門 medium 風險要求照上期先填 2、status concordant。其他短訊與臺灣本週動態沿用每日短訊（已有兩輪紀錄）。
 - **請第二輪留意**：（1）W3 為 Journal Pre-proof，正式版可能更動；「表現不佳」照作者原話；（2）W2 第三關鍵階段「導致有偏差的結果」對應 can lead to，學習目標為擇錄；GOV.UK 頁面 12-17 更新後的內文無法與 11-30 首發版逐字比對；（3）W1 只舉兩項指標的學段要求，指標名稱為繁體轉寫的原文用語；（4）W5 作者表示量表「最適合以六個向度分數的剖面使用」對應 best used as a profile；（5）R1 語氣對照表待第二輪定稿（初稿：poorly detect→難以察覺；factual errors→事實錯誤；原文標題無義務或因果字詞）。
 - **12-03 週四瀏覽器清單**：沒有轉交，也沒有回覆；OECD 教育、美國教育部新聞稿等 15 站 11-26～12-03 有無中小學 AI 新項目本期無從得知，照實記錄缺漏，本期週報不因此改版。
+
+
+### 第二輪隔離對照（2026-12-20）
+
+隔離子代理（未參與撰稿）逐項對照原文：W1 重讀中國教育部公開頁（HTTP 200，經轉址）與附件框架 docx（SHA-256 3eeb4328…f638b06eb，相同），自表格儲存格抽字；W2 重讀 GOV.UK Content API（HTTP 200）、諮詢文件無障礙版 PDF（c2582bb2…，相同）與諮詢網站 zip（187fc51b…，相同）中的電腦科學習計畫法定內容（58b275ad…，相同）；W3、W4 以 `git show origin/main:…` 讀私人 repo 所存出版者 PDF（未切換分支；W3 c6f19ef2…、W4 0c0a627f…，皆相同），W3 另以私人 repo 所存文章頁截圖確認 sentence case 篇名與 Available online 28 November 2026；W5 重讀 Frontiers 文章頁（HTTP 200）；TC1、TC2 自 pads 原網址重新下載（雜湊皆相同）。精選快照摘錄（ft01 27 段、ft02 16 段、ft03 27 段、ft04 17 段、ft05 23 段）以 python3 -I 比對原文文字（空白正規化；ft05 表 2 只是儲存格分隔寫法不同，數值相同）全部逐字相符，位置標示無誤；tc1、tc2 摘錄逐字且位置無誤。ai_lit_dims、首發日、title_zh、source_url 五則皆與每日短訊相同。
+
+- **W1**：無修正。發文字號、受文者、落款 11-17、發布 11-27、生成 11-20、4 維度 12 指標名稱、指標 3 與 7 的學段要求、通知四點要求皆與原文相符；「要」「鼓勵」照轉述為要求與鼓勵。
+- **W2**：（1）諮詢範圍原寫「整份諮詢涵蓋全部學科的學習計畫、GCSE 第一階段學科內容、Progress 8 與宗教教育課程草案，AI 只占其中一部分」，漏列 framework 與 digital national curriculum prototype and implementation，且「AI 只占其中一部分」為本刊歸納，改為「GOV.UK 頁面列出的諮詢範圍包括全部學科的學習計畫、課程框架、數位國定課程原型與實施、GCSE 第一階段學科內容、Progress 8 與宗教教育課程草案」（scope_limitation 的本刊說明保留）；（2）第三關鍵階段 explain how biased training data can lead to biased outcomes，「如何導致」改為「可能如何導致」，interpretation_note 記 can lead to 的譯法。草案性質（修訂草案、法定諮詢、說明段「本則為諮詢草案，非定案課程」）與意見期（11-30 開放、2027-02-07 截止）皆已寫明。Content API change_history 只有 12-02（手語版摘要）與 12-17（手語版全文連結）兩次更新，claim 所引 GOV.UK 文字（諮詢範圍、2027 年夏季公布、2028 年 9 月施教）都不是手語版相關內容；Wayback 11-30／12-01 版本回 403，未繞過，首發版無法逐字比對。
+- **W3 比例裁定**：49.2%（149 人從未標記）、19.5%（只標 1 則）、10.2%（標 2 則）、13.9%（標 4 則以上）、7.3%（含錯誤與無錯誤答案標記次數相同）皆逐字見於 4.1 節（PDF 第 25 頁），為 RQ1「整體錯誤偵測表現」對全部 303 人、合併八個實驗條件的描述性次數分配，不是可讀性、思路鏈或來源連結操弄的效果（後者屬 RQ2，在 4.2 節，未轉述）；本研究也不是教學介入。依主控 SOP「作者所述的描述性或相關性發現」可寫，**保留**。訊號偵測的 d′、c 及其檢定、HR／FAR、個人差異預測仍不寫。修正：限制欄原文 may have introduced language proficiency as an uncontrolled variable，「語言能力成為未控制的變項」漏 may，改為「也可能使語言能力成為未控制的變項」。
+- **W4 限制欄裁定**：全文（含 Discussion 與結語）確無限制節，也沒有作者自述的研究限制；依 PUBLICATION-CONTRIBUTING「原文沒寫的欄位寫『原文未述』」與 SOP「不屬作者自述限制的編者說明用『說明：』或範圍說明」，限制欄寫「原文未設限制節，原文未述研究限制」、小樣本與教師挑選放樣本欄與 scope_limitation（interpretation_note 註明是本刊說明）為忠實且合規，**維持**。修正：（1）原文 While it is possible that students might be aware of these issues, they did not raise them—despite being asked about GenAI’s limitations 為作者保留語，原稿只寫「參與學生都沒有提到」，改為「參與學生都沒有表達對聊天機器人可能產生『幻覺』（捏造或錯誤的輸出）的認識，並表示學生仍可能知道這些問題，只是即使被問到生成式 AI 的限制也沒有提出」；（2）cultural influences and popular movies，「電影等流行文化」改為「文化影響、流行電影」。
+- **W5**：（1）摘要 Although a general factor accounted for most total-score variance, every dimension score added reliable information beyond it, so the scale is best used as a profile 的前提子句原稿未寫，補「雖然一般因素解釋總分的大部分變異」；（2）限制欄 the criterion evidence for the regulation dimensions，「規範向度」改譯「調節向度」（與篇名 regulation of cognitive offloading「認知卸載的調節」一致）。表 2 學段（中等職業學校 5.6%、職業高中 0.7%）與每日短訊 6.3% 相符；r 值等數值未寫。
+- **臺灣對照 TC1、TC2**：無修正。核定日與字號、TC1「四、AI 系統設計」第 2 段第 2 句（PDF 第 59 頁）、TC2 第一點標題與第一段，逐字相符，全文各出現 1 次。
+- **對照說明 31（118 字）、32（128 字）**：無修正。只並列已刊事實；32 的「工具本身無法自行判斷所產出的結果是否正確和合理」逐字取自注意事項。
+- **導讀 33（139 字）、34（138 字）、35（123 字）**：無修正。每句歸類都可在所引精選或其他短訊的 claim_text 找到。
+- **快照同步**：tn32（03）、ov33（02）、ov34（03、05）、ov35（04）隨所引 claim_text 修正重建並重算 evidence_sha256；tn31 所引項目未變。精選快照 ft01–ft05、tc1、tc2 不需修改（修正內容皆已有快照摘錄支撐：W2 GOV.UK 第 2 段、W4 Discussion 第 2 段、W5 摘要第 6 句與限制段）。
+- **R1**：caution_excerpt「Primary school teachers poorly detect factual errors in AI-generated educational content」逐字在 ft03 首行（88 字元，≤120），文章頁截圖確認為 sentence case 篇名；locator「標題（出版社文章頁，快照首行）」正確；譯文「小學教師難以察覺 AI 生成教材中的事實錯誤」忠實，原文標題無義務、建議或因果字詞，不需 caution_partial。無修正。
+- **語氣對照表（定稿）**：
+
+| 項目 | 原文 | 譯文 | 說明 |
+|---|---|---|---|
+| R1 | poorly detect | 難以察覺 | 程度描述，作者用語；非義務、非因果 |
+| R1 | factual errors | 事實錯誤 | |
+| R1 | AI-generated educational content | AI 生成教材 | 沿用每日短訊 title_zh |
+| R1 | （無 must／should／may／causes／leads to 等情態或因果字詞） | — | 譯文未加入情態或因果語 |
+
+- 受審各則 `ai_crosscheck_record` 已改寫為「第一輪撰寫（同 session 自核）」加「第二輪隔離子代理逐項對照原文（2026-12-20）」與修正項目或「無修正」，passes 維持 2，結論 concordant。
+- **仍無法核對**：GOV.UK 頁面 11-30 首發版文字（Wayback 回 403，未繞過；只能依 change_history 判斷兩次更新皆為手語版）；W3 為 Journal Pre-proof，ScienceDirect 對程式回 403（未繞過），正式版可能更動；W4 T&F 文章頁回 403（未繞過），以出版者 PDF 為準。

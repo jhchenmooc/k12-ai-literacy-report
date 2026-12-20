@@ -33,7 +33,7 @@
     "ai_crosscheck_status": "concordant",
     "ai_crosscheck_passes": 2,
     "decision": "publish",
-    "ai_crosscheck_record": "週報精選（2026-11-27 期，管理者 2026-12-20「照建議」）。第一輪撰寫（同 session 自核）：2026-12-20 編輯 session 讀全文撰稿（見 source_locator），建快照 w2026-11-27-ft01.txt（27 段摘錄），以 python3 -I 比對快照摘錄與原文文字（依快照所記斷行規則）逐字相符；框架指標名稱與學段要求取自附件 docx 表格儲存格；ai_lit_dims、首發日與 title_zh 沿用每日短訊 D20261201-06。第二輪待隔離子代理對照。同一模型，非獨立審閱。",
+    "ai_crosscheck_record": "週報精選（2026-11-27 期，管理者 2026-12-20「照建議」）。第一輪撰寫（同 session 自核）：2026-12-20 編輯 session 讀全文撰稿（見 source_locator），建快照 w2026-11-27-ft01.txt（27 段摘錄），以 python3 -I 比對快照摘錄與原文文字（依快照所記斷行規則）逐字相符；框架指標名稱與學段要求取自附件 docx 表格儲存格；ai_lit_dims、首發日與 title_zh 沿用每日短訊 D20261201-06。第二輪隔離子代理逐項對照原文（2026-12-20）：重讀中國教育部公開頁（HTTP 200）與附件 docx（SHA-256 相同），快照 27 段逐字相符，發文字號、受文者、落款與發布日期、四個維度 12 項指標名稱、兩項指標的學段要求與通知四點要求皆與原文相符；無修正。同一模型，非獨立審閱。",
     "ai_lit_class": "A",
     "ai_lit_dims": [
       "S-BAS",
@@ -50,7 +50,7 @@
     "claim_id": "W20261127-02",
     "candidate_id": "W2026-11-27-A13",
     "kind": "news_policy",
-    "claim_text": "來源機構：英國教育部；資料標題：Education for all: a national curriculum with ambition for every child；來源刊登日：2026-11-30。內容：英國教育部 11 月 30 日在 GOV.UK 開放英格蘭國定課程修訂的公開諮詢（2027 年 2 月 7 日截止）；諮詢文件稱這是新國定課程的修訂草案，供法定諮詢，預計 2028 年 9 月起施教，GOV.UK 頁面另寫明政府擬於 2027 年夏季公布新國定課程。整份諮詢涵蓋全部學科的學習計畫、GCSE 第一階段學科內容、Progress 8 與宗教教育課程草案，AI 只占其中一部分。諮詢文件的電腦科摘要說明，草案電腦科學習計畫分為三個分支，其中「資料分析與 AI」分支學習資料與 AI 的有效使用及其對個人與社會帶來的益處與挑戰；草案在第一至第四關鍵階段新增 AI 內容，學生將依年齡了解 AI 系統如何運作、其長處與限制，以及人類監督的重要性；第四關鍵階段聚焦全體學生所需的數位、資料與 AI 素養。草案電腦科學習計畫（法定內容）寫明，此分支涵蓋有效、批判且合乎倫理地使用資料與 AI 工具所需的知識與技能，任何 AI 的使用都應遵守英國教育部相關指引及法律、倫理與保護規定；各關鍵階段的 AI 學習目標包括：第一關鍵階段，知道電腦可被設計來執行模仿人類行為的任務，但不會思考或感受，並了解 AI 產出的資訊可能不正確或誤導；第二關鍵階段，辨識假定 AI 具有人類特質時可能出現的問題，並了解 AI 在訓練資料中錯誤辨識模式或資料缺漏時，可能如何以及為何把錯誤資訊當作事實呈現；第三關鍵階段，辨識機器學習、代理式與生成式 AI 等不同類型，了解生成式 AI 依模式預測產生內容、其過程對使用者不透明，並說明有偏差的訓練資料如何導致有偏差的結果；第四關鍵階段，負責任地使用 AI，判斷何時及如何使用，並批判評估 AI 生成的產出及其影響。說明：本則為諮詢草案，非定案課程。（AI 輔助整理，未經真人逐則審稿；請參閱原文。）",
+    "claim_text": "來源機構：英國教育部；資料標題：Education for all: a national curriculum with ambition for every child；來源刊登日：2026-11-30。內容：英國教育部 11 月 30 日在 GOV.UK 開放英格蘭國定課程修訂的公開諮詢（2027 年 2 月 7 日截止）；諮詢文件稱這是新國定課程的修訂草案，供法定諮詢，預計 2028 年 9 月起施教，GOV.UK 頁面另寫明政府擬於 2027 年夏季公布新國定課程。GOV.UK 頁面列出的諮詢範圍包括全部學科的學習計畫、課程框架、數位國定課程原型與實施、GCSE 第一階段學科內容、Progress 8 與宗教教育課程草案。諮詢文件的電腦科摘要說明，草案電腦科學習計畫分為三個分支，其中「資料分析與 AI」分支學習資料與 AI 的有效使用及其對個人與社會帶來的益處與挑戰；草案在第一至第四關鍵階段新增 AI 內容，學生將依年齡了解 AI 系統如何運作、其長處與限制，以及人類監督的重要性；第四關鍵階段聚焦全體學生所需的數位、資料與 AI 素養。草案電腦科學習計畫（法定內容）寫明，此分支涵蓋有效、批判且合乎倫理地使用資料與 AI 工具所需的知識與技能，任何 AI 的使用都應遵守英國教育部相關指引及法律、倫理與保護規定；各關鍵階段的 AI 學習目標包括：第一關鍵階段，知道電腦可被設計來執行模仿人類行為的任務，但不會思考或感受，並了解 AI 產出的資訊可能不正確或誤導；第二關鍵階段，辨識假定 AI 具有人類特質時可能出現的問題，並了解 AI 在訓練資料中錯誤辨識模式或資料缺漏時，可能如何以及為何把錯誤資訊當作事實呈現；第三關鍵階段，辨識機器學習、代理式與生成式 AI 等不同類型，了解生成式 AI 依模式預測產生內容、其過程對使用者不透明，並說明有偏差的訓練資料可能如何導致有偏差的結果；第四關鍵階段，負責任地使用 AI，判斷何時及如何使用，並批判評估 AI 生成的產出及其影響。說明：本則為諮詢草案，非定案課程。（AI 輔助整理，未經真人逐則審稿；請參閱原文。）",
     "claim_class": "descriptive",
     "risk_tier": "medium",
     "level": "N-V2",
@@ -68,7 +68,7 @@
     "evidence_path": "publication/sources/w2026-11-27-ft02.txt",
     "evidence_sha256": "7657d4928aaec4bc85e18108db82ebe3e90baa5b6b018357fe5e47e8c0ae4ee1",
     "original_excerpt": "We want to hear your views on the proposed content of the new national curriculum, including programmes of study for all subjects, framework, digital national curriculum prototype and implementation, first phase of GCSE subject content, Progress 8 and draft religious education curriculum. … The government intends to publish the new national curriculum in summer 2027, with first teaching in schools in England from September 2028. … Respond by 7 February 2027 … We have spent time going further and deeper with our proposals and are now publishing our revised draft of the new national curriculum, for statutory consultation, ready for teaching from September 2028. … To deliver these commitments, the proposed programme of study has been structured as three coherent strands. … data analysis and AI – introduces learning about the effective use of data and AI, and the benefits and challenges created for individuals and society … The proposed curriculum introduces new content on AI at key stages 1 to 4 and data at key stages 2 to 4 (after the maths curriculum introduces data at key stage 1). … Through age-appropriate learning, pupils will develop an understanding of how AI systems work, their strengths and limitations and the importance of human supervision. … At key stage 4, the curriculum focuses on the essential digital, data and AI literacy all pupils need, whilst GCSE computing provides a route for deeper study of programming, algorithms and computer systems. … Data analysis and Artificial Intelligence (AI) The knowledge and skills needed to use data and AI tools effectively, critically and ethically in a variety of contexts to solve problems or refine solutions. This includes understanding how data is collected, analysed and visualised, and the differences between different types of AI. … Any use of AI should adhere to relevant Department for Education guidance and legal, ethical and safeguarding requirements, ensuring AI is used safely and responsibly. … be aware that computers can be designed to perform tasks that mimic human behaviour, but they do not think or feel • identify common uses of AI technology in everyday life • understand that AI technology uses patterns in data to sort data into categories ▪ make plausible suggestions about the type of data required to train a simple image classifier ▪ make predictions about the reliability of a simple image classifier based on information about the training data • understand that information produced by AI technology may be incorrect or misleading … identify issues that may arise when AI technology is assumed to possess human qualities … understand how and why AI technology might present false information as fact when incorrectly identifying patterns in training data, or when data is missing … identify different types of AI technology, including machine learning, agentic and generative AI • understand how generative AI creates content by making predictions based on patterns, in ways that are not transparent to the user • explain how biased training data can lead to biased outcomes … use AI technology responsibly, making informed judgements about when and how to use it, applying iterative development practices, and critically evaluating AIgenerated outputs and their effects",
-    "interpretation_note": "諮詢草案：只轉述諮詢期間與時程、諮詢範圍、電腦科「資料分析與 AI」分支的定位、各關鍵階段新增 AI 內容，以及草案法定學習計畫中各關鍵階段擇錄的 AI 學習目標；其他學科、GCSE 改革、Progress 8、資料分析子分支與諮詢題目未轉述；學習計畫「法定與非法定內容」合併版與電腦科詞彙表未讀入。原文 should adhere 譯「應遵守」，pupils should be taught to 的各條以「學習目標包括」轉述。",
+    "interpretation_note": "諮詢草案：只轉述諮詢期間與時程、諮詢範圍、電腦科「資料分析與 AI」分支的定位、各關鍵階段新增 AI 內容，以及草案法定學習計畫中各關鍵階段擇錄的 AI 學習目標；其他學科、GCSE 改革、Progress 8、資料分析子分支與諮詢題目未轉述；學習計畫「法定與非法定內容」合併版與電腦科詞彙表未讀入。原文 should adhere 譯「應遵守」，can lead to 譯「可能…導致」，pupils should be taught to 的各條以「學習目標包括」轉述。",
     "scope_limitation": "英格蘭國定課程修訂的法定公開諮詢草案（2027-02-07 截止），非定案課程；預計 2027 年夏季公布、2028 年 9 月起施教；AI 內容集中於電腦科「資料分析與 AI」分支，整份諮詢涵蓋全部學科，AI 只占其中一部分；頁面 12-02、12-17 兩次更新只加入英國手語版。",
     "assertion_type": "direct_statement",
     "translation_reviewed": true,
@@ -81,7 +81,7 @@
     "ai_crosscheck_status": "concordant",
     "ai_crosscheck_passes": 2,
     "decision": "publish",
-    "ai_crosscheck_record": "週報精選（2026-11-27 期，管理者 2026-12-20「照建議」）。第一輪撰寫（同 session 自核）：2026-12-20 編輯 session 讀全文撰稿（見 source_locator），建快照 w2026-11-27-ft02.txt（16 段摘錄），以 python3 -I 比對快照摘錄與原文文字（依快照所記斷行規則）逐字相符；草案電腦科學習計畫取自諮詢網站附件 zip（法定內容無障礙版）；ai_lit_dims、首發日與 title_zh 沿用每日短訊 D20261201-05。第二輪待隔離子代理對照。同一模型，非獨立審閱。",
+    "ai_crosscheck_record": "週報精選（2026-11-27 期，管理者 2026-12-20「照建議」）。第一輪撰寫（同 session 自核）：2026-12-20 編輯 session 讀全文撰稿（見 source_locator），建快照 w2026-11-27-ft02.txt（16 段摘錄），以 python3 -I 比對快照摘錄與原文文字（依快照所記斷行規則）逐字相符；草案電腦科學習計畫取自諮詢網站附件 zip（法定內容無障礙版）；ai_lit_dims、首發日與 title_zh 沿用每日短訊 D20261201-05。第二輪隔離子代理逐項對照原文（2026-12-20）：重讀 GOV.UK Content API、諮詢文件無障礙版 PDF 與諮詢網站 zip（SHA-256 皆相同），快照 16 段逐字相符；修正：諮詢範圍改依 GOV.UK 頁面原句列出（補課程框架、數位國定課程原型與實施），刪「AI 只占其中一部分」（原文未述）；第三關鍵階段 can lead to 改譯「可能如何導致」並記入 interpretation_note。claim 所引 GOV.UK 文字無一出自 12-02、12-17 更新（兩次更新只加英國手語版）。同一模型，非獨立審閱。",
     "ai_lit_class": "A",
     "ai_lit_dims": [
       "S-BAS",
@@ -98,7 +98,7 @@
     "claim_id": "W20261127-03",
     "candidate_id": "W2026-11-27-A24",
     "kind": "research",
-    "claim_text": "來源機構：Computers and Education: Artificial Intelligence（Elsevier）；資料標題：Primary school teachers poorly detect factual errors in AI-generated educational content；來源刊登日：2026-11-28。樣本：作者經線上研究平臺 Prolific 招募小學在職與職前教師，參與者須具英語能力；490 人開始作答，排除 187 人（含未同意、非小學在職或職前教師、未通過注意力檢核與中途離開），最終樣本 303 人（在職 174 人、職前 129 人）；女性占 75.2%，年齡 18 至 62 歲，來自 20 多國，以南非（77 人）、美國（52 人）、英國（39 人）最多；在職教師任教一至六年級，以五、六年級最常見。研究經相關機構倫理委員會核准，參與者事先被告知 AI 生成材料可能含有錯誤。設計：三階段線上實驗，依序為前測問卷、評估任務與後測問卷；材料為 12 則 AI 生成並經人工審閱的教材答案，涵蓋自然、數學與語文三科各 4 題，含錯誤版本在正確答案中嵌入一至兩個事實錯誤，最終材料另經兩名在職小學教師審閱；每位教師的 12 題中隨機 6 題為含錯誤版本、6 題為無錯誤版本，並以 2×2×2 受試者間設計操弄可讀性、思路鏈（CoT）顯示與來源連結顯示；參與者另完成 8 題生成式 AI 素養知識測驗短版（GLAT）與 3 題對 AI 的一般信任量表。作者所述發現：本則只轉述描述性結果。作者報告整體錯誤偵測表現不佳：303 名參與者中 149 人（49.2%）從未把任何答案標記為含有錯誤，59 人（19.5%）只標記 12 則中的 1 則，31 人（10.2%）標記 2 則，標記 4 則以上者 42 人（13.9%）；另有 22 人（7.3%）標記含錯誤與無錯誤答案的次數相同。限制：作者自述材料經人工校準，並非未經修改的 AI 原始產出，作者認為面對實際內容時表現可能更差；Prolific 樣本為自我選擇，可能不代表資源不足情境的教師；研究以英語進行，可能不利於非英語國家的參與者，語言能力成為未控制的變項；每題固定搭配同一網站，只能比較有無連結，無法比較不同來源；未設同一內容標示為人撰寫的對照情境，也未測量教師對受測事實的知識，因此無法區分不標記是出於知識不足還是不願標記；生成式 AI 素養只在單一時間點測量，8 題 GLAT 在本樣本的內部一致性中等；每位教師只評估 6 則含錯誤與 6 則無錯誤答案，個人層級的指標不精確。（AI 輔助整理，未經真人逐則審稿；請參閱原文。）",
+    "claim_text": "來源機構：Computers and Education: Artificial Intelligence（Elsevier）；資料標題：Primary school teachers poorly detect factual errors in AI-generated educational content；來源刊登日：2026-11-28。樣本：作者經線上研究平臺 Prolific 招募小學在職與職前教師，參與者須具英語能力；490 人開始作答，排除 187 人（含未同意、非小學在職或職前教師、未通過注意力檢核與中途離開），最終樣本 303 人（在職 174 人、職前 129 人）；女性占 75.2%，年齡 18 至 62 歲，來自 20 多國，以南非（77 人）、美國（52 人）、英國（39 人）最多；在職教師任教一至六年級，以五、六年級最常見。研究經相關機構倫理委員會核准，參與者事先被告知 AI 生成材料可能含有錯誤。設計：三階段線上實驗，依序為前測問卷、評估任務與後測問卷；材料為 12 則 AI 生成並經人工審閱的教材答案，涵蓋自然、數學與語文三科各 4 題，含錯誤版本在正確答案中嵌入一至兩個事實錯誤，最終材料另經兩名在職小學教師審閱；每位教師的 12 題中隨機 6 題為含錯誤版本、6 題為無錯誤版本，並以 2×2×2 受試者間設計操弄可讀性、思路鏈（CoT）顯示與來源連結顯示；參與者另完成 8 題生成式 AI 素養知識測驗短版（GLAT）與 3 題對 AI 的一般信任量表。作者所述發現：本則只轉述描述性結果。作者報告整體錯誤偵測表現不佳：303 名參與者中 149 人（49.2%）從未把任何答案標記為含有錯誤，59 人（19.5%）只標記 12 則中的 1 則，31 人（10.2%）標記 2 則，標記 4 則以上者 42 人（13.9%）；另有 22 人（7.3%）標記含錯誤與無錯誤答案的次數相同。限制：作者自述材料經人工校準，並非未經修改的 AI 原始產出，作者認為面對實際內容時表現可能更差；Prolific 樣本為自我選擇，可能不代表資源不足情境的教師；研究以英語進行，可能不利於非英語國家的參與者，也可能使語言能力成為未控制的變項；每題固定搭配同一網站，只能比較有無連結，無法比較不同來源；未設同一內容標示為人撰寫的對照情境，也未測量教師對受測事實的知識，因此無法區分不標記是出於知識不足還是不願標記；生成式 AI 素養只在單一時間點測量，8 題 GLAT 在本樣本的內部一致性中等；每位教師只評估 6 則含錯誤與 6 則無錯誤答案，個人層級的指標不精確。（AI 輔助整理，未經真人逐則審稿；請參閱原文。）",
     "claim_class": "descriptive",
     "risk_tier": "medium",
     "level": "V2",
@@ -129,7 +129,7 @@
     "ai_crosscheck_status": "concordant",
     "ai_crosscheck_passes": 2,
     "decision": "publish",
-    "ai_crosscheck_record": "週報精選（2026-11-27 期，管理者 2026-12-20「照建議」）。第一輪撰寫（同 session 自核）：2026-12-20 編輯 session 讀全文撰稿（見 source_locator），建快照 w2026-11-27-ft03.txt（27 段摘錄），以 python3 -I 比對快照摘錄與原文文字（依快照所記斷行規則）逐字相符；依管理者定案只寫描述性結果（49.2% 從未標記等），實驗操弄效果不寫；反思標記 R1 摘錄為快照首行的文章頁篇名（sentence case），以程式確認逐字、88 字元；ai_lit_dims、首發日與 title_zh 沿用每日短訊 D20261203-01。第二輪待隔離子代理對照。同一模型，非獨立審閱。",
+    "ai_crosscheck_record": "週報精選（2026-11-27 期，管理者 2026-12-20「照建議」）。第一輪撰寫（同 session 自核）：2026-12-20 編輯 session 讀全文撰稿（見 source_locator），建快照 w2026-11-27-ft03.txt（27 段摘錄），以 python3 -I 比對快照摘錄與原文文字（依快照所記斷行規則）逐字相符；依管理者定案只寫描述性結果（49.2% 從未標記等），實驗操弄效果不寫；反思標記 R1 摘錄為快照首行的文章頁篇名（sentence case），以程式確認逐字、88 字元；ai_lit_dims、首發日與 title_zh 沿用每日短訊 D20261203-01。第二輪隔離子代理逐項對照原文（2026-12-20）：重讀出版者 Journal Pre-proof PDF（SHA-256 相同）與文章頁截圖，快照 27 段逐字相符；49.2%、19.5%、10.2%、13.9%、7.3% 為 4.1 節合併全部實驗條件的描述性次數，非實驗操弄的效果，保留；修正：限制欄「語言能力成為未控制的變項」補原文保留語 may，改為「也可能使語言能力成為未控制的變項」。R1 摘錄逐字（88 字元，文章頁截圖確認 sentence case），譯文定稿。同一模型，非獨立審閱。",
     "ai_lit_class": "A",
     "ai_lit_dims": [
       "T-BAS"
@@ -149,7 +149,7 @@
     "claim_id": "W20261127-04",
     "candidate_id": "W2026-11-27-A29",
     "kind": "research",
-    "claim_text": "來源機構：Journal of Research on Technology in Education（Taylor & Francis）；資料標題：Misconceptions of generative AI: Busting the myths in middle school；來源刊登日：2026-12-01。樣本：作者以立意抽樣招募澳洲一所獨立學校七、八年級（11 至 13 歲）學生，組成 4 人與 6 人兩個焦點團體；學生由教師挑選，條件是對生成式 AI 工具有足夠接觸，並在性別、文化、口語表達與學業能力上具多樣性。研究經澳洲天主教大學人類研究倫理委員會核准，並取得參與學生及其法定監護人的知情同意。設計：質性研究，研究問題為初中學生的論述中常見哪些對生成式 AI 的迷思概念；每場焦點團體約一小時，在校內圖書館由兩名研究者主持、一名學生熟悉的教師協助，依 8 題開放式題綱進行（如什麼是 AI、AI 能做什麼、AI 有哪些限制或弱點），錄音後逐字轉錄並以化名保護匿名；先以反思式主題分析整理全部逐字稿（兩名研究者共同編碼、以歸納為主），再以 Fairclough 的批判論述分析檢視學生使用的全稱量詞、最高級、情態、誇飾、互文與擬人化隱喻等語言特徵。作者所述發現：作者將發現歸為四類主題：高估生成式 AI 的能力（如視之為無所不知、擁有無限力量）、誤解其運作方式、對其懷有科技恐懼（如擔心 AI 會「接管世界」），以及將其擬人化；作者描述，雖然研究者問到生成式 AI 的限制，參與學生都沒有提到聊天機器人可能產生「幻覺」（捏造或錯誤的輸出）；作者並指出學生的許多類比與說法，和電影等流行文化及在家中早期接觸數位助理與大型語言模型有關。限制：原文未設限制節，原文未述研究限制。（AI 輔助整理，未經真人逐則審稿；請參閱原文。）",
+    "claim_text": "來源機構：Journal of Research on Technology in Education（Taylor & Francis）；資料標題：Misconceptions of generative AI: Busting the myths in middle school；來源刊登日：2026-12-01。樣本：作者以立意抽樣招募澳洲一所獨立學校七、八年級（11 至 13 歲）學生，組成 4 人與 6 人兩個焦點團體；學生由教師挑選，條件是對生成式 AI 工具有足夠接觸，並在性別、文化、口語表達與學業能力上具多樣性。研究經澳洲天主教大學人類研究倫理委員會核准，並取得參與學生及其法定監護人的知情同意。設計：質性研究，研究問題為初中學生的論述中常見哪些對生成式 AI 的迷思概念；每場焦點團體約一小時，在校內圖書館由兩名研究者主持、一名學生熟悉的教師協助，依 8 題開放式題綱進行（如什麼是 AI、AI 能做什麼、AI 有哪些限制或弱點），錄音後逐字轉錄並以化名保護匿名；先以反思式主題分析整理全部逐字稿（兩名研究者共同編碼、以歸納為主），再以 Fairclough 的批判論述分析檢視學生使用的全稱量詞、最高級、情態、誇飾、互文與擬人化隱喻等語言特徵。作者所述發現：作者將發現歸為四類主題：高估生成式 AI 的能力（如視之為無所不知、擁有無限力量）、誤解其運作方式、對其懷有科技恐懼（如擔心 AI 會「接管世界」），以及將其擬人化；作者描述，參與學生都沒有表達對聊天機器人可能產生「幻覺」（捏造或錯誤的輸出）的認識，並表示學生仍可能知道這些問題，只是即使被問到生成式 AI 的限制也沒有提出；作者並指出學生的許多類比與說法，和文化影響、流行電影及在家中早期接觸數位助理與大型語言模型有關。限制：原文未設限制節，原文未述研究限制。（AI 輔助整理，未經真人逐則審稿；請參閱原文。）",
     "claim_class": "descriptive",
     "risk_tier": "medium",
     "level": "V2",
@@ -180,7 +180,7 @@
     "ai_crosscheck_status": "concordant",
     "ai_crosscheck_passes": 2,
     "decision": "publish",
-    "ai_crosscheck_record": "週報精選（2026-11-27 期，管理者 2026-12-20「照建議」）。第一輪撰寫（同 session 自核）：2026-12-20 編輯 session 讀全文撰稿（見 source_locator），建快照 w2026-11-27-ft04.txt（17 段摘錄），以 python3 -I 比對快照摘錄與原文文字（依快照所記斷行規則）逐字相符；原文無限制節，限制欄寫原文未述；ai_lit_dims、首發日與 title_zh 沿用每日短訊 D20261203-06。第二輪待隔離子代理對照。同一模型，非獨立審閱。",
+    "ai_crosscheck_record": "週報精選（2026-11-27 期，管理者 2026-12-20「照建議」）。第一輪撰寫（同 session 自核）：2026-12-20 編輯 session 讀全文撰稿（見 source_locator），建快照 w2026-11-27-ft04.txt（17 段摘錄），以 python3 -I 比對快照摘錄與原文文字（依快照所記斷行規則）逐字相符；原文無限制節，限制欄寫原文未述；ai_lit_dims、首發日與 title_zh 沿用每日短訊 D20261203-06。第二輪隔離子代理逐項對照原文（2026-12-20）：以 git show 讀私人 repo 所存出版者 PDF（SHA-256 相同），快照 17 段逐字相符；確認全文無限制節、無作者自述限制，限制欄「原文未述」維持；修正：學生未提幻覺一句補作者保留語（學生仍可能知道，只是被問到限制也沒有提出），「電影等流行文化」改為「文化影響、流行電影」以貼近原文。同一模型，非獨立審閱。",
     "ai_lit_class": "A",
     "ai_lit_dims": [
       "S-BAS"
@@ -195,7 +195,7 @@
     "claim_id": "W20261127-05",
     "candidate_id": "W2026-11-27-A09",
     "kind": "research",
-    "claim_text": "來源機構：Frontiers in Psychology（Frontiers）；資料標題：Development and validation of a generative AI readiness scale for K-12 teachers: knowledge, beliefs, practice and the regulation of cognitive offloading；來源刊登日：2026-11-27。樣本：作者報告資料取自一項關於 K-12 教師使用生成式 AI 的較大型線上調查，在中國經教師專業網絡以便利取樣進行，2026 年 7 月 8 日至 20 日蒐集；參與匿名自願，於問卷首頁取得知情同意，並經青島大學機構審查委員會核准。問卷在前段分流，未使用過生成式 AI 的教師不作答準備度題目；回收 622 份中 509 份進入準備度題目，再依指示作答題、86 題李克特題作答全部相同與作答時間三項規則排除 225 人，分析樣本 284 人。依表 2，任教學段為小學 45.8%、初中 15.8%、高中 30.3%、中等職業學校 5.6%、職業高中 0.7%、學前 1.8%；女性 78.2%，45.1% 教學年資逾 20 年，79.2% 任職都市學校；IP 位址分布於 10 個省級地區，95.8% 位於單一省份。設計：橫斷線上問卷的量表發展研究；作者依 AI 素養、教師能力與價值信念及認知卸載的後設認知調節等研究，在七個先驗向度下編寫 47 題題庫，從教育測量、教育科技、師資培育與課程三個學科觀點做內容審查後保留 30 題，再刪除「引導學生使用」向度；分析樣本隨機分為兩半（各 142 人），一半做題目分析與探索性因素分析，再做驗證性因素分析、Rasch 分析、測量不變性與效標分析，各向度縮減為 3 題；外部變項包括行為意圖、知覺學生受益、知覺政策與學校支持、以單題自陳過去一個月實際查核 AI 生成內容的比例，以及對課堂使用生成式 AI 的擔憂、依賴焦慮、科技壓力與習慣性過度依賴四種抑制狀態。作者所述發現：作者報告最終量表 18 題，測量 AI 理解、教學自我效能、知覺教育價值、教學應用、人機任務分工與批判能動性六個向度；作者表示各向度分數都提供一般因素以外的可靠資訊，量表最適合以六個向度分數的剖面使用；作者報告批判能動性與自陳查核 AI 產出的關聯在各向度中最強，但相對於教學自我效能的差距小，且沒有任何向度與擔憂、依賴焦慮或科技壓力有超過微弱的關聯。限制：作者自述樣本為經專業網絡招募的便利樣本，95.8% 集中於一省、以女性為主，學前與職業學校教師少，能否推論到其他地區與教育體系未經檢驗，以獨立樣本驗證是最重要的下一步；測量不變性的性別比較只有 62 名男性；橫斷設計，依生成式 AI 經驗的差異與和查核的關聯都不能作因果解讀；各項測量皆為同一問卷中的自陳資料，可能高估各向度之間及與正向效標的關聯；外部變項以中文施測，論文所附英譯未經回譯；查核只以單題自陳測量，規範向度的效標證據有待以實際查核行為測量。（AI 輔助整理，未經真人逐則審稿；請參閱原文。）",
+    "claim_text": "來源機構：Frontiers in Psychology（Frontiers）；資料標題：Development and validation of a generative AI readiness scale for K-12 teachers: knowledge, beliefs, practice and the regulation of cognitive offloading；來源刊登日：2026-11-27。樣本：作者報告資料取自一項關於 K-12 教師使用生成式 AI 的較大型線上調查，在中國經教師專業網絡以便利取樣進行，2026 年 7 月 8 日至 20 日蒐集；參與匿名自願，於問卷首頁取得知情同意，並經青島大學機構審查委員會核准。問卷在前段分流，未使用過生成式 AI 的教師不作答準備度題目；回收 622 份中 509 份進入準備度題目，再依指示作答題、86 題李克特題作答全部相同與作答時間三項規則排除 225 人，分析樣本 284 人。依表 2，任教學段為小學 45.8%、初中 15.8%、高中 30.3%、中等職業學校 5.6%、職業高中 0.7%、學前 1.8%；女性 78.2%，45.1% 教學年資逾 20 年，79.2% 任職都市學校；IP 位址分布於 10 個省級地區，95.8% 位於單一省份。設計：橫斷線上問卷的量表發展研究；作者依 AI 素養、教師能力與價值信念及認知卸載的後設認知調節等研究，在七個先驗向度下編寫 47 題題庫，從教育測量、教育科技、師資培育與課程三個學科觀點做內容審查後保留 30 題，再刪除「引導學生使用」向度；分析樣本隨機分為兩半（各 142 人），一半做題目分析與探索性因素分析，再做驗證性因素分析、Rasch 分析、測量不變性與效標分析，各向度縮減為 3 題；外部變項包括行為意圖、知覺學生受益、知覺政策與學校支持、以單題自陳過去一個月實際查核 AI 生成內容的比例，以及對課堂使用生成式 AI 的擔憂、依賴焦慮、科技壓力與習慣性過度依賴四種抑制狀態。作者所述發現：作者報告最終量表 18 題，測量 AI 理解、教學自我效能、知覺教育價值、教學應用、人機任務分工與批判能動性六個向度；作者表示雖然一般因素解釋總分的大部分變異，各向度分數都提供一般因素以外的可靠資訊，量表最適合以六個向度分數的剖面使用；作者報告批判能動性與自陳查核 AI 產出的關聯在各向度中最強，但相對於教學自我效能的差距小，且沒有任何向度與擔憂、依賴焦慮或科技壓力有超過微弱的關聯。限制：作者自述樣本為經專業網絡招募的便利樣本，95.8% 集中於一省、以女性為主，學前與職業學校教師少，能否推論到其他地區與教育體系未經檢驗，以獨立樣本驗證是最重要的下一步；測量不變性的性別比較只有 62 名男性；橫斷設計，依生成式 AI 經驗的差異與和查核的關聯都不能作因果解讀；各項測量皆為同一問卷中的自陳資料，可能高估各向度之間及與正向效標的關聯；外部變項以中文施測，論文所附英譯未經回譯；查核只以單題自陳測量，調節向度的效標證據有待以實際查核行為測量。（AI 輔助整理，未經真人逐則審稿；請參閱原文。）",
     "claim_class": "descriptive",
     "risk_tier": "medium",
     "level": "V2",
@@ -226,7 +226,7 @@
     "ai_crosscheck_status": "concordant",
     "ai_crosscheck_passes": 2,
     "decision": "publish",
-    "ai_crosscheck_record": "週報精選（2026-11-27 期，管理者 2026-12-20「照建議」）。第一輪撰寫（同 session 自核）：2026-12-20 編輯 session 讀全文撰稿（見 source_locator），建快照 w2026-11-27-ft05.txt（23 段摘錄），以 python3 -I 比對快照摘錄與原文文字（依快照所記斷行規則）逐字相符；任教學段依表 2 核對（中等職業學校 5.6%、職業高中 0.7%，合計與每日短訊 6.3% 相符）；ai_lit_dims、首發日與 title_zh 沿用每日短訊 D20261201-01。第二輪待隔離子代理對照。同一模型，非獨立審閱。",
+    "ai_crosscheck_record": "週報精選（2026-11-27 期，管理者 2026-12-20「照建議」）。第一輪撰寫（同 session 自核）：2026-12-20 編輯 session 讀全文撰稿（見 source_locator），建快照 w2026-11-27-ft05.txt（23 段摘錄），以 python3 -I 比對快照摘錄與原文文字（依快照所記斷行規則）逐字相符；任教學段依表 2 核對（中等職業學校 5.6%、職業高中 0.7%，合計與每日短訊 6.3% 相符）；ai_lit_dims、首發日與 title_zh 沿用每日短訊 D20261201-01。第二輪隔離子代理逐項對照原文（2026-12-20）：重讀 Frontiers 文章頁（HTTP 200，Published 2026-11-27），快照 23 段逐字相符（表 2 數值相同）；修正：剖面用法一句補作者前提「雖然一般因素解釋總分的大部分變異」；限制欄 regulation dimensions 由「規範向度」改譯「調節向度」。同一模型，非獨立審閱。",
     "ai_lit_class": "A",
     "ai_lit_dims": [
       "T-BAS",
@@ -1495,7 +1495,7 @@
     "related_claim_ids": [
       "W20261127-01"
     ],
-    "ai_crosscheck_record": "臺灣對照 TC1（管理者 2026-12-20「照建議」）。第一輪撰寫（同 session 自核）：2026-12-20 編輯 session 自教育部 pads 原網址下載 PDF（HTTP 200，67 頁，SHA-256 與既有快照 w2026-11-13-tc2 所據檔相同），擇伍、學生 AI 素養「四、AI 系統設計」標題與第 2 段第 2 句撰稿並建快照 w2026-11-27-tc1.txt，以 python3 -I 比對摘錄（去空白）逐字相符、全文出現 1 次。第二輪待隔離子代理對照。同一模型，非獨立審閱。"
+    "ai_crosscheck_record": "臺灣對照 TC1（管理者 2026-12-20「照建議」）。第一輪撰寫（同 session 自核）：2026-12-20 編輯 session 自教育部 pads 原網址下載 PDF（HTTP 200，67 頁，SHA-256 與既有快照 w2026-11-13-tc2 所據檔相同），擇伍、學生 AI 素養「四、AI 系統設計」標題與第 2 段第 2 句撰稿並建快照 w2026-11-27-tc1.txt，以 python3 -I 比對摘錄（去空白）逐字相符、全文出現 1 次。第二輪隔離子代理逐項對照原文（2026-12-20）：自 pads 原網址重新下載（SHA-256 相同），核定日、字號與「四、AI 系統設計」第 2 段第 2 句逐字相符，位置無誤；無修正。同一模型，非獨立審閱。"
   },
   {
     "claim_class": "descriptive",
@@ -1542,7 +1542,7 @@
     "related_claim_ids": [
       "W20261127-03"
     ],
-    "ai_crosscheck_record": "臺灣對照 TC2（管理者 2026-12-20「照建議」）。第一輪撰寫（同 session 自核）：2026-12-20 編輯 session 自教育部 pads 原網址下載 PDF（HTTP 200，7 頁，SHA-256 與既有快照 w2026-11-06-tc1 所據檔相同），擇第一點標題與第一段撰稿並建快照 w2026-11-27-tc2.txt，以 python3 -I 比對摘錄（去空白）逐字相符，所引末句全文出現 1 次。第二輪待隔離子代理對照。同一模型，非獨立審閱。"
+    "ai_crosscheck_record": "臺灣對照 TC2（管理者 2026-12-20「照建議」）。第一輪撰寫（同 session 自核）：2026-12-20 編輯 session 自教育部 pads 原網址下載 PDF（HTTP 200，7 頁，SHA-256 與既有快照 w2026-11-06-tc1 所據檔相同），擇第一點標題與第一段撰稿並建快照 w2026-11-27-tc2.txt，以 python3 -I 比對摘錄（去空白）逐字相符，所引末句全文出現 1 次。第二輪隔離子代理逐項對照原文（2026-12-20）：自 pads 原網址重新下載（SHA-256 相同），核定日、字號與第一點標題、第一段逐字相符；無修正。同一模型，非獨立審閱。"
   },
   {
     "claim_class": "descriptive",
@@ -1588,7 +1588,7 @@
       "S-SYS"
     ],
     "ai_lit_note": "並列中國框架分學段列出的指標要求與臺灣框架對學生 AI 系統設計學習歷程的說明，對應 S-BAS「理解AI運作原理與限制」、S-SYS「理解AI系統設計的核心」。",
-    "ai_crosscheck_record": "第一輪撰寫（同 session 自核）：2026-12-20 編輯 session 依出刊前檢查草稿撰寫並依實際編號調整，同 session 逐事實對照所引項目的 claim_text，閘門 WEEKLY_TW_NOTE_BANNED、ADVICE_PATTERN 自查通過。第二輪待隔離子代理對照。同一模型，非獨立審閱。",
+    "ai_crosscheck_record": "第一輪撰寫（同 session 自核）：2026-12-20 編輯 session 依出刊前檢查草稿撰寫並依實際編號調整，同 session 逐事實對照所引項目的 claim_text，閘門 WEEKLY_TW_NOTE_BANNED、ADVICE_PATTERN 自查通過。第二輪隔離子代理逐項對照原文（2026-12-20）：對照 01、29 已刊文字，只並列事實，閘門禁字無命中；無修正（文字未改）。同一模型，非獨立審閱。",
     "region": "tw"
   },
   {
@@ -1626,7 +1626,7 @@
     "source_title": "臺灣對照說明",
     "source_locator": "本期被引用項目：W20261127-03、W20261127-30",
     "evidence_path": "publication/sources/w2026-11-27-tn32.txt",
-    "evidence_sha256": "379cbf8cafebfde15b2099e5660c42464c58cf421a01d982e334d9e48b9f21c9",
+    "evidence_sha256": "3b45226c47c02b4d4e337204eaf9beca1a476836e377a43843806c7378ef3136",
     "original_excerpt": "W20261127-03：來源機構：Computers and Education: Artificial Intelligence（Elsevier）；資料標題：Primary school teachers poorly detect factual errors in AI-generated educational content；",
     "interpretation_note": "本刊分析：只並列本期國際項目與臺灣文件的已刊文字，不含評價、成效或建議，未經真人審閱。",
     "scope_limitation": "僅並列本期收錄項目與所列臺灣文件，不代表兩地政策的全貌。",
@@ -1634,7 +1634,7 @@
       "T-BAS"
     ],
     "ai_lit_note": "並列小學教師檢核 AI 生成教材事實錯誤的描述性結果與注意事項對生成式 AI 產出限制的說明，對應 T-BAS「執行監督以檢核AI產出」。",
-    "ai_crosscheck_record": "第一輪撰寫（同 session 自核）：2026-12-20 編輯 session 依出刊前檢查草稿撰寫並依實際編號調整，同 session 逐事實對照所引項目的 claim_text，閘門 WEEKLY_TW_NOTE_BANNED、ADVICE_PATTERN 自查通過。第二輪待隔離子代理對照。同一模型，非獨立審閱。",
+    "ai_crosscheck_record": "第一輪撰寫（同 session 自核）：2026-12-20 編輯 session 依出刊前檢查草稿撰寫並依實際編號調整，同 session 逐事實對照所引項目的 claim_text，閘門 WEEKLY_TW_NOTE_BANNED、ADVICE_PATTERN 自查通過。第二輪隔離子代理逐項對照原文（2026-12-20）：對照 03、30 已刊文字，「工具本身無法自行判斷所產出的結果是否正確和合理」逐字取自注意事項；無修正（文字未改，快照隨 03 修正更新並重算雜湊）。同一模型，非獨立審閱。",
     "region": "tw"
   },
   {
@@ -1674,7 +1674,7 @@
     "source_title": "本週導讀",
     "source_locator": "本期被引用項目：W20261127-01、W20261127-02、W20261127-08、W20261127-12",
     "evidence_path": "publication/sources/w2026-11-27-ov33.txt",
-    "evidence_sha256": "6edebe2859c10c279c71d9f768a8595b2ea264e8a5810ec5c2e915251c2f94d8",
+    "evidence_sha256": "0524533930bc0d00b6d7d8c0fc142e38fa8705fc6189dd709bbaf61b62b8eb30",
     "original_excerpt": "W20261127-01：來源機構：中國教育部；資料標題：教育部办公厅关于印发《中小学生人工智能素养框架（2026年版）》的通知；",
     "interpretation_note": "本刊分析：只依本期被引用項目的已刊文字做歸類，不含成效、因果、趨勢或建議，未經真人審閱。",
     "scope_limitation": "僅概括本期收錄的項目，不代表該主題的全部研究或政策。",
@@ -1684,7 +1684,7 @@
       "T-PD"
     ],
     "ai_lit_note": "本刊導讀句，依所引用項目的 AI 素養範圍（皆為 A）歸類，對應 S-BAS「理解AI運作原理與限制」、S-ETH「具備對AI的批判思考」、T-PD「評估教師AI素養以規劃專業增能」。",
-    "ai_crosscheck_record": "第一輪撰寫（同 session 自核）：2026-12-20 編輯 session 依出刊前檢查草稿撰寫並依實際編號調整，同 session 逐事實對照所引項目的 claim_text，閘門 WEEKLY_OVERVIEW_BANNED、ADVICE_PATTERN 自查通過。第二輪待隔離子代理對照。同一模型，非獨立審閱。"
+    "ai_crosscheck_record": "第一輪撰寫（同 session 自核）：2026-12-20 編輯 session 依出刊前檢查草稿撰寫並依實際編號調整，同 session 逐事實對照所引項目的 claim_text，閘門 WEEKLY_OVERVIEW_BANNED、ADVICE_PATTERN 自查通過。第二輪隔離子代理逐項對照原文（2026-12-20）：對照 01、02、08、12 已刊文字；無修正（文字未改，快照隨 02 修正更新並重算雜湊）。同一模型，非獨立審閱。"
   },
   {
     "claim_class": "descriptive",
@@ -1725,7 +1725,7 @@
     "source_title": "本週導讀",
     "source_locator": "本期被引用項目：W20261127-03、W20261127-05、W20261127-06、W20261127-07、W20261127-20、W20261127-10",
     "evidence_path": "publication/sources/w2026-11-27-ov34.txt",
-    "evidence_sha256": "89ce62c84459245456a667f04a9edcf752d6b6ded1704e730b98f47c089f44f7",
+    "evidence_sha256": "5ed0fd5d85fbda693e39c31d88764d9022e125018c68e63c30fd753ccc8858fb",
     "original_excerpt": "W20261127-03：來源機構：Computers and Education: Artificial Intelligence（Elsevier）；資料標題：Primary school teachers poorly detect factual errors in AI-generated educational content；",
     "interpretation_note": "本刊分析：只依本期被引用項目的已刊文字做歸類，不含成效、因果、趨勢或建議，未經真人審閱。",
     "scope_limitation": "僅概括本期收錄的項目，不代表該主題的全部研究或政策。",
@@ -1736,7 +1736,7 @@
       "T-ETH"
     ],
     "ai_lit_note": "本刊導讀句，依所引用項目的 AI 素養範圍（皆為 A）歸類，對應 T-BAS「執行監督以檢核AI產出」、T-TEA「評估AI工具輔助教學的適用性」、T-PD「評估教師AI素養以規劃專業增能」、T-ETH「理解AI運作與倫理原則」。",
-    "ai_crosscheck_record": "第一輪撰寫（同 session 自核）：2026-12-20 編輯 session 依出刊前檢查草稿撰寫並依實際編號調整，同 session 逐事實對照所引項目的 claim_text，閘門 WEEKLY_OVERVIEW_BANNED、ADVICE_PATTERN 自查通過。第二輪待隔離子代理對照。同一模型，非獨立審閱。"
+    "ai_crosscheck_record": "第一輪撰寫（同 session 自核）：2026-12-20 編輯 session 依出刊前檢查草稿撰寫並依實際編號調整，同 session 逐事實對照所引項目的 claim_text，閘門 WEEKLY_OVERVIEW_BANNED、ADVICE_PATTERN 自查通過。第二輪隔離子代理逐項對照原文（2026-12-20）：對照 03、05、06、07、20、10 已刊文字；無修正（文字未改，快照隨 03、05 修正更新並重算雜湊）。同一模型，非獨立審閱。"
   },
   {
     "claim_class": "descriptive",
@@ -1776,7 +1776,7 @@
     "source_title": "本週導讀",
     "source_locator": "本期被引用項目：W20261127-04、W20261127-23、W20261127-18、W20261127-21、W20261127-15",
     "evidence_path": "publication/sources/w2026-11-27-ov35.txt",
-    "evidence_sha256": "50848a5de127dd664c17f920deb15f3885a4419531e0feca359c2f8cad111d47",
+    "evidence_sha256": "8a6380925d64539de561589a4a48af200f5aad8499aade01377155f299a6a57b",
     "original_excerpt": "W20261127-04：來源機構：Journal of Research on Technology in Education（Taylor & Francis）；資料標題：Misconceptions of generative AI: Busting the myths in middle school；",
     "interpretation_note": "本刊分析：只依本期被引用項目的已刊文字做歸類，不含成效、因果、趨勢或建議，未經真人審閱。",
     "scope_limitation": "僅概括本期收錄的項目，不代表該主題的全部研究或政策。",
@@ -1787,6 +1787,6 @@
       "S-SYS"
     ],
     "ai_lit_note": "本刊導讀句，依所引用項目的 AI 素養範圍（皆為 A）歸類，對應 S-BAS「理解AI運作原理與限制」、S-ETH「具備對AI的批判思考」、S-LRN「理解AI輔助學習的角色功能」、S-SYS「理解AI系統設計的核心」。",
-    "ai_crosscheck_record": "第一輪撰寫（同 session 自核）：2026-12-20 編輯 session 依出刊前檢查草稿撰寫並依實際編號調整，同 session 逐事實對照所引項目的 claim_text，閘門 WEEKLY_OVERVIEW_BANNED、ADVICE_PATTERN 自查通過。第二輪待隔離子代理對照。同一模型，非獨立審閱。"
+    "ai_crosscheck_record": "第一輪撰寫（同 session 自核）：2026-12-20 編輯 session 依出刊前檢查草稿撰寫並依實際編號調整，同 session 逐事實對照所引項目的 claim_text，閘門 WEEKLY_OVERVIEW_BANNED、ADVICE_PATTERN 自查通過。第二輪隔離子代理逐項對照原文（2026-12-20）：對照 04、23、18、21、15 已刊文字；無修正（文字未改，快照隨 04 修正更新並重算雜湊）。同一模型，非獨立審閱。"
   }
 ]
