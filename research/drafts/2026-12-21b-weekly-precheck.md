@@ -278,3 +278,33 @@
 - **兩輪對照**：新撰各則（精選 01–05、臺灣對照 18–19、對照說明 20–21、導讀 22–24、反思 25）的 `ai_crosscheck_record` 寫「第一輪撰寫」與「第二輪待隔離子代理對照」；`ai_crosscheck_passes` 依閘門 medium 風險要求照上期先填 2、status concordant。其他短訊沿用每日短訊（已有兩輪紀錄）。
 - **請第二輪留意**：（1）W1 R1 方向 other 的理由、skal→須、afgrænset→有限度、「協助…選擇 AI 工具」對應措施 3 的 vurdere／valg；（2）W2 草案性質、「자율적으로 실천해야 할」→應自主實踐、「경계하고」→警惕、別添 PDF 韓文斷行以空白接回；（3）W3 三種觀點的中文譯名；（4）W4 雙欄頁裁切抽字、限制「第二」跨欄分兩段引用（後段以小寫 should 開頭）、D5 處理是否足夠（摘要 significantly 已刪）；（5）W5「中等」「程度不高的正向關聯」是否算轉述量表數值、作者保留語是否完整；（6）RS-a 語氣對照表（requires、undermines、all-or-nothing、rigorous）、[R] 節譯、source_organization 寫法；（7）導讀第 3 句 149 字接近上限。
 - **週四清單缺漏**：12-10 週四瀏覽器清單（期限 12-17）與 12-18 補列的 12-17 清單（期限 12-24）至 12-21 都沒有轉交紀錄、也沒有回傳；OECD 教育等 11 站 12-03～12-17 有無中小學 AI 新項目本期無從得知，照實記錄缺漏，本期週報不因此改版。
+
+### 第二輪隔離對照（2026-12-21）
+
+隔離子代理（未參與撰稿）逐項對照原文，全部自行重新下載（未帶 email、未換 User-Agent，未遇 403 或驗證頁）：W1 UVM 新聞頁（HTTP 200）與事實清單 PDF（7aa48c95…，相同）；W2 보도자료頁（第 1 次連線中斷、第 2 次 HTTP 200）、hwpx（前 6 次連線被中斷，非拒絕；第 7 次 HTTP 200，c93120cb…，相同）與別添草案 PDF（eb23cc77…，相同），自 section0.xml 逐段重抽；W3 Frontiers PDF（5b2f4449…，相同）；W4 Springer PDF（0fe85c80…，相同），第 23–24 頁以左欄 0–298pt、右欄 298–595pt 重新裁切；W5 EJER PDF（d2bd4787…，相同）；TC1、TC2 pads 原檔（e8dc1b06…、a374c8f3…，相同）；RS-a AFT 新聞稿頁（ac9ebab5…，相同）。精選快照各段以 python3 -I 比對自抽文字全部逐字相符，各快照 Original excerpt 區塊等於各段依序以 “ … ” 相接；ai_lit_dims、ai_lit_class、首發日、title_zh、source_url 五則皆與每日短訊相同。
+
+- **W1**：修正三處。（1）抄襲比對的例子原文是「取自既有來源、再以 AI 等方式改寫」的文字，原稿「例如以 AI 改寫者」補全；（2）大型書面作業可用 AI 的用途原文為 blandt andet，補「等」；（3）措施 3 原稿寫技術網絡「協助高中、職業學校與成人教育中心選擇 AI 工具」，與原文結構不符，改為：讓三類學校有共同的國家依據，評估哪些 AI 工具可用於教學及其條件；丹麥資訊科技與學習署建立典型教學情境與 AI 工具用途的風險評估中央目錄；技術網絡供資訊負責人員等交流經驗（快照已有措施 3 第 1 段與網絡句，不需增段）。skal→須、afgrænset→有限度皆恰當。**self_reported_outcome 維持 true**：新聞頁寫調整「建立在大規模試辦的良好經驗上」，屬機構自述成效，與每日短訊相同。
+- **R1 裁定：other 正確。** 事實清單措施 4（口試縮短報告、加重對談）、措施 6（英語筆試第一部分紙筆、不得使用輔助工具）、措施 7（改良抄襲比對）、措施 8（考試監督指引）屬收緊；措施 5 把原本正式撰寫期間禁止的 AI 改為整個作業過程有限度開放，屬放寬；兩向並存，無從判定以何者為主。摘錄為新聞頁標題（63 字元，≤120），逐字在快照首行（新聞頁文字中標題、麵包屑、h1 共 3 次），位置「標題（UVM 新聞頁）」正確；標題摘錄不需 caution_partial；譯文沿用 title_zh。
+- **W2**：無修正。**草案性質已寫清楚**（內容句寫「草案（시안）」、說明「本則為草案（시안），尚未定案」、範圍限制與草案 1.2「不具法律拘束力的自律規範」）。**「경계하고」譯「警惕」恰當**（경계하다 為提防、戒備之意，未加義務或禁止語氣）。「자율적으로 실천해야 할」→應自主實踐恰當；別添 PDF 斷行以空白接回的快照段落與自抽文字相符。
+- **W3**：**譯名裁定**：AI-First Pragmatic Task Delegation→「AI 優先的務實任務委派」、Teacher-Centered Pedagogical Authority→「以教師為中心的教學權威」維持；Selective and Reasoned Human–AI Partnership 原譯「選擇性且有理由的人機協作」，Partnership 是夥伴關係而非協作、Reasoned 宜譯有理據，改為「選擇性且有理據的人機夥伴關係」，interpretation_note 逐一列出三個譯名。其餘相符。
+- **W4**：**significantly higher→「高於」裁定忠實**：方向與原文相同，claim_text 已明寫「本則不寫顯著性、數值與效果量」，符合 D5。**「未見可靠關聯」**：目前 claim_text 已不用此寫法（摘要 not statistically reliably associated 未轉述），改以結論句「研究結果不支持…直接對應」轉述，忠實；若用「未見可靠關聯」會觸及統計判斷，不建議恢復。**跨欄限制段裁定**：分段引用可行，但左欄末尾 “The observed increases in perceived AI literacy” 原未收入快照，右欄段以 should 開頭，使 claim_text「自評 AI 素養的提高應解讀為…」的主語沒有摘錄支撐；已把這半句併入左欄段（段落標示改為「to the end of the left column」），兩段仍以 “ … ” 相接。另修正：「學校當時依循」補原文 generally（大致），並把 “At the point in time, the schools generally followed” 併入快照；教學年資原文 4 years to about 20 years，改「4 年至約 20 年」；頻率分析原文 suggested，改「作者依頻率分析認為」；第三點限制原稿「只能作描述或敏感度分析」改為照原文「應解讀為描述性或敏感度分析，而非探究設計獨立效果的估計」。快照仍 20 段，重算雜湊。
+- **W5**：**「中等」「程度不高的正向關聯」裁定可轉述**：分別是作者 Conclusion 的 were moderate、A modest positive association 文字描述，不是量表數值或檢定結果；本則為非介入研究，數值已全數不寫，保留語完整。修正：抽樣原文 tried to reach every one of the 226…handing paper questionnaires to each eligible teacher in person，原稿寫成已全數發給 226 人，改為「試圖聯繫…親自向每位合格教師發放」；快照段落標示 “Conclusion, sentences 2 and 5” 實為第 2 句（第 5 句另列一段），“sentences 3” 改 “sentence 3”，重算雜湊。
+- **臺灣對照 18、19**：無修正。TC1 第二點第 2 段（以 `pdftotext -layout` 確認分段）、TC2 學生 AI 倫理段第 2 段第 1 句（文件頁碼 44、PDF 第 46 頁）、核定日與字號逐字相符，全文各 1 次。
+- **對照說明 20**：無修正（139 字，引句為 TC1 原句後半、句末相同）。**21**：原稿把 TC2 的句子在「制度規範」處截斷並加句號，改為逐字照錄整句（143 字）。兩則只並列事實，無評價或建議。
+- **導讀 22（147 字）、23（133 字）、24（149 字）**：無修正，第 3 句未動。每句歸類都可在所引精選或其他短訊的 claim_text（書目型 14、15 只用篇名可見內容）找到；ai_lit_dims 為所引項目的聯集。
+- **RS-a 裁定**：摘錄 240 字元（≤300）逐字、頁面文字只出現 1 次；以 HTML 段落確認位置為新聞稿第 2 段所引聯名信第 2、3 句，reflect_locator 正確；[R] 為新聞稿的引文改寫、原句承接前文，`reflect_partial: true` 正確；摘錄無 said 等引述動詞，為 8 個組織聯名信文字，不需 reflect_author。全文未提及 Anthropic。Google 一事在 interpretation_note、scope_limitation 寫明為聯名組織的描述、本刊未查證，claim_text 由 reflectionText 產生，未把變更寫成事實。**source_organization**：「等 8 個美國全國性教育組織」的寫法維持（摘錄是 8 個組織聯名信的文字；8 個全名列於快照書目行），但 AFT 中文名與查核方法頁及 10 月號月報不一致，「美國教師聯盟」改為本刊既有的「美國教師聯合會（AFT）」，claim_text 依 reflectionText 重產。ai_lit_note「主張學校須能分開設定」把訴求寫成義務，改為「敦促業者讓學校能分開設定」。
+- **RS-a 語氣對照表（定稿）**：
+
+| 原文 | 譯文 | 說明 |
+|---|---|---|
+| requires | 需要 | 非 must／shall，不譯「必須」 |
+| rigorous (student data privacy) | 嚴格的（學生資料隱私保護） | 「保護」為補足中文語意，不改語氣 |
+| Standing firm on | 堅持 | — |
+| all-or-nothing | 全有或全無 | 照字面 |
+| undermines | （會）損害 | 非 cause／lead to，不譯「導致」「造成」 |
+| all four | 這四項 | — |
+| （must、should、may、could、associated 等） | — | 摘錄中沒有 |
+
+- **快照同步**：ft04（2 段延長）、ft05（2 個段落標示）修改並重算雜湊；tn20（01）、ov22（01）、ov23（03、05）、ov24（04）隨所引 claim_text 修正重建並重算雜湊；tn21 所引 02、19 未變。ft01、ft02、ft03 不需修改（W1、W3 修正內容已有快照摘錄支撐）。
+- 受審各則 `ai_crosscheck_record` 改寫為「第一輪撰寫（同 session 自核）」加「第二輪隔離子代理逐項對照原文（2026-12-21）」與修正項目或「無修正」，passes 維持 2，結論 concordant。
+- **仍無法核對**：無。W4 雙欄頁與 W2 別添 PDF 皆為程式抽字，已與版面輸出對照語序。

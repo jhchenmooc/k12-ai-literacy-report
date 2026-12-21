@@ -15,7 +15,7 @@ Passage (Study Population and Sampling, paragraph 1, experience):
 By experience, 57 teachers had under five years, 70 had between 5 and 10 years, and 46 had more than ten.
 Passage (Study Population and Sampling, paragraph 2, sentences 2-3):
 Fifteen teachers participated in follow-up interviews conducted between 3 and 31 May 2026. We hoped the interviews would bring in a range of views on AI competency, but the interview records could not be matched reliably to individual questionnaire scores, so we cannot confirm that interviewees were chosen by competency level.
-Passage (Study Tool, paragraph 1, sentences 3):
+Passage (Study Tool, paragraph 1, sentence 3):
 The field-administered questionnaire contained 26 items, comprising 14 competency items and 12 perception items.
 Passage (Study Tool, basis of the items):
 This was based on modern educational literature, the UNESCO AI Competency Framework for Teachers (Miao & Cukurova, 2024), in addition to several related previous studies (Mujahidah et al., 2025; Nabrees & Al-Kharabsheh, 2025).
@@ -39,7 +39,7 @@ Passage (Interview Question 5, sentence 1):
 Three things stood in the way of classroom use, teachers said: training was scarce, the technology infrastructure was weak, and there were no clear guidelines for implementation.
 Passage (Interview Question 6, sentences 1-2):
 Competency did not explain everything. How teachers saw AI also depended on how useful it seemed to them, how much backing they got from school administrators, what resources they could use, and how far they trusted AI output to be accurate.
-Passage (Conclusion, sentences 2 and 5):
+Passage (Conclusion, sentence 2):
 Overall competencies (M = 3.02, SD = 0.75) and perceptions (M = 3.57, SD = 0.48) were moderate.
 Passage (Conclusion, sentence 5):
 A modest positive association linked competency and perception scores (r = .346), and the regression explained 11.9% of the variance in perceptions, a figure that cannot be taken as evidence of causation.
