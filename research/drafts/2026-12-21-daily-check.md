@@ -1,4 +1,4 @@
-# 每日短訊查核紀錄：2026-12-21（0 則）
+# 每日短訊查核紀錄：2026-12-21（4 則，管理者決定後發布）
 
 > 每日短訊例行作業，由排程觸發，在每日短訊專用 session 執行。今天週一，候選池沿用 `2026-12-18_2026-12-24.json`。
 > - **檢索：** 三個子代理分頭執行（國際研究、國際政策、臺灣中央來源），判讀由本 session 複核。每個來源原則上只查一次，例外見下。
@@ -7,7 +7,7 @@
 >   - 都沒帶 email 或 mailto，沒換 User-Agent，沒用無頭瀏覽器。
 >   - JBSE、awej.org、Wiley 回 403；journal-gehu.com 回機器人驗證等待頁；都未繞過。Crossref 有數次 429，間隔後重試取得 200。
 >   - 例外：韓國教育部站內搜尋第 1 次 rc=35，第 2 次 200。KICE 研究板第一次網址錯誤（回「找不到頁面」），改用既有網址重讀一次。MEXT 新着為找 RSS 連結讀了 HTML、rss.html、index.rdf 三次。行政院公報開放資料回 521，今天只讀一次。
-> - **結果：國際 0 則，臺灣 0 則。** 不建頁、不登記。今日研究候選都是監測清單外的出處，依規則先列管理者決定（見「需要管理者處理」）。
+> - **結果（例行檢索）：國際 0 則，臺灣 0 則。** 今日研究候選都是監測清單外的出處，依規則先列管理者決定（見「需要管理者處理」）；管理者決定後另發 4 則，見文末「管理者決定後發布」。
 > - **GitHub：** 本 session 的 git 推送仍回 403；依管理者 12-05 指示，經管理者帳號的 Composio GitHub 連線提交、開 PR 與合併。
 
 ## 國際
@@ -106,3 +106,16 @@
 | 12 | https://doi.org/10.1016/j.tate.2026.105955 （J20；12-15 列） | ScienceDirect 的 Available online 日期與摘要截圖 | 12-21（今日到期） |
 
 - 撤下：CHB Reports `10.1016/j.chbr.2026.101555`（有 2026-07 SSRN 預印本，已過 7 天）。
+
+## 管理者決定後發布（2026-12-21）
+
+- **管理者決定：** 2026-12-21 在每日短訊 session 回覆「照建議發」（JEEE、JBSE、GEHU 1616、JOSSE 收；IJESA、AWEJ、Academos 不收；ILE 2779343 等瀏覽器截圖）。
+- **發布 4 則**（KB-2026-0705～0708，候選 W2026-12-18-A19～A22；本期新建頁面）：
+  - D20261221-01 Journal of Entrepreneurship in Emerging Economies〈Teaching artificial intelligence to inspire entrepreneurship …〉（A，書目型；首發日依 Crossref published-online 2026-12-21，Emerald 頁未讀；成效不寫入）
+  - D20261221-02 Journal of Baltic Science Education〈GENERATIVE AI AND 3D MODELLING-BASED STEM EDUCATION …〉（B，書目型；出版社頁 403，首發日依 Crossref published-online 2026-12-19；成效不寫入）
+  - D20261221-03 Journal of General Education and Humanities〈Evaluating Generative AI Training to Strengthen Vocational High School Teachers’ Competence in Assessment Development〉（A，書目型；出版社頁為機器人驗證等待頁，首發日依 Crossref published-online 2026-12-20；成效不寫入）
+  - D20261221-04 Sosyal Bilimler ve Eğitim Dergisi〈Artificial Intelligence in Social Studies Education: A Systematic Review〉（A，作者摘要型；文章頁 200，Published 2026-12-19）
+- **首發日：** 皆在本期前 7 天內（12-19～12-21）。
+- **第二輪：** 隔離子代理逐句對照原文，同一模型，非獨立審閱。四則都需小修：01 中文譯名改為「教授人工智慧」以免歧義，快照補摘要第 5、6 句，範圍說明刪去「同儕審查」與快照外的國別，分類理由改對應 S-BAS「理解AI運作原理與限制」；02 快照補摘要第 3 句，範圍說明刪去「同儕審查」，分類理由不寫學生本人操作 ChatGPT；03 中文譯名照原題改為「旨在強化」，快照補摘要第 5 句，範圍說明改為「摘要未述對照組與國別」；04 摘要補「輔以引文與人工檢索」並貼近原文語氣，書目行補第二作者單位，範圍說明註明接受日依文章頁（Crossref 為 12-05）。
+- **不收：** IJESA `10.59992/ijesa.2026.v5n12p8`、AWEJ `10.24093/awej/vs.12`、Academos `10.65921/wvdgf815`（管理者決定）。
+- **瀏覽器清單：** JBSE 1087（序 2）已列；另加 https://doi.org/10.58421/gehu.v5i6.1616 （D20261221-03 書目型）文章頁摘要截圖，可升為作者摘要型，期限 12-27。
