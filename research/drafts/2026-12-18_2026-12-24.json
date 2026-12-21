@@ -750,7 +750,7 @@
       "claim_text": "來源機構：Sosyal Bilimler ve Eğitim Dergisi（Bilgiçağı）；資料標題：Artificial Intelligence in Social Studies Education: A Systematic Review；來源刊登日：2026-12-19。作者摘要報告：本系統性回顧梳理 AI 用於 K-12 社會科教育與社會科師資培育的研究；依 PRISMA 2020 檢索 Web of Science 與 Scopus，輔以引文與人工檢索，納入 38 篇同儕審查英文期刊論文。研究都發表於 2022 至 2026 年，集中在土耳其與美國，沒有縱貫研究；生成式 AI 在歷史、空間與文化內容的錯誤，浮現為學科特有的知識論風險。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
       "claim_class": "descriptive",
       "risk_tier": "medium",
-      "scope_limitation": "期刊論文（Sosyal Bilimler ve Eğitim Dergisi，不在監測清單，管理者決定單篇收錄）；系統性回顧 38 篇英文期刊論文，涵蓋 K-12 社會科教育與社會科師資培育；收件至接受 22 天（依期刊文章頁日期；Crossref 登記的接受日為 2026-12-05）。",
+      "scope_limitation": "期刊論文（Sosyal Bilimler ve Eğitim Dergisi，不在監測清單，管理者決定單篇收錄）；系統性回顧 38 篇英文期刊論文，涵蓋 K-12 社會科教育與社會科師資培育。依全文（PDF 第 308 頁與納入研究附表），以中小學生為樣本的實證研究 17 篇（國中 9、高中 8），以職前教師等師培對象為樣本者約 10 篇，其餘為概念文、課綱分析與 AI 生成教案分析等；作者指出小學階段沒有實證研究。收件至接受 22 天（依期刊文章頁日期；Crossref 登記的接受日為 2026-12-05）。",
       "translation_reviewed": true,
       "conflict_unresolved": false,
       "decision": "publish",
