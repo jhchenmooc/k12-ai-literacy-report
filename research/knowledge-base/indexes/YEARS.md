@@ -2018,6 +2018,8 @@
 | KB-2026-0707 — [Evaluating Generative AI Training to Strengthen Vocational High School Teachers’ Competence in Assessment Development](https://doi.org/10.58421/gehu.v5i6.1616) | journal_article | 2026-12-20 | bibliographic_checked |
 | KB-2026-0708 — [Artificial Intelligence in Social Studies Education: A Systematic Review](https://doi.org/10.53047/josse.143) | journal_article | 2026-12-19 | bibliographic_checked |
 | KB-2026-0709 — [CRAFT: A Proposed Conceptual Framework for Using and Checking AI, with Steps for Putting AI Literacy into Practice](https://doi.org/10.3390/educsci16122190) | journal_article | 2026-12-21 | bibliographic_checked |
+| KB-2026-0710 — [Mathematics Education in Digital Transformation: The Use of Generative Artificial Intelligence Tools by Mathematics Teachers](https://doi.org/10.31458/iejes.1854569) | journal_article | 2026-12-21 | bibliographic_checked |
+| KB-2026-0711 — [Raciocínio proporcional mediado por Inteligência Artificial: estudo com estudantes dos anos iniciais](https://doi.org/10.37001/emr-rs-v.4-n.27-2026.5049) | journal_article | 2026-12-21 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown
