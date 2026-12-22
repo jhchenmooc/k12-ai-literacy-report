@@ -768,6 +768,41 @@
       "doi": "10.53047/josse.143",
       "screening_note": "Verified 2026-12-21 for daily brief 2026-12-21.",
       "verification_completed_on": "2026-12-21"
+    },
+    {
+      "candidate_id": "W2026-12-18-A23",
+      "category": "research",
+      "source_url": "https://doi.org/10.3390/educsci16122190",
+      "source_title": "CRAFT: A Proposed Conceptual Framework for Using and Checking AI, with Steps for Putting AI Literacy into Practice",
+      "source_organization": "Education Sciences（MDPI）",
+      "source_publication_date": "2026-12-21",
+      "source_locator": "首發日依 Crossref published-online（出版社頁讀取失敗：MDPI 回 403）：2026-12-21；Crossref 摘要第 2、5、6 句（出版者存入，未讀出版社頁）",
+      "discovered_on": "2026-12-22",
+      "discovery_batch_id": "2026-12-22-daily-1",
+      "first_disclosed_on": "2026-12-21",
+      "source_updates": [],
+      "original_excerpt": "CRAFT (Contextualize, Reframe, Assemble, Fortify, Transfer) is a proposed conceptual framework, grounded in social constructivism, with steps for putting AI literacy into practice. … Two use cases, K–12 educator professional development and a hardware verification course, illustrate it. … In an initial evaluation, K–12 science, technology, engineering, and mathematics teachers completed pre- and post-surveys of self-rated knowledge and confidence for two 3.5-h online workshops (14 and 22 matched pairs; no comparison group; exact signed-rank tests).",
+      "source_checked": true,
+      "claim_text": "來源機構：Education Sciences（MDPI）；資料標題：CRAFT: A Proposed Conceptual Framework for Using and Checking AI, with Steps for Putting AI Literacy into Practice；來源刊登日：2026-12-21。",
+      "claim_class": "bibliographic",
+      "risk_tier": "low",
+      "scope_limitation": "期刊論文（Education Sciences，監測清單 J47）；概念架構論文，以 K–12 教師專業發展與一門硬體驗證課程兩個用例說明；初步評估為 K–12 STEM 教師兩場 3.5 小時線上工作坊的前後自評問卷（14 與 22 組配對），無對照組；本則只為書目事實。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "監測清單 J47；第一輪 2026-12-22 子代理以 Crossref 查詢列出（MDPI 403，未繞過）；本 session 讀 Crossref 紀錄（published-online 2026-12-21）並取出版者存入的摘要第 2、5、6 句；只發書目，列入瀏覽器清單待補摘要。；第二輪 2026-12-22 由隔離子代理逐句對照原文，判定通過，另依建議把分類理由改為「每一循環都納入證據檢核」以貼近原文；知識庫國別依作者單位推定。同一模型，非獨立審閱。",
+      "ai_lit_class": "A",
+      "ai_lit_dims": [
+        "T-BAS",
+        "T-PD"
+      ],
+      "ai_lit_note": "提出每一循環都納入證據檢核（與查詢工具前所作預測比對）的 AI 素養實踐架構，並以 K–12 STEM 教師工作坊初步評估，屬教師 AI 素養與生成式 AI 教學培訓（A；依篇名與 Crossref 摘要判讀），對應 T-BAS「執行監督以檢核AI產出」、T-PD「評估教師AI素養以規劃專業增能」",
+      "audience": "k12",
+      "doi": "10.3390/educsci16122190",
+      "screening_note": "Verified 2026-12-22 for daily brief 2026-12-22.",
+      "verification_completed_on": "2026-12-22"
     }
   ],
   "search_runs": [
@@ -874,6 +909,22 @@
       ],
       "discovered": 4,
       "added": 4,
+      "duplicates": 0
+    },
+    {
+      "batch_id": "2026-12-22-daily-1",
+      "searched_on": "2026-12-22",
+      "lookback_days": 7,
+      "lookback_days_target": 30,
+      "sources": [
+        {
+          "group": "research-doi",
+          "query": "Watchlist item 2026-12-22: Crossref works record read 2026-12-22 for Education Sciences 10.3390/educsci16122190 (MDPI page 403, not bypassed)",
+          "status": "ok"
+        }
+      ],
+      "discovered": 1,
+      "added": 1,
       "duplicates": 0
     }
   ],
