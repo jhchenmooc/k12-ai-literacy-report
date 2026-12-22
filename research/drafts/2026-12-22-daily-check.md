@@ -1,4 +1,4 @@
-# 每日短訊查核紀錄：2026-12-22（1 則）
+# 每日短訊查核紀錄：2026-12-22（3 則，含補登 2 則）
 
 > 每日短訊例行作業，由排程觸發，在每日短訊專用 session 執行。今天週二，候選池沿用 `2026-12-18_2026-12-24.json`。
 > - **檢索：** 三個子代理分頭執行（國際研究、國際政策、臺灣中央來源），判讀由本 session 複核。每個來源原則上只查一次，例外見下。
@@ -107,3 +107,12 @@
 | 15 | https://doi.org/10.3390/bs16122419 （D20261218-02 書目型；12-18 列） | MDPI 文章頁摘要與 Published 日期截圖 | 12-24 |
 
 - 已過期移除：TATE `10.1016/j.tate.2026.105955`（期限 12-21），轉週報或月報背景。
+
+## 補登與管理者決定（2026-12-22）
+
+- **管理者決定：** 2026-12-22 在每日短訊 session 回覆「Ok」，同意照建議處理：IEJES、EMR-RS 收；Frontiers in Education `feduc.2026.1983568`、arXiv 2612.30589、JNLL `jnll.v4i2.9335`、Scripta Neophilologica Posnaniensia `snp.2026.26.04` 不收；並確認下列回顧類學段定義。
+- **補登 2 則**（KB-2026-0710、0711，候選 W2026-12-18-A24、A25；issues.json 加 revised_on，corrections.json 加 daily-2026-12-22-r1）：
+  - D20261222-02 International e-Journal of Educational Studies〈Mathematics Education in Digital Transformation: The Use of Generative Artificial Intelligence Tools by Mathematics Teachers〉（A，作者摘要型；DergiPark 頁 200，Publication Date 2026-12-21；土耳其 30 名國中數學教師完成五天生成式 AI 培訓後的質性個案研究）
+  - D20261222-03 Educação Matemática em Revista – RS〈Raciocínio proporcional mediado por Inteligência Artificial: estudo com estudantes dos anos iniciais〉（B，作者摘要型；SBEM-RS 文章頁 200，Publicado 2026-12-21；摘要依葡文原文，英文 Crossref 版輔助理解）
+- **第二輪：** 隔離子代理逐句對照原文，兩則都需小修：02 範圍說明刪去原文沒有的「未做前後測」並註明土耳其 middle school 為 5–8 年級，分類理由改為「看法、挑戰與建議」；03 中文譯名改為「國小學生」（四年級不屬前段），摘要刪去無據的「書面」「解題」並補上代理人維持探究姿態的前半句，出版者改寫為頁面所載 SBEM-RS。同一模型，非獨立審閱。
+- **回顧類學段定義（管理者 2026-12-22 在本 session 確認；文獻 session 12-21 轉知）：** 回顧類論文要記為中小學（k12），納入研究須過半以中小學為情境，即以中小學生、中小學課綱或中小學教材為對象，不限於學生樣本；以師培、職前或在職教師為對象的研究不算。D20261221-04（Sosyal Bilimler ve Eğitim Dergisi `10.53047/josse.143`）的核對結果：以中小學生為樣本 17/38（44.7%），依中小學情境計 24/38（63%），依此定義過半，維持 k12（12-21 已加註學段組成，見 2026-12-21-daily-check「更正」節）。這條定義寫入 research/ai-literacy-scope-criteria.md 屬規則文件變更，不在每日短訊 PR 範圍，請管理者轉告編輯 session。

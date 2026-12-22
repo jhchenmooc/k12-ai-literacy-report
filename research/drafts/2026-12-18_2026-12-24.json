@@ -803,6 +803,74 @@
       "doi": "10.3390/educsci16122190",
       "screening_note": "Verified 2026-12-22 for daily brief 2026-12-22.",
       "verification_completed_on": "2026-12-22"
+    },
+    {
+      "candidate_id": "W2026-12-18-A24",
+      "category": "research",
+      "source_url": "https://doi.org/10.31458/iejes.1854569",
+      "source_title": "Mathematics Education in Digital Transformation: The Use of Generative Artificial Intelligence Tools by Mathematics Teachers",
+      "source_organization": "International e-Journal of Educational Studies（DergiPark）",
+      "source_publication_date": "2026-12-21",
+      "source_locator": "DergiPark 文章頁（2026-12-22 讀取 200）：Publication Date December 21, 2026；摘要歸屬：Abstract 第 2、4、5、6 句",
+      "discovered_on": "2026-12-22",
+      "discovery_batch_id": "2026-12-22-daily-2",
+      "first_disclosed_on": "2026-12-21",
+      "source_updates": [],
+      "original_excerpt": "This study aimed to investigate middle school mathematics teachers’ views, challenges, and suggestions regarding the potential use of generative AI tools in mathematics lessons and to identify implications for their effective integration into instruction. … Participants were 30 middle school mathematics teachers (15 women and 15 men) working in different regions of Türkiye. … Within a TÜBİTAK 4005 project, the teachers completed a five-day training program on generative AI tools delivered by mathematics education experts. … Following the training, data were collected through the “Interview Form on the Use of Artificial Intelligence Tools in Mathematics Lessons” and analyzed using content analysis.",
+      "source_checked": true,
+      "claim_text": "來源機構：International e-Journal of Educational Studies（DergiPark）；資料標題：Mathematics Education in Digital Transformation: The Use of Generative Artificial Intelligence Tools by Mathematics Teachers；來源刊登日：2026-12-21。作者摘要報告：研究探討國中數學教師對在數學課使用生成式 AI 工具的看法、挑戰與建議；參與者為土耳其各地區 30 名國中數學教師（女性與男性各 15 人），先在 TÜBİTAK 4005 計畫中完成由數學教育專家授課的五天生成式 AI 工具培訓，之後以訪談表蒐集資料並做內容分析。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "期刊論文（International e-Journal of Educational Studies，不在監測清單，管理者決定單篇收錄）；土耳其 30 名國中數學教師參加五天生成式 AI 培訓後的質性個案研究，以訪談蒐集看法（土耳其 middle school 為 5–8 年級）。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "清單外；第一輪 2026-12-22 子代理以 Crossref 查詢列出並讀 DergiPark 頁（200），列管理者決定；管理者 2026-12-22 在每日短訊 session 回覆「Ok」，同意照建議處理（IEJES、EMR-RS 收，其餘不收）；本 session 擇摘要第 2、4、5、6 句撰寫中文摘要與中文譯名；發現不寫入。；第二輪 2026-12-22 由隔離子代理逐句對照原文，判定需小修：範圍說明刪去原文沒有的「未做前後測」並註明土耳其 middle school 學段；分類理由改為「看法、挑戰與建議」。同一模型，非獨立審閱。",
+      "ai_lit_class": "A",
+      "ai_lit_dims": [
+        "T-TEA"
+      ],
+      "ai_lit_note": "國中數學教師完成生成式 AI 工具培訓後，談這些工具在數學課可能用途的看法、挑戰與建議，依生成式 AI 教學培訓判 A 的規則屬教師 AI 素養（A），對應 T-TEA「評估AI工具輔助教學的適用性」",
+      "audience": "k12",
+      "doi": "10.31458/iejes.1854569",
+      "screening_note": "Verified 2026-12-22 for daily brief 2026-12-22.",
+      "verification_completed_on": "2026-12-22"
+    },
+    {
+      "candidate_id": "W2026-12-18-A25",
+      "category": "research",
+      "source_url": "https://doi.org/10.37001/emr-rs-v.4-n.27-2026.5049",
+      "source_title": "Raciocínio proporcional mediado por Inteligência Artificial: estudo com estudantes dos anos iniciais",
+      "source_organization": "Educação Matemática em Revista – RS（巴西數學教育學會南大河州分會 SBEM-RS）",
+      "source_publication_date": "2026-12-21",
+      "source_locator": "期刊文章頁（2026-12-22 讀取 200）：Publicado 2026-12-21；摘要歸屬：葡文 Resumo 第 1、3、5 句",
+      "discovered_on": "2026-12-22",
+      "discovery_batch_id": "2026-12-22-daily-2",
+      "first_disclosed_on": "2026-12-21",
+      "source_updates": [],
+      "original_excerpt": "Este estudo investigou o raciocínio proporcional (RP) de duplas de estudantes do 4º ano em uma tarefa de valor omisso mediada por um agente de Inteligência Artificial configurado para não corrigir, não validar e não ensinar. … A pesquisa, qualitativa e exploratória, analisou doze protocolos, organizados em quatro categorias. … O diálogo mostra que o agente manteve a postura investigativa enquanto a criança formulava e reconsiderava respostas, mas, ao pedido de ajuda, ofereceu um procedimento e validou a resposta, afastando-se de sua configuração.",
+      "source_checked": true,
+      "claim_text": "來源機構：Educação Matemática em Revista – RS（巴西數學教育學會南大河州分會 SBEM-RS）；資料標題：Raciocínio proporcional mediado por Inteligência Artificial: estudo com estudantes dos anos iniciais；來源刊登日：2026-12-21。作者摘要報告：研究分析四年級學生兩人一組，在一個設定為不糾正、不驗證、不教學的 AI 代理人中介下，解缺值比例問題時的比例推理；採質性探索研究，分析 12 份紀錄並整理為四類。作者指出，對話顯示代理人在孩子提出並重新考慮答案時維持探究姿態，但在學生求助時提供了一個做法並確認答案，偏離其原本設定。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "期刊論文（Educação Matemática em Revista – RS，不在監測清單，管理者決定單篇收錄）；四年級學生配對的質性探索研究，分析 12 份書面紀錄與一段對話；國別摘要未述，作者單位在巴西。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "清單外；第一輪 2026-12-22 子代理以 Crossref 查詢列出並讀期刊文章頁（200），列管理者決定；管理者 2026-12-22 在每日短訊 session 回覆「Ok」，同意照建議處理（IEJES、EMR-RS 收，其餘不收）；本 session 擇葡文摘要第 1、3、5 句撰寫中文摘要與中文譯名，並以 Crossref 英文摘要輔助理解。；第二輪 2026-12-22 由隔離子代理逐句對照原文，判定需小修：中文譯名改為「國小學生」（四年級不屬前段）；摘要刪去無據的「書面」「解題」並補上代理人維持探究姿態的前半句；出版者改寫為頁面所載 SBEM-RS。同一模型，非獨立審閱。",
+      "ai_lit_class": "B",
+      "ai_lit_dims": [
+        "S-LRN"
+      ],
+      "ai_lit_note": "四年級學生在 AI 代理人中介下解比例問題，屬 AI 工具在學習中的使用（B），對應 S-LRN「應用AI工具強化領域學習」",
+      "audience": "k12",
+      "doi": "10.37001/emr-rs-v.4-n.27-2026.5049",
+      "screening_note": "Verified 2026-12-22 for daily brief 2026-12-22.",
+      "verification_completed_on": "2026-12-22"
     }
   ],
   "search_runs": [
@@ -925,6 +993,22 @@
       ],
       "discovered": 1,
       "added": 1,
+      "duplicates": 0
+    },
+    {
+      "batch_id": "2026-12-22-daily-2",
+      "searched_on": "2026-12-22",
+      "lookback_days": 7,
+      "lookback_days_target": 30,
+      "sources": [
+        {
+          "group": "research-doi",
+          "query": "Manager-approved items 2026-12-22: DergiPark article page (IEJES 1854569) and SBEM-RS article page (EMR-RS 5049) read 2026-12-22, HTTP 200; Crossref works records",
+          "status": "ok"
+        }
+      ],
+      "discovered": 2,
+      "added": 2,
       "duplicates": 0
     }
   ],
