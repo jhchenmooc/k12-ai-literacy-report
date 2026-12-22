@@ -2017,6 +2017,7 @@
 | KB-2026-0706 — [GENERATIVE AI AND 3D MODELLING-BASED STEM EDUCATION: EFFECTS ON PRIMARY SCHOOL STUDENTS’ GEOMETRY ACHIEVEMENT, COMPUTATIONAL THINKING SKILLS, AND ATTITUDES TOWARDS STEM](https://doi.org/10.33225/jbse/26.25.1087) | journal_article | 2026-12-19 | bibliographic_checked |
 | KB-2026-0707 — [Evaluating Generative AI Training to Strengthen Vocational High School Teachers’ Competence in Assessment Development](https://doi.org/10.58421/gehu.v5i6.1616) | journal_article | 2026-12-20 | bibliographic_checked |
 | KB-2026-0708 — [Artificial Intelligence in Social Studies Education: A Systematic Review](https://doi.org/10.53047/josse.143) | journal_article | 2026-12-19 | bibliographic_checked |
+| KB-2026-0709 — [CRAFT: A Proposed Conceptual Framework for Using and Checking AI, with Steps for Putting AI Literacy into Practice](https://doi.org/10.3390/educsci16122190) | journal_article | 2026-12-21 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown
