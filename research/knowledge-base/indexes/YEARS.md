@@ -2022,6 +2022,9 @@
 | KB-2026-0711 — [Raciocínio proporcional mediado por Inteligência Artificial: estudo com estudantes dos anos iniciais](https://doi.org/10.37001/emr-rs-v.4-n.27-2026.5049) | journal_article | 2026-12-21 | bibliographic_checked |
 | KB-2026-0712 — [AI導學 數位賦能─教育部AI Di+實驗方案期中審查暨成果交流會](https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=4450E2A64ABBB6D2) | government_announcement | 2026-12-22 | bibliographic_checked |
 | KB-2026-0713 — [Tracing Temporal Profiles of Self-Regulated Learning in AI-Scaffolded Multi-Source Writing](https://arxiv.org/abs/2612.31569) | preprint | 2026-12-22 | bibliographic_checked |
+| KB-2026-0714 — [REDEFINING INFORMATION LITERACY AND SCHOOL LIBRARIANSHIP IN THE AGE OF GENERATIVE ARTIFICIAL INTELLIGENCE: AN IB SCHOOL CASE STUDY FROM DIGITAL ETHICS PERSPECTIVE](https://doi.org/10.53474/ad.1920459) | journal_article | 2026-12-22 | bibliographic_checked |
+| KB-2026-0715 — [Research on the relationship between the use of artificial intelligence personalized learning platforms and cognitive efficacy and academic mental health of school-aged children](https://doi.org/10.3389/fpubh.2026.2007928) | journal_article | 2026-12-22 | bibliographic_checked |
+| KB-2026-0716 — [Integrating Generative AI Scaffolding into the Teaching–Learning Cycle: A Case Study of Argumentative Writing in an Indonesian Junior High School](https://doi.org/10.58421/gehu.v5i6.2524) | journal_article | 2026-12-22 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown
