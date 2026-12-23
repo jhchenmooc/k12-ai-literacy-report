@@ -871,6 +871,72 @@
       "doi": "10.37001/emr-rs-v.4-n.27-2026.5049",
       "screening_note": "Verified 2026-12-22 for daily brief 2026-12-22.",
       "verification_completed_on": "2026-12-22"
+    },
+    {
+      "candidate_id": "W2026-12-18-A26",
+      "category": "news_policy",
+      "source_url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=4450E2A64ABBB6D2",
+      "source_title": "AI導學 數位賦能─教育部AI Di+實驗方案期中審查暨成果交流會",
+      "source_organization": "教育部",
+      "source_publication_date": "2026-12-22",
+      "source_locator": "教育部即時新聞（2026-12-23 讀取 200）：上版日期 115-12-22，RSS 時間 2026-12-22 13:32（臺灣時間）；摘要歸屬：新聞第 1、2、3 句",
+      "discovered_on": "2026-12-23",
+      "discovery_batch_id": "2026-12-23-daily-1",
+      "first_disclosed_on": "2026-12-22",
+      "source_updates": [],
+      "original_excerpt": "因應人工智慧時代的快速發展，推動數位學習深化與教育平權，教育部於今（22）日在國立臺北教育大學藝術館國際會議廳，辦理「AI Di+實驗方案期中審查暨成果交流會」，邀集全國16所核定參與計畫大學共同參與，透過期中成果檢視、教學經驗分享與跨校交流，全面盤點計畫推動成果，以精進計畫執行成果，持續強化大專校院學生運用人工智慧科技導入數位教學模式，提升國民中小學學生學習支持效益。 … 教育部表示，「AI Di+實驗方案」由16所大學共同參與推動，自115年4月起辦理線上數位教學課程，結合人工智慧技術與數位教學資源，透過大學伴與小學伴以1對4小組教學方式，協助國民中小學學生提升學習成效與自主學習能力。 … 115年度共投入大學伴2,100位，服務全國185所國民中小學計2,461位小學伴，形成跨大學、跨校際的數位學習支持網絡。",
+      "source_checked": true,
+      "claim_text": "來源機構：教育部；資料標題：AI導學 數位賦能─教育部AI Di+實驗方案期中審查暨成果交流會；來源刊登日：2026-12-22。官方文件表示：教育部 12 月 22 日在國立臺北教育大學辦理「AI Di+實驗方案期中審查暨成果交流會」，邀集 16 所參與大學檢視期中成果；教育部表示，方案自 2026 年 4 月起辦理線上數位教學課程，結合人工智慧技術與數位教學資源，由大學伴與小學伴以 1 對 4 小組教學，2026 年度投入大學伴 2,100 位，服務全國 185 所國中小 2,461 位小學伴。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "臺灣中央教育主管機關的方案期中審查與成果交流活動新聞；受益對象為國中小學生，教學者為大學生（大學伴），不是在職教師；新聞僅在個別大學（國立臺北教育大學）的介紹中提到因材網與教育型AI學習夥伴的應用，未說明方案整體如何使用 AI 工具，也未附學習成效資料；新聞自述已形成支持網絡等成果。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "第一輪 2026-12-23 臺灣中央來源子代理讀教育部即時新聞 RSS；本 session 讀原頁一次（200，內容與 RSS 相同），擇第 1、2、3 句撰寫中文摘要；機構對成效的期許與自述不寫入。；第二輪 2026-12-23 由隔離子代理逐句對照原頁與 RSS，判定需小修：範圍說明與分類理由改為「未說明方案整體的 AI 用法」（第 6 句提及因材網與教育型 AI 學習夥伴）；因原文自述已形成支持網絡加 self_reported_outcome。同一模型，非獨立審閱。",
+      "ai_lit_class": "B",
+      "ai_lit_dims": [
+        "S-LRN"
+      ],
+      "ai_lit_note": "國中小學生在結合人工智慧技術的線上小組教學中學習，屬 AI 工具在學習中的使用（B），對應 S-LRN「應用AI工具強化領域學習」（教學者為大學伴、新聞未說明方案整體的 AI 用法，邊界案例）",
+      "audience": "k12",
+      "screening_note": "Verified 2026-12-23 for daily brief 2026-12-23.",
+      "verification_completed_on": "2026-12-23"
+    },
+    {
+      "candidate_id": "W2026-12-18-A27",
+      "category": "research",
+      "source_url": "https://arxiv.org/abs/2612.31569",
+      "source_title": "Tracing Temporal Profiles of Self-Regulated Learning in AI-Scaffolded Multi-Source Writing",
+      "source_organization": "arXiv",
+      "source_publication_date": "2026-12-22",
+      "source_locator": "arXiv abs 頁（2026-12-23 讀取 200）Submission history：[v1] Fri, 18 Dec 2026 19:47:31 UTC；首發日依 arXiv 公告日（cs.HC 2026-12-22 週二 new 列表「New submissions」，依管理者 2026-12-19 決定）；摘要歸屬：Abstract 第 4、5、6、8 句",
+      "discovered_on": "2026-12-23",
+      "discovery_batch_id": "2026-12-23-daily-1",
+      "first_disclosed_on": "2026-12-22",
+      "source_updates": [],
+      "original_excerpt": "We examined the added value of temporal representation using trace data from 601 secondary students across five countries completing an AI-scaffolded multi-source writing task. … Event logs were mapped to processes grounded in the COPES model of SRL and represented across successive 3-minute periods. … Dynamic Time Warping and clustering identified two temporal patterns characterized primarily by searching and time monitoring. … The two temporal patterns were sensitive to sampling and temporal granularity and should therefore be interpreted as context-dependent configurations of regulatory activity.",
+      "source_checked": true,
+      "claim_text": "來源機構：arXiv；資料標題：Tracing Temporal Profiles of Self-Regulated Learning in AI-Scaffolded Multi-Source Writing；來源刊登日：2026-12-22。作者摘要報告：研究以五國 601 名中學生完成 AI 鷹架多來源寫作任務的歷程紀錄，將事件紀錄對應到 COPES 自我調節學習模型的歷程，並以每 3 分鐘為單位表徵；以動態時間校正與分群找出兩種以搜尋與時間監控為主的時間型態。作者指出，這兩種型態受抽樣與時間粒度影響，應視為依情境而定的調節活動組態。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "預印本 v1，未經同儕審查；五國 601 名中學生的寫作任務歷程紀錄（國別未列），摘要未說明介入或對照設計；研究重點偏學習分析方法，摘要未說明紀錄的歷程中哪些是與 AI 的互動。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "第一輪 2026-12-23 子代理讀 arXiv cs.HC 12-22 new 列表與 abs 頁（200）；本 session 擇摘要第 4、5、6、8 句撰寫中文摘要與中文譯名；方法比較結果不寫入。；第二輪 2026-12-23 由隔離子代理逐句對照 abs 頁與公告列表，判定需小修：範圍說明刪去推論的「非介入研究」，分類理由改寫 A/B 依據，摘要改為「事件紀錄」。同一模型，非獨立審閱。",
+      "ai_lit_class": "A",
+      "ai_lit_dims": [
+        "S-LRN"
+      ],
+      "ai_lit_note": "中學生在 AI 鷹架寫作任務中的自我調節學習歷程，依 A/B 分界規則（研究對象含自我調節者判 A）屬學生 AI 賦能學習的素養（A），對應 S-LRN「AI轉化自我、共同與社會調節」（研究重點偏方法論，邊界案例）",
+      "audience": "k12",
+      "screening_note": "Verified 2026-12-23 for daily brief 2026-12-23.",
+      "verification_completed_on": "2026-12-23"
     }
   ],
   "search_runs": [
@@ -1004,6 +1070,27 @@
         {
           "group": "research-doi",
           "query": "Manager-approved items 2026-12-22: DergiPark article page (IEJES 1854569) and SBEM-RS article page (EMR-RS 5049) read 2026-12-22, HTTP 200; Crossref works records",
+          "status": "ok"
+        }
+      ],
+      "discovered": 2,
+      "added": 2,
+      "duplicates": 0
+    },
+    {
+      "batch_id": "2026-12-23-daily-1",
+      "searched_on": "2026-12-23",
+      "lookback_days": 7,
+      "lookback_days_target": 30,
+      "sources": [
+        {
+          "group": "tw-moe",
+          "query": "教育部即時新聞 RSS 與原頁（AI Di+，2026-12-23 讀取 200）",
+          "status": "ok"
+        },
+        {
+          "group": "arxiv",
+          "query": "arXiv cs.HC new listings Tuesday 22 December 2026 and abs page 2612.31569 (read 2026-12-23, HTTP 200)",
           "status": "ok"
         }
       ],
