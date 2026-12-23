@@ -1,4 +1,4 @@
-# 每日短訊查核紀錄：2026-12-23（2 則）
+# 每日短訊查核紀錄：2026-12-23（5 則，含補登 3 則）
 
 > 每日短訊例行作業，由排程觸發，在每日短訊專用 session 執行。今天週三，候選池沿用 `2026-12-18_2026-12-24.json`。
 > - **檢索：** 三個子代理分頭執行（國際研究、國際政策、臺灣中央來源），判讀由本 session 複核。每個來源原則上只查一次，例外見下。
@@ -107,3 +107,13 @@
 | 17 | https://doi.org/10.58421/gehu.v5i6.2196 （D20261207-03；12-21 列） | 全文 PDF，核對方法節樣本 | 週報出刊前 |
 
 - 結案移除：ILLT `10.1080/17501229.2026.2780762`（OpenAlex 摘要顯示為大學生，higher_ed）。
+
+## 補登（2026-12-23，管理者決定後）
+
+- **管理者決定：** 2026-12-23 在每日短訊 session 回覆「依照建議」：Arşiv Dünyası、Frontiers in Public Health、GEHU 2524 收；Jurnal Pendidikan Sains Dan Matematik Malaysia `jpsmm.vol16.2.5.2026`、Journal of Special Education Technology `01626434261520200` 不收。
+- **補登 3 則**（KB-2026-0714～0716，候選 W2026-12-18-A28～A30；issues.json 加 revised_on，corrections.json 加 daily-2026-12-23-r1）：
+  - D20261223-03 Arşiv Dünyası〈REDEFINING INFORMATION LITERACY AND SCHOOL LIBRARIANSHIP IN THE AGE OF GENERATIVE ARTIFICIAL INTELLIGENCE …〉（A，作者摘要型；DergiPark 頁 200，Publication Date 2026-12-22）
+  - D20261223-04 Frontiers in Public Health〈Research on the relationship between the use of artificial intelligence personalized learning platforms …〉（B，作者摘要型；Frontiers 頁 200，Published 2026-12-22；組間差異與效果量不寫入）
+  - D20261223-05 Journal of General Education and Humanities〈Integrating Generative AI Scaffolding into the Teaching–Learning Cycle …〉（B，書目型；出版社頁為機器人驗證頁，首發日依 Crossref published-online 2026-12-22）
+- **第二輪：** 隔離子代理逐句對照原文。03 需小修：中文譯名改為「學校圖書館專業」，摘要歸屬改為「研究結果指出」，分類理由分開觀察內容與資訊查證，書目行補註國別土耳其；04 需修正：摘要末句原譯「在螢幕時間較長的情況下」為誤譯（原文指暴露組螢幕時間較長的組間差異），改為作者結論的保留語；改後末句含「因果」被出版閘門擋下，刪去末句與對應摘錄，作者對證據性質的保留改記於範圍說明；05 通過，中文譯名改為「教與學循環」。同一模型，非獨立審閱。
+- **瀏覽器清單新增：** https://doi.org/10.58421/gehu.v5i6.2524 （D20261223-05 書目型）文章頁摘要截圖，可升為作者摘要型，期限 12-29。
