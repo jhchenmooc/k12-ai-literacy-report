@@ -2025,6 +2025,11 @@
 | KB-2026-0714 — [REDEFINING INFORMATION LITERACY AND SCHOOL LIBRARIANSHIP IN THE AGE OF GENERATIVE ARTIFICIAL INTELLIGENCE: AN IB SCHOOL CASE STUDY FROM DIGITAL ETHICS PERSPECTIVE](https://doi.org/10.53474/ad.1920459) | journal_article | 2026-12-22 | bibliographic_checked |
 | KB-2026-0715 — [Research on the relationship between the use of artificial intelligence personalized learning platforms and cognitive efficacy and academic mental health of school-aged children](https://doi.org/10.3389/fpubh.2026.2007928) | journal_article | 2026-12-22 | bibliographic_checked |
 | KB-2026-0716 — [Integrating Generative AI Scaffolding into the Teaching–Learning Cycle: A Case Study of Argumentative Writing in an Indonesian Junior High School](https://doi.org/10.58421/gehu.v5i6.2524) | journal_article | 2026-12-22 | bibliographic_checked |
+| KB-2026-0717 — [Percepciones del profesorado andaluz sobre la integración educativa de la inteligencia artificial: formación, competencia digital y desafíos docentes.](https://doi.org/10.21556/edutec.2026.98.5365) | journal_article | 2026-12-23 | bibliographic_checked |
+| KB-2026-0718 — [Impacto de la inteligencia artificial generativa en la gestión de proyectos de ABP en estudiantes de educación secundaria](https://doi.org/10.21556/edutec.2026.98.4659) | journal_article | 2026-12-23 | bibliographic_checked |
+| KB-2026-0719 — [Opinions and Expectations of School Administrators and Teachers Towards the Use of Artificial Intelligence in Education](https://doi.org/10.51535/tell.1950824) | journal_article | 2026-12-23 | bibliographic_checked |
+| KB-2026-0720 — [School administrators’ attitudes toward artificial intelligence: Evidence of conceptual lag in educational leadership](https://doi.org/10.1177/08920206261517215) | journal_article | 2026-12-23 | bibliographic_checked |
+| KB-2026-0721 — [Safe, Age-Appropriate GenAI from the Perspectives of Platforms, Parents, and Children](https://arxiv.org/abs/2612.36039) | preprint | 2026-12-23 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown
