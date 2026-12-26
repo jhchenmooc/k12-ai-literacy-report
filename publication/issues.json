@@ -2,6 +2,11 @@
   "schema_version": 1,
   "editions": [
     {
+      "path": "daily/2026-12-26/index.html",
+      "claims_file": "publication/claims/daily-2026-12-26.json",
+      "publication_mode": "ai_low_risk_source_facts"
+    },
+    {
       "path": "daily/2026-12-25/index.html",
       "claims_file": "publication/claims/daily-2026-12-25.json",
       "publication_mode": "ai_low_risk_source_facts"
@@ -400,6 +405,10 @@
     {
       "path": "weekly/2026-11-20_11-26/index.html",
       "claims_file": "publication/claims/weekly-2026-11-20_11-26.json"
+    },
+    {
+      "path": "weekly/2026-11-27_12-03/index.html",
+      "claims_file": "publication/claims/weekly-2026-11-27_12-03.json"
     },
     {
       "path": "monthly/2026-10/index.html",
