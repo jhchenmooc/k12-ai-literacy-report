@@ -107,6 +107,7 @@ https://api.crossref.org/works?filter=isbn:978-3-031-98414-3&rows=200
 https://export.arxiv.org/api/query?id_list=2503.00079        → <published> 為 v1 submission
 https://arxiv.org/abs/2503.00079                              → Submission history 列出各版本時間
 ```
+- **首發日以公告日計（管理者 2026-12-19 決定）**：arXiv 預印本的首次公開日，以首次列入 arXiv 每日列表的公告日（announce）計，不以 v1 提交日（submission）計（見 drafts/2026-12-19-daily-check.md）。
 - 首發日證據請引用 arXiv abs 頁的 Submission history（或 API），並說明 **submission 時戳不等於 announce／公開可讀時間**。
 - 當天送件的預印本要到下一次 announce 才查得到；週報窗口內的預印本要在週內重查。
 - alphaXiv（Claude MCP）`discover_papers` 可按日期過濾，抽 3 篇日期與 arXiv v1 同日，適合**發現**；`get_paper_content` 回的是 AI 生成摘要（含推測），**不能當證據**。
@@ -146,6 +147,7 @@ AI 直接讀取多半失敗：ScienceDirect 403、`linkinghub.elsevier.com` 只�
 | 中國教育部（2026-11-09 確認欄目網址） | 可讀（用 http）；欄目網址以首頁導覽列為準，猜測的路徑常抓錯頁或回 404 | 教育要聞 http://www.moe.gov.cn/jyb_sy/sy_jyyw/ ；新聞發布會 http://www.moe.gov.cn/jyb_xwfb/xw_fbh/ ；最新文件（首頁「最新文件」）http://www.moe.gov.cn/was5/web/search?channelid=239993 ；時政要聞 http://www.moe.gov.cn/jyb_sy/shizheng/ 。不要用 /jyb_xwfb/s6052/moe_838/（時政文章目錄，非教育要聞列表）、/jyb_xwfb/xw_fbh/moe_2069/（空頁）、/jyb_xxgk/xxgk_jyta/（建議提案欄目）。2026-11-06～11-08 曾用錯網址，11-09 以正確欄目回查 11-02 起，無漏收 |
 | 日本 MEXT、中國教育部、韓國 MOE、臺灣教育部（臺灣來源 2026-10-18 起見 [taiwan-monitoring-sources.md](taiwan-monitoring-sources.md)） | 大致可讀；韓國 moe.go.kr 常 connection reset（需重試）；臺灣 `pads.moe.edu.tw`（AI 人才方舟計畫下載頁）伺服器未送中繼憑證，curl 驗證失敗（rc=60，**不得停用 TLS 驗證**），一般瀏覽器可開 | 臺灣 pads 頁請管理者以瀏覽器確認 |
 | 日本中教審各部會（2026-12-09 加讀） | 部會索引頁 curl 可讀（`…/chukyo3/<代碼>/index.html`；`/siryo/index.htm` 會 404）；配付資料頁不進 MEXT 新着 RSS | 每日讀 002、004、101、129 四個部會索引頁，見 [policy-monitoring-sources.md](policy-monitoring-sources.md)「日本中教審部會索引頁」 |
+| 韓國教育課程評價院（KICE）研究板 | 研究報告列表 https://www.kice.re.kr/resrchBoard/list.do?cate=0&m=030109&s=kice （2026-12-26 實測 200） | 讀取網址以此為準（2026-12-22 每日短訊 session 轉知；原交辦網址有誤） |
 | OECD 出版品全文（含 PISA 報告章節） | Cloudflare 403 | 請管理者以瀏覽器開啟另存或截圖（PISA 2025 引文即如此核對） |
 
 - WebSearch 索引有延遲，當天新頁常未收錄；WebSearch 摘要與 WebFetch 內容都是模型轉述，**只能當線索**，日期與摘錄要回到可讀的原頁核對。

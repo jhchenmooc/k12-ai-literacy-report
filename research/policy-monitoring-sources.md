@@ -11,7 +11,7 @@
 中教審各部會的配付資料頁不會出現在文部科學省的新着 RSS，所以只讀 RSS 抓不到。
 
 **做法**：
-- 自 2026-12-10 起，每日短訊 session 每天另讀下列部會索引頁（curl 可讀，2026-12-09 實測 200）。
+- 自 2026-12-10 起，每日短訊 session 每天另讀下列部會索引頁（curl 可讀，2026-12-09 實測 200）；教育振興基本計画部会（chukyo18）自 2026-12-26 起加讀。
 - 有新的「第 N 回」開催與配付資料時，打開該回的資料頁，找與中小學 AI 有關的資料，例如答申、答申案、審議まとめ、指引修訂。
 - 首次公開日以資料頁或 PDF 實際上網日為準：先看頁面日期或 Last-Modified；會議當天才上網者，以會議日為準。
 - 依一般規則判讀與發布。若是其他會議轉載的資料，要回溯到最早上網的那一份。
@@ -22,6 +22,7 @@
 | 教育課程部會（004） | https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo3/004/index.html |
 | 教育課程企畫特別部會（101） | https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo3/101/index.html |
 | 次期 ICT 環境整備方針等の在り方 WG（129） | https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo3/129/index.html |
+| 教育振興基本計画部会（chukyo18；管理者 2026-12-25 確認，2026-12-26 起每日讀） | https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo18/index.html （2026-12-26 實測 200；`index.htm` 會 404） |
 
 - 部會總表：https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo3/index.htm 。若新設與 AI、資訊教育、課程或教師有關的部會或 WG，在 daily-check 列出，請管理者決定是否加讀。
 - `…/chukyo3/<代碼>/siryo/index.htm` 這類路徑會回 404，不要用。
@@ -96,7 +97,7 @@
 | 國家 | 來源 | 網址 | 讀法 | 2026-10-19 讀取 |
 |---|---|---|---|---|
 | 挪威 | 教育署（Udir）首頁最新消息 | https://www.udir.no/ | 無頭瀏覽器 | 200，可見 16.10.2026 等日期 |
-| 丹麥 | 兒童與教育部（UVM）最新消息 | https://www.uvm.dk/aktuelt | 無頭瀏覽器 | 200，可見 09.10.2026 等日期 |
+| 丹麥 | 兒童與教育部（UVM）最新消息 | https://www.uvm.dk/aktuelt/nyheder （2026-12-22 每日短訊 session 轉知改讀此新聞列表，原為 https://www.uvm.dk/aktuelt） | 無頭瀏覽器 | 200，可見 09.10.2026 等日期（2026-12-26 重測 /aktuelt/nyheder：轉址至 uvm.dk 後 200） |
 | 荷蘭 | 教育文化科學部（OCW）部會首頁新聞 | https://www.rijksoverheid.nl/ministeries/ministerie-van-onderwijs-cultuur-en-wetenschap | 無頭瀏覽器 | 200，可見 16-10-2026 等日期（第二階段候選「荷蘭 OCW 網址待找」已解決） |
 | 荷蘭 | Kennisnet（教育部資助的教育 ICT 機構）新聞 | https://www.kennisnet.nl/nieuws/ | curl | 200，可見 15 October 2026 等日期；AI 相關字詞多 |
 | 英國北愛爾蘭 | 教育部新聞 | https://www.education-ni.gov.uk/news | curl | 200，可見「Published 19 October 2026」 |
