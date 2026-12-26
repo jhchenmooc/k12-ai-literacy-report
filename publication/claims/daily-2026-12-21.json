@@ -156,7 +156,7 @@
   "evidence_sha256": "4da290812fd49be211d03a78c68a447e0b411a01797b418204c191cdfad6d5e7",
   "original_excerpt": "This systematic review maps and synthesizes the internationally indexed research on the use of artificial intelligence (AI) in K-12 social studies education and social studies teacher education. … Following the PRISMA 2020 guidelines, Web of Science and Scopus were searched in June 2026, re-searched with an expanded search string in October 2026, and complemented by citation and hand searching; 38 peer-reviewed, English-language journal articles met the inclusion criteria. … The field is young: all studies were published between 2022 and 2026, with 76.3% appearing in the last two years; research is concentrated in Türkiye and the United States, mixed-methods designs predominate, and no longitudinal study exists. … Generative AI errors in historical, spatial, and cultural content emerged as a discipline-specific epistemic risk.",
   "interpretation_note": "轉述回顧範圍、檢索與納入方法、文獻分布特徵與作者指出的學科風險；所回顧研究的成效、研究設計分布細節、教案比較結果與作者建議不寫入。",
-  "scope_limitation": "期刊論文（Sosyal Bilimler ve Eğitim Dergisi，不在監測清單，管理者決定單篇收錄）；系統性回顧 38 篇英文期刊論文，涵蓋 K-12 社會科教育與社會科師資培育；收件至接受 22 天（依期刊文章頁日期；Crossref 登記的接受日為 2026-12-05）。",
+  "scope_limitation": "期刊論文（Sosyal Bilimler ve Eğitim Dergisi，不在監測清單，管理者決定單篇收錄）；系統性回顧 38 篇英文期刊論文，涵蓋 K-12 社會科教育與社會科師資培育。依全文（PDF 第 308 頁與納入研究附表），以中小學生為樣本的實證研究 17 篇（國中 9、高中 8），以職前教師等師培對象為樣本者約 10 篇，其餘為概念文、課綱分析與 AI 生成教案分析等；作者指出小學階段沒有實證研究。收件至接受 22 天（依期刊文章頁日期；Crossref 登記的接受日為 2026-12-05）。",
   "assertion_type": "direct_statement",
   "translation_reviewed": true,
   "source_checked": true,
