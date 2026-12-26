@@ -1,0 +1,59 @@
+中华人民共和国教育部 | 2026-11-27 | 教育部办公厅关于印发《中小学生人工智能素养框架（2026年版）》的通知 | https://www.moe.gov.cn/srcsite/A06/jcys_jyzb/202611/t20261126_1459657.html | Full text: notice page read 2026-12-20 (HTTP 200 after redirect to http://www.moe.gov.cn/…; meta publishdate 2026-11-27; page shows 发布日期：2026-11-27, 生成日期 2026-11-20, 发文字号 教基厅〔2026〕2号) and the attached framework http://www.moe.gov.cn/srcsite/A06/jcys_jyzb/202611/W020261126574476899364.docx read 2026-12-20 (HTTP 200, SHA-256 3eeb43282255132e62c040d3ffc68b2bed5e516a42d5a3fe14f8803f638b06eb) | First-disclosed date 2026-11-27 (same as daily item D20261201-06): page publication date; the URL path and the attachment file name carry 20261126
+Notice signed 教育部办公厅, 2026年11月17日; addressed to provincial education departments. The attachment is a single table (维度 | 指标 | 内涵界定 | 学段 | 具体要求): 4 dimensions, 12 indicators, each with requirements for 小学, 初中 and 高中.
+Text normalisation: page HTML with tags removed and whitespace collapsed (text blocks joined by single spaces); attachment: docx table rows, cells joined by " | ", paragraphs within a cell joined without separator, empty merged cells kept as empty strings; no other changes.
+Passage (notice page, document number and addressees):
+教基厅〔2026〕2号 各省、自治区、直辖市教育厅（教委），新疆生产建设兵团教育局：
+Passage (notice page, preamble, second half):
+构建面向智能时代的人工智能素养培育体系，更好提升中小学生人工智能素养，教育部制定了《中小学生人工智能素养框架（2026年版）》。现印发给你们，并就有关要求通知如下。
+Passage (notice page, point 1, sentence 1):
+一、抓好组织实施。各地要以培养学生适应智能社会发展所需的人工智能素养为核心目标，依据本框架推进人工智能教育课程建设、教学实施、资源开发、师资配备和评价改革。
+Passage (notice page, point 2, sentences 1-2):
+二、系统推进培养。各地要坚持育人为本、素养导向，坚持统筹衔接、螺旋进阶，坚持知行合一、实践驱动，坚持价值引领、安全向善，依据本框架要求，结合地方实际和学生认知发展规律，系统设计人工智能素养培育路径。鼓励教师依据各学段指标要求，创新教学模式，设计任务式、项目式、问题式学习活动，引导学生在真实或模拟的人机协作情境中主动探究、实践体验与合作交流，体现学段层级差异与能力进阶，避免人工智能技术的误用、滥用。
+Passage (notice page, point 3, sentences 1-2):
+三、完善评价机制。各地要将学生人工智能素养纳入教育质量评估体系和学生综合素质评价体系，建立分学段、分层级的常态化监测机制。要建立以素养为导向的评价体系，鼓励各地各校采用表现性评价方式，
+Passage (notice page, point 4, sentence 1):
+四、强化资源建设。各地要结合本地实际，依据人工智能素养相应的学段要求，分学段配置适宜的人工智能学习工具与实践平台。
+Passage (notice page, point 4, sentence 3, beginning):
+加强师资队伍建设，将人工智能素养纳入职前培养和职后培训体系，
+Passage (notice page, signature):
+教育部办公厅 2026年11月17日
+Passage (notice page, publication line):
+发布日期：2026-11-27
+Passage (attachment, header row):
+维度 | 指标 | 内涵界定 | 学段 | 具体要求
+Passage (attachment, dimension 1, indicator 1):
+（一）价值观 | 1.以人为本
+Passage (attachment, dimension 1, indicator 2):
+2.可持续发展
+Passage (attachment, dimension 2, indicator 3):
+（二）知识 | 3.人工智能基本原理
+Passage (attachment, indicator 3, 小学 requirement):
+小学 | 了解语音识别、图像分类、内容生成等常见人工智能技术形态，知道人工智能需要通过数据学习才能完成特定任务，在教师指导的互动体验中初步认识人工智能的功能、优缺点、应用边界
+Passage (attachment, indicator 3, 高中 requirement):
+高中 | 理解生成式人工智能等前沿技术形态的运行机制，理解数据、算法、模型、生成结果与评估优化之间的关系，把握人工智能的发展趋势及其能力边界，并能够辨析人工智能的内在局限与潜在风险
+Passage (attachment, dimension 2, indicator 4):
+4.人工智能与社会发展
+Passage (attachment, dimension 3, indicator 5):
+（三）技能 | 5.问题界定与拆解能力
+Passage (attachment, indicator 6):
+6.人机交互与引导能力
+Passage (attachment, indicator 7):
+7.内容甄别与评估能力
+Passage (attachment, indicator 7, 小学 requirement):
+小学 | 能够结合生活常识和已有经验，对人工智能生成内容作出初步判断，识别明显违背事实或常理之处，并在教师指导下对生成结果进行简单修改或补充
+Passage (attachment, indicator 7, 初中 requirement):
+初中 | 能够根据任务要求和事实情境，对人工智能生成内容的真实性、准确性和适用性进行判断和筛选，发现其中的不完整或不准确之处，进行修正、整合和简单归纳
+Passage (attachment, indicator 7, 高中 requirement):
+高中 | 能够基于学科知识、事实依据与价值准则，对人工智能生成内容进行系统评估，辨析其可信度、逻辑性与适切性，识别算法偏见、信息茧房、深度伪造等风险，
+Passage (attachment, indicator 8):
+8.实践反思与优化能力
+Passage (attachment, dimension 4, indicator 9):
+（四）思维 | 9.计算思维
+Passage (attachment, indicator 10):
+10.系统思维
+Passage (attachment, indicator 11):
+11.批判性思维
+Passage (attachment, indicator 12):
+12.创新发展思维
+Original excerpt (passages above in order, joined by " … "):
+教基厅〔2026〕2号 各省、自治区、直辖市教育厅（教委），新疆生产建设兵团教育局： … 构建面向智能时代的人工智能素养培育体系，更好提升中小学生人工智能素养，教育部制定了《中小学生人工智能素养框架（2026年版）》。现印发给你们，并就有关要求通知如下。 … 一、抓好组织实施。各地要以培养学生适应智能社会发展所需的人工智能素养为核心目标，依据本框架推进人工智能教育课程建设、教学实施、资源开发、师资配备和评价改革。 … 二、系统推进培养。各地要坚持育人为本、素养导向，坚持统筹衔接、螺旋进阶，坚持知行合一、实践驱动，坚持价值引领、安全向善，依据本框架要求，结合地方实际和学生认知发展规律，系统设计人工智能素养培育路径。鼓励教师依据各学段指标要求，创新教学模式，设计任务式、项目式、问题式学习活动，引导学生在真实或模拟的人机协作情境中主动探究、实践体验与合作交流，体现学段层级差异与能力进阶，避免人工智能技术的误用、滥用。 … 三、完善评价机制。各地要将学生人工智能素养纳入教育质量评估体系和学生综合素质评价体系，建立分学段、分层级的常态化监测机制。要建立以素养为导向的评价体系，鼓励各地各校采用表现性评价方式， … 四、强化资源建设。各地要结合本地实际，依据人工智能素养相应的学段要求，分学段配置适宜的人工智能学习工具与实践平台。 … 加强师资队伍建设，将人工智能素养纳入职前培养和职后培训体系， … 教育部办公厅 2026年11月17日 … 发布日期：2026-11-27 … 维度 | 指标 | 内涵界定 | 学段 | 具体要求 … （一）价值观 | 1.以人为本 … 2.可持续发展 … （二）知识 | 3.人工智能基本原理 … 小学 | 了解语音识别、图像分类、内容生成等常见人工智能技术形态，知道人工智能需要通过数据学习才能完成特定任务，在教师指导的互动体验中初步认识人工智能的功能、优缺点、应用边界 … 高中 | 理解生成式人工智能等前沿技术形态的运行机制，理解数据、算法、模型、生成结果与评估优化之间的关系，把握人工智能的发展趋势及其能力边界，并能够辨析人工智能的内在局限与潜在风险 … 4.人工智能与社会发展 … （三）技能 | 5.问题界定与拆解能力 … 6.人机交互与引导能力 … 7.内容甄别与评估能力 … 小学 | 能够结合生活常识和已有经验，对人工智能生成内容作出初步判断，识别明显违背事实或常理之处，并在教师指导下对生成结果进行简单修改或补充 … 初中 | 能够根据任务要求和事实情境，对人工智能生成内容的真实性、准确性和适用性进行判断和筛选，发现其中的不完整或不准确之处，进行修正、整合和简单归纳 … 高中 | 能够基于学科知识、事实依据与价值准则，对人工智能生成内容进行系统评估，辨析其可信度、逻辑性与适切性，识别算法偏见、信息茧房、深度伪造等风险， … 8.实践反思与优化能力 … （四）思维 | 9.计算思维 … 10.系统思维 … 11.批判性思维 … 12.创新发展思维
