@@ -181,6 +181,40 @@
       "audience": "k12",
       "screening_note": "Verified 2026-12-25 for daily brief 2026-12-25.",
       "verification_completed_on": "2026-12-25"
+    },
+    {
+      "candidate_id": "W2026-12-25-A06",
+      "category": "research",
+      "source_url": "https://doi.org/10.9779/pauefd.1904659",
+      "source_title": "Repositioning Teachers as “Connection Architects”: Artificial Intelligence Awareness from a Science of Connectivity Perspective",
+      "source_organization": "Pamukkale Üniversitesi Eğitim Fakültesi Dergisi（土耳其 Pamukkale Üniversitesi，DergiPark）",
+      "source_publication_date": "2026-12-25",
+      "source_locator": "DergiPark 文章頁（2026-12-26 讀取 200）：Publication Date December 25, 2026；摘要歸屬：Abstract 第 1、4、5、6 句；學段依全文 PDF 方法節",
+      "discovered_on": "2026-12-26",
+      "discovery_batch_id": "2026-12-26-daily-1",
+      "first_disclosed_on": "2026-12-25",
+      "source_updates": [],
+      "original_excerpt": "This study aims to determine teachers’ levels of artificial intelligence (AI) awareness, examine its various dimensions, and develop a connectivity-based in-service training program informed by the findings. … A convergent mixed-methods design was employed, in which quantitative and qualitative data were collected concurrently. … The participants comprised 322 teachers working in the Fethiye district of Muğla Province, Türkiye, during the 2024–2025 academic year. … Data were collected from all participants using the Artificial Intelligence Awareness Scale for Teachers and open-ended interview questions.",
+      "source_checked": true,
+      "claim_text": "來源機構：Pamukkale Üniversitesi Eğitim Fakültesi Dergisi（土耳其 Pamukkale Üniversitesi，DergiPark）；資料標題：Repositioning Teachers as “Connection Architects”: Artificial Intelligence Awareness from a Science of Connectivity Perspective；來源刊登日：2026-12-25。作者摘要報告：研究旨在了解教師的人工智慧覺知程度與各面向，並依結果發展以連結觀點為基礎的在職研修方案；採聚斂式混合方法，同時蒐集量化與質性資料，參與者為 2024–2025 學年在土耳其 Muğla 省 Fethiye 區任教的 322 名教師，以教師人工智慧覺知量表與開放式訪談題蒐集資料。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "期刊論文（Pamukkale Üniversitesi Eğitim Fakültesi Dergisi，土耳其大學期刊，不在監測清單，管理者決定單篇收錄）；土耳其 Muğla 省 Fethiye 區 322 名教師的混合方法研究，摘要未寫學段，全文 PDF 方法節寫參與者為小學、國中、高中教師（結果節另列學前、非正規與特殊教育教師）；研修方案只有設計，非介入研究。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "清單外；第一輪 2026-12-26 子代理以 Crossref 查詢列出並讀 DergiPark 頁與全文 PDF 一次（200，確認學段），列管理者決定；管理者 2026-12-26 在每日短訊 session 回覆「維持並加註」，經詢問確認為「照建議並加註」（PUJE 1904659 收；JTLS 5、IJSDA 6、Sustainability su0004692217 觀察不收；日本令和9年度予算案不發）；本 session 讀子代理存檔頁與 Crossref 紀錄核對，擇摘要第 1、4、5、6 句撰寫中文摘要與中文譯名；研究發現不寫入。；第二輪 2026-12-26 由隔離子代理逐句對照 DergiPark 頁與全文 PDF，判定需小修：分類理由改為「以中小學教師為主」（結果節另有學前、非正規與特殊教育教師）；解讀說明補註全文限制節寫明方案未經實驗檢驗。同一模型，非獨立審閱。",
+      "ai_lit_class": "A",
+      "ai_lit_dims": [
+        "T-PD"
+      ],
+      "ai_lit_note": "以中小學教師為主的人工智慧覺知研究，並依結果設計在職研修方案，屬教師 AI 素養（A），對應 T-PD「評估教師AI素養以規劃專業增能」",
+      "audience": "k12",
+      "doi": "10.9779/pauefd.1904659",
+      "screening_note": "Verified 2026-12-26 for daily brief 2026-12-26.",
+      "verification_completed_on": "2026-12-26"
     }
   ],
   "search_runs": [
@@ -203,6 +237,22 @@
       ],
       "discovered": 5,
       "added": 5,
+      "duplicates": 0
+    },
+    {
+      "batch_id": "2026-12-26-daily-1",
+      "searched_on": "2026-12-26",
+      "lookback_days": 7,
+      "lookback_days_target": 30,
+      "sources": [
+        {
+          "group": "research-doi",
+          "query": "Manager-approved item 2026-12-26: DergiPark page and full-text PDF for PUJE 10.9779/pauefd.1904659 (HTTP 200, saved by first-round subagent); Crossref record read 2026-12-26",
+          "status": "ok"
+        }
+      ],
+      "discovered": 1,
+      "added": 1,
       "duplicates": 0
     }
   ],
