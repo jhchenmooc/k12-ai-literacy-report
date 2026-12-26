@@ -2035,6 +2035,7 @@
 | KB-2026-0724 — [From Chalkboards to Chatbots: An Exploration of the Influences Shaping Teachers' Integration of Generative AI](https://doi.org/10.56278/asten.v10i2.4252) | journal_article | 2026-12-23 | bibliographic_checked |
 | KB-2026-0725 — [Optimizing Generative AI Outputs for Classroom Use: A Practical Workflow for Special Education Teachers](https://doi.org/10.1177/01626434261520200) | journal_article | 2026-12-22 | bibliographic_checked |
 | KB-2026-0726 — [次期学習指導要領等の在り方及びその実現を支える方策等について（答申）（中教審第266号）](https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo0/toushin/1420275_00019.htm) | consultation | 2026-12-24 | bibliographic_checked |
+| KB-2026-0727 — [Repositioning Teachers as “Connection Architects”: Artificial Intelligence Awareness from a Science of Connectivity Perspective](https://doi.org/10.9779/pauefd.1904659) | journal_article | 2026-12-25 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown
