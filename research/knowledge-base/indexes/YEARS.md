@@ -2036,6 +2036,9 @@
 | KB-2026-0725 — [Optimizing Generative AI Outputs for Classroom Use: A Practical Workflow for Special Education Teachers](https://doi.org/10.1177/01626434261520200) | journal_article | 2026-12-22 | bibliographic_checked |
 | KB-2026-0726 — [次期学習指導要領等の在り方及びその実現を支える方策等について（答申）（中教審第266号）](https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo0/toushin/1420275_00019.htm) | consultation | 2026-12-24 | bibliographic_checked |
 | KB-2026-0727 — [Repositioning Teachers as “Connection Architects”: Artificial Intelligence Awareness from a Science of Connectivity Perspective](https://doi.org/10.9779/pauefd.1904659) | journal_article | 2026-12-25 | bibliographic_checked |
+| KB-2026-0728 — [Teachers’ Perceptions of AI-Supported Learning of Latvian National Symbols and Culture: A Pilot Study in Riga Schools](https://doi.org/10.2478/ssidt-2026-0009) | journal_article | 2026-12-23 | bibliographic_checked |
+| KB-2026-0729 — [Use And Acceptance of ChatGPT in Economics Learning in High School Students: UTAUT Approach](https://doi.org/10.15294/dp.v21i2.63401) | journal_article | 2026-12-23 | bibliographic_checked |
+| KB-2026-0730 — [An Assessment of Vendor-Developed AI Certifications and Their Ability to Prepare Special Educators with Foundational AI Literacy Skills](https://doi.org/10.1177/01626434261520210) | journal_article | 2026-12-26 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown
