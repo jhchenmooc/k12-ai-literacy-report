@@ -407,6 +407,18 @@
       "claims_file": "publication/claims/weekly-2026-11-20_11-26.json"
     },
     {
+      "path": "weekly/2026-11-27_12-03/index.html",
+      "claims_file": "publication/claims/weekly-2026-11-27_12-03.json"
+    },
+    {
+      "path": "weekly/2026-12-04_12-10/index.html",
+      "claims_file": "publication/claims/weekly-2026-12-04_12-10.json"
+    },
+    {
+      "path": "weekly/2026-12-11_12-17/index.html",
+      "claims_file": "publication/claims/weekly-2026-12-11_12-17.json"
+    },
+    {
       "path": "monthly/2026-10/index.html",
       "claims_file": "publication/claims/monthly-2026-10.json",
       "indexed_weeklies": [
