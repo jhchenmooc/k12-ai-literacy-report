@@ -283,3 +283,28 @@
   5. W3 檢索日期原文三種寫法（摘要「June／October 2026」、方法「1–2 October 2026」、限制「2 October 2026」），本則依方法節與限制節各寫一次，解讀說明已列。
   6. W4 非學校情境、對象為家長與兒童；R1 疑點照草稿（若管理者認為不符，改為標記 0）。
   7. TC2 引號內省略「一、」編號（解讀說明已註）；對照說明 31 的引句為 TC2 原句後半逐字。
+
+### 第二輪隔離對照（2026-12-27）
+
+隔離子代理（未參與撰稿）逐項對照原文，全部自行重新下載（未帶 email，未遇 403 或驗證頁，TLS 驗證照常）：W1 arXiv 2612.28477v1（5bf51516…，相同）、W2 reference-global PDF（25f865f8…，相同）、W3 期刊 CDN PDF（a13bece6…，相同）、W4 arXiv 2612.36039v1（e7a206d7…，相同）、W5 經 doi.org 轉址至文章頁（HTTP 200），依 `citation_pdf_url` 下載出版社 PDF（4567d547…，相同，20 頁）；TC1、TC2 pads 原檔（54cf1d11…、a374c8f3…，相同）。自抽 pdftotext 全文後，五則精選快照各段（ft01 19、ft02 13、ft03 19、ft04 24、ft05 改為 35 段）以 python3 -I 比對全部逐字相符，`original_excerpt` 各段皆在快照中，雜湊與 claims 相符；tc1、tc2 各段去空白後逐字相符。其他短訊 06–26 與臺灣本週動態 27 的 claim_text、ai_lit_dims、audience、title_zh、首發日以程式比對，與每日短訊全部相同；精選 01–05 的 ai_lit_dims、audience、title_zh、首發日亦與每日短訊相同。
+
+- **W1**：無修正。**D5 裁定：「整體評分變化不大，降幅最大的是 STEM」符合 D5**：取自摘要第 4 句（Ratings changed little overall, with the largest decrease in STEM），只寫方向與相對大小，未寫平均數、變化值、顯著性或效果量；4.1 與結論中與顯著性相連的句子（statistically significant decline、with STEM field being significant）未轉述。其餘（樣本 450→399、452 人口資料、15 名教師、IRB、模組內容、七領域、292／184、描述性解讀、5.3 各領域界線、5.4 限制、結論第 3 句）逐項相符。
+- **W2**：無修正。**手寫筆記裁定**：3.2 原文 took detailed handwritten notes during the sessions, recording participants’ statements as closely as possible；3.3 的 transcripts 未說明來源，本則只寫手寫筆記、不推論有無錄音，正確。**倫理裁定**：3.4 原文 conducted without formal ethics committee review，並列出成人專業人員、未蒐集敏感個資、minimal risk 三項理由與知情同意等原則，claim_text 照錄、未加評論，正確。
+- **W3**：無修正。**檢索日期裁定**：三種寫法並不衝突——摘要「June 2026／October 2026」為月份、方法「1–2 October 2026」為更新檢索執行日、限制「2 October 2026」為檢索截止日；本則「2026 年 6 月檢索…於 2026 年 10 月 1 至 2 日以擴充檢索式重新檢索」與「範圍受檢索日（2026 年 10 月 2 日）限制」分別對應方法節與限制節，忠實。**k12 判定**：依回顧類學段定義（管理者 12-21 決定、12-22 確認，本案即 scope-criteria 所列案例）24/38 過半，維持 k12；本輪未逐篇重數 Table 1。作者 AI 使用聲明（Claude Sonnet 5.4、5.5）照 Declarations 原文轉述，未加評論。
+- **W4**：無修正。**經費裁定**：Acknowledgments 原文 supported in part by the U.S. National Science Foundation (NSF) under awards #2222242 and #2350075, and by a Microsoft Grant for Customer Experience Innovation；scope_limitation「研究部分由美國國家科學基金會（NSF）與 Microsoft 的 Grant for Customer Experience Innovation 補助」忠實（in part→部分）。**Prolific 篩選裁定**：4.1 原文 We used Prolific filters to only consider users who reported using GenAI chatbots such as ChatGPT, Claude, and Perplexity；claim_text「以 Prolific 篩選條件只納入自陳用過 ChatGPT、Claude、Perplexity 等生成式 AI 聊天機器人者」忠實，such as→等，未加評論。
+- **R1 裁定：維持**。risk_research 只標研究項目，本則為研究；摘錄為 PDF 標題（85 字元，8–120），逐字見於快照首行與第 1 段摘錄；位置「標題（arXiv PDF 首頁，快照首行）」以「標題」開頭，正確；標題摘錄免查句末標點，不需 caution_partial；譯文沿用 title_zh（26 字，≤60）。語氣對照表：
+
+| 原文 | 譯文 | 說明 |
+|---|---|---|
+| Safe | 安全 | 形容詞，非情態詞 |
+| Age-Appropriate | 適齡 | 形容詞 |
+| from the Perspectives of | 從……的觀點看 | — |
+| （must、should、may、could、associated 等） | — | 摘錄中沒有 |
+
+- **W5**：修正。**培訓矛盾裁定：矛盾確實存在，且無法從原文消解**。（1）摘要（specific training in AI … associated with more favorable attitudes）、3.2 第 2 段（la formación previa en IA se asoció con puntuaciones más elevadas）、3.2 Relación entre variables 與結論 OE3 段都說專門或先前的 AI 培訓與較正面的態度、較高評分有關；（2）**3.2 第 3 段描述「沒有先前培訓經驗者不確定感較高」時明文註明「(tabla 3)」**，即作者以表 3 為上述說法的依據；（3）表 3 標題與註記的分組是「participación previa en cursos de formación（docente）」，註記與表後第 1 句寫明兩組在任何指標都沒有統計上顯著的差異，且表中 6 項有 5 項是未受培訓組平均略高（註記卻說「ligeramente superiores en algunos indicadores」，未說哪一組）；（4）表 4、表 5 的變項名稱則是「Formación previa en IA」，表 4 列 p<.01 的差異。表 3 與表 4、表 5 的分組名稱不同，可能是不同變項（一般教師研習課程 vs. 專門 AI 培訓），但第 3 段把表 3 當作 AI 培訓結果的依據、表後第 1 句又用同一個「formación previa」，故不論是否同一變項，正文與表 3 都互相矛盾。**最忠實、最保守的寫法**：兩說並陳、照原文分組名稱、補上「正文註明見表 3」與「表 4 以先前的 AI 培訓為變項」兩項事實，並寫明原文未說明兩處分組是否為同一變項；不寫平均數方向，不作判斷。**「統計上顯著」裁定：保留一次**。表 3 的結論本身就是檢定判斷，若改寫成「沒有差異」會與原文（兩組平均數不同）不符，改成其他說法則失真；本則非介入，D5 不適用，且只用於照錄作者的否定說法、未寫任何 p 值或效果量。為免自相矛盾，「檢定結果不寫」改為「檢定數值不寫」。是否保留本則作 W5 由管理者決定；若改用備案，以上修正不影響其他各則（僅 ov32 需隨之重建）。**audience 裁定：k12 維持**——幼兒教育依「學前依年齡判斷」屬 K-12；西班牙 Formación Profesional 兼含中等與高等層級，原文未區分，即使 49 名全計為非 K-12，小學、中等教育與高中 259 名＋幼兒教育 52 名仍為多數；範圍說明補「合計 101/360；原文未區分職業教育屬中等或高等層級」與 259 名。快照 ft05 增 3 段（3.2 第 3 段至第 11 頁末、表 4 第 5 列依抽字原樣、OE3 句前半），書目行註明表 4 該列例外，重算雜湊；source_locator、interpretation_note 同步。
+- **臺灣對照 28、29**：無修正。TC1 第三點標題、第 2 段（PDF 第 2 頁）、核定日與字號 1152700391 逐字相符；TC2「一、人類能動性」（文件頁碼 11、PDF 第 13 頁）、核定日與字號 1152701134 相符；原檔排版為「在與 AI 協作時」（AI 兩側有空白），第 29 則引句照此。
+- **對照說明 30**：無修正（149 字），引句為 TC1 第三點第 2 段前半逐字；「疑似以 AI 抄襲」對應 AI-assisted plagiarism，未加評價。**31**：引句「在與AI協作時」改為與原檔排版及第 29 則一致的「在與 AI 協作時」（129 字）。兩則只並列事實。
+- **導讀 32（140 字）、33（144 字）**：無修正，各項歸類都可在所引項目的 claim_text（書目型只用篇名可見內容）找到。**34**：「下一期學習指導要領的正式答申」刪「正式」（第 26 則 claim_text 只有篇名「（答申）（中教審第266号）」，「正式」無依據），140 字。第四、六節草稿文字為歷史紀錄，不回改。
+- **快照同步**：ft05 修改並重算雜湊；ov32（含第 05 則）重建並重算雜湊；tn30、tn31、ov33、ov34 所引 claim_text 未變（ov34 不含導讀本文）。ft01–ft04、tc1、tc2 不需修改。
+- 受審各則（01–05、28–34）`ai_crosscheck_record` 改寫為「第一輪撰寫（同 session 自核）」加「第二輪隔離子代理逐項對照原文（2026-12-27）」與修正項目或「無修正」，passes 維持 2，結論 concordant；27 沿用每日短訊的兩輪紀錄。
+- **仍無法核對**：W3 的 24/38 未逐篇重數（沿用管理者已確認的判定）；W5 表 3 與表 4 分組是否同一變項，原文無從判斷。
