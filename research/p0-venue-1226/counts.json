@@ -1,0 +1,47 @@
+[
+ {
+  "source": "Journal of Computers in Education",
+  "openalex": "S4210189435",
+  "issn": [
+   "2197-9987",
+   "2197-9995"
+  ],
+  "doi_prefix": "10.1007/s40692",
+  "requests": [
+   {
+    "query": "total",
+    "url": "https://api.openalex.org/works?filter=primary_location.source.id%3AS4210189435%2Cfrom_publication_date%3A2025-01-01%2Cto_publication_date%3A2026-12-26&per_page=1&select=id",
+    "utc": "2026-12-26T23:08:48Z",
+    "http": 200,
+    "count": 66
+   },
+   {
+    "query": "ai",
+    "url": "https://api.openalex.org/works?filter=primary_location.source.id%3AS4210189435%2Cfrom_publication_date%3A2025-01-01%2Cto_publication_date%3A2026-12-26%2Ctitle_and_abstract.search%3A%28%22artificial+intelligence%22+OR+AI+OR+ChatGPT+OR+%22generative+AI%22%29&per_page=1&select=id",
+    "utc": "2026-12-26T23:08:48Z",
+    "http": 200,
+    "count": 31
+   },
+   {
+    "query": "ai_school",
+    "url": "https://api.openalex.org/works?filter=primary_location.source.id%3AS4210189435%2Cfrom_publication_date%3A2025-01-01%2Cto_publication_date%3A2026-12-26%2Ctitle_and_abstract.search%3A%28%22artificial+intelligence%22+OR+AI+OR+ChatGPT+OR+%22generative+AI%22%29+AND+%28%22K-12%22+OR+school+OR+schools+OR+pupils+OR+students+OR+teachers+OR+primary+OR+secondary+OR+elementary%29&per_page=1&select=id",
+    "utc": "2026-12-26T23:08:48Z",
+    "http": 200,
+    "count": 25
+   },
+   {
+    "query": "ai_k12",
+    "url": "https://api.openalex.org/works?filter=primary_location.source.id%3AS4210189435%2Cfrom_publication_date%3A2025-01-01%2Cto_publication_date%3A2026-12-26%2Ctitle_and_abstract.search%3A%28%22artificial+intelligence%22+OR+AI+OR+ChatGPT+OR+%22generative+AI%22%29+AND+%28school+OR+%22K-12%22+OR+primary+OR+secondary+OR+%22high+school%22+OR+%22middle+school%22+OR+pupils+OR+kindergarten%29&per_page=1&select=id",
+    "utc": "2026-12-26T23:08:49Z",
+    "http": 200,
+    "count": 9
+   }
+  ],
+  "results": {
+   "total": 66,
+   "ai": 31,
+   "ai_school": 25,
+   "ai_k12": 9
+  }
+ }
+]
