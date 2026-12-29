@@ -454,6 +454,41 @@
       "doi": "10.1080/15391523.2026.2780297",
       "screening_note": "Verified 2026-12-29 for daily brief 2026-12-29.",
       "verification_completed_on": "2026-12-29"
+    },
+    {
+      "candidate_id": "W2026-12-25-A14",
+      "category": "research",
+      "source_url": "https://doi.org/10.70838/pemj.660906",
+      "source_title": "Exploring the Challenges and Opportunities of AI-Assisted Learning as Perceived by TLE Teachers and Students: A Correlational Study",
+      "source_organization": "Psychology and Education: A Multidisciplinary Journal（Innovative Scholars and Researchers Alliance）",
+      "source_publication_date": "2026-12-24",
+      "source_locator": "scimatic 文章頁（2026-12-28 讀取 200）：頁面只標年份與 December 2026，首發日依 Crossref published-online 2026-12-24（比照 D20261018-01）；摘要歸屬：摘要第 1–3 句",
+      "discovered_on": "2026-12-29",
+      "discovery_batch_id": "2026-12-29-daily-2",
+      "first_disclosed_on": "2026-12-24",
+      "source_updates": [],
+      "original_excerpt": "This study examined the perceived opportunities and challenges of artificial intelligence (AI)-assisted learning among Technology and Livelihood Education (TLE) teachers and students as a basis for a proposed intervention program. … Using a quantitative descriptive-correlational research design, the study involved 120 students from Grades 7 to 12 and 33 TLE teachers. … Data were collected through a researcher-developed questionnaire and analyzed using frequency, percentage, weighted mean, standard deviation, Mann–Whitney U test for two-group comparisons, Kruskal–Wallis H test for comparisons involving three or more groups, and Spearman's rank-order correlation.",
+      "source_checked": true,
+      "claim_text": "來源機構：Psychology and Education: A Multidisciplinary Journal（Innovative Scholars and Researchers Alliance）；資料標題：Exploring the Challenges and Opportunities of AI-Assisted Learning as Perceived by TLE Teachers and Students: A Correlational Study；來源刊登日：2026-12-24。作者摘要報告：研究探討技術與生計教育（TLE）師生所感知的 AI 輔助學習機會與挑戰，作為規劃介入方案依據；採量化描述相關設計，對象為 7 至 12 年級學生 120 人與 TLE 教師 33 人，以研究者自編問卷蒐集資料，並以次數、百分比、加權平均數、標準差、Mann–Whitney U 檢定、Kruskal–Wallis H 檢定與 Spearman 等級相關分析。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "期刊論文（Psychology and Education: A Multidisciplinary Journal，不在監測清單，管理者 2026-12-29 決定單篇收錄，同刊先例 D20261018-01）；7 至 12 年級學生與技術與生計教育教師的問卷相關研究（摘要未寫研究地點；作者單位為菲律賓教育部 Lourdes Empinado National High School 與菲律賓 Cebu Technological University Barili Campus），研究者自編問卷；摘要未寫學校數與抽樣方式；非介入研究，作者依結果提出方案，摘要未寫是否實施。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "清單外；第一輪 2026-12-28 國際研究子代理以 Crossref 查詢列出並讀 scimatic 文章頁（200），列管理者決定；管理者 2026-12-29 在每日短訊 session 回覆「全部照建議」（PEMJ 660906 收；PEMJ 670203、Sosyal Bilimler Akademi Dergisi 2047482、JOGB k3g3zr10 不收；Edutech 18536、Edujavare 2591 觀察；Педагогика 002 轉月報；12-29 清單外各篇依建議不收或觀察；國辦發〔2026〕34號不發）；本 session 讀子代理存檔頁與 Crossref 紀錄核對，擇摘要第 1–3 句撰寫中文摘要與中文譯名；結果與作者方案不寫入。；第二輪 2026-12-29 由隔離子代理逐句對照原文，判定需小修：摘要的分析方法改列原文四項描述統計；範圍說明補研究地點依據（作者單位）、方案改為「摘要未寫是否實施」；出處機構不寫國別（比照 D20261018-01）。同一模型，非獨立審閱。",
+      "ai_lit_class": "B",
+      "ai_lit_dims": [
+        "T-TEA",
+        "S-LRN"
+      ],
+      "ai_lit_note": "中學技術與生計教育師生對 AI 輔助學習機會與挑戰的看法，屬 AI 工具在教與學中的使用（B），對應 T-TEA「評估AI工具輔助教學的適用性」、S-LRN「理解AI輔助學習的角色功能」",
+      "audience": "k12",
+      "doi": "10.70838/pemj.660906",
+      "screening_note": "Verified 2026-12-29 for daily brief 2026-12-29.",
+      "verification_completed_on": "2026-12-29"
     }
   ],
   "search_runs": [
@@ -529,6 +564,22 @@
       ],
       "discovered": 4,
       "added": 4,
+      "duplicates": 0
+    },
+    {
+      "batch_id": "2026-12-29-daily-2",
+      "searched_on": "2026-12-29",
+      "lookback_days": 7,
+      "lookback_days_target": 30,
+      "sources": [
+        {
+          "group": "research-doi",
+          "query": "Manager-approved item 2026-12-29: scimatic article page show_manuscript/11445 for PEMJ 660906 (HTTP 200, saved by first-round subagent 2026-12-28) and Crossref record (published-online 2026-12-24)",
+          "status": "ok"
+        }
+      ],
+      "discovered": 1,
+      "added": 1,
       "duplicates": 0
     }
   ],
