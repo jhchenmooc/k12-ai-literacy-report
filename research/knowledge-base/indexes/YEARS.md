@@ -2039,6 +2039,10 @@
 | KB-2026-0728 — [Teachers’ Perceptions of AI-Supported Learning of Latvian National Symbols and Culture: A Pilot Study in Riga Schools](https://doi.org/10.2478/ssidt-2026-0009) | journal_article | 2026-12-23 | bibliographic_checked |
 | KB-2026-0729 — [Use And Acceptance of ChatGPT in Economics Learning in High School Students: UTAUT Approach](https://doi.org/10.15294/dp.v21i2.63401) | journal_article | 2026-12-23 | bibliographic_checked |
 | KB-2026-0730 — [An Assessment of Vendor-Developed AI Certifications and Their Ability to Prepare Special Educators with Foundational AI Literacy Skills](https://doi.org/10.1177/01626434261520210) | journal_article | 2026-12-26 | bibliographic_checked |
+| KB-2026-0731 — [AI 기반 자동문항생성을 활용한 수업 및 평가 지원 방안 탐색(Ⅰ)](https://www.kice.re.kr/resrchBoard/view.do?seq=1529&s=kice&m=030109) | policy_review | 2026-12-28 | bibliographic_checked |
+| KB-2026-0732 — [How Children Talk to Educational Chatbots: A Preliminary Descriptive Framework for Analyzing Student-AI Prompts in Grades 1–8 Informatics Education](https://doi.org/10.15388/infedu.2612.122) | journal_article | 2026-12-28 | bibliographic_checked |
+| KB-2026-0733 — [Effects of AI-assisted formative assessment on mathematical creativity, self-regulated learning, and mathematical problem-solving among secondary school students](https://doi.org/10.29333/ejmste/20248) | journal_article | 2026-12-28 | bibliographic_checked |
+| KB-2026-0734 — [Engagement profiles in AI-robot mediated interactions: a longitudinal cluster analysis in South Korean early childhood classrooms](https://doi.org/10.1080/15391523.2026.2780297) | journal_article | 2026-12-26 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown
