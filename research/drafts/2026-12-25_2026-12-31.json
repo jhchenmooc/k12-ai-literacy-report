@@ -489,6 +489,41 @@
       "doi": "10.70838/pemj.660906",
       "screening_note": "Verified 2026-12-29 for daily brief 2026-12-29.",
       "verification_completed_on": "2026-12-29"
+    },
+    {
+      "candidate_id": "W2026-12-25-A15",
+      "category": "research",
+      "source_url": "https://doi.org/10.38004/sobad.2047482",
+      "source_title": "Professional Judgment in AI-Supported Special Education: Teachers’ Accounts of Pedagogical Decision-Making",
+      "source_organization": "Sosyal Bilimler Akademi Dergisi（土耳其，DergiPark）",
+      "source_publication_date": "2026-12-27",
+      "source_locator": "DergiPark 文章頁（2026-12-28 讀取 200）：citation_publication_date 2026-12-27；摘要歸屬：摘要第 1–4 句；學段依全文 PDF 第 2.2 節與表 1（2026-12-29 讀取 200）",
+      "discovered_on": "2026-12-29",
+      "discovery_batch_id": "2026-12-29-daily-3",
+      "first_disclosed_on": "2026-12-27",
+      "source_updates": [],
+      "original_excerpt": "This study examined how special education teachers described their pedagogical decision-making when using AI-supported instructional content. … A basic qualitative design was used with 16 special education teachers working in Van, Türkiye. … Data were collected through an open-ended qualitative questionnaire consisting of 15 questions. … The responses were analyzed thematically at a semantic level using the original Turkish data.",
+      "source_checked": true,
+      "claim_text": "來源機構：Sosyal Bilimler Akademi Dergisi（土耳其，DergiPark）；資料標題：Professional Judgment in AI-Supported Special Education: Teachers’ Accounts of Pedagogical Decision-Making；來源刊登日：2026-12-27。作者摘要報告：研究探討特殊教育教師使用 AI 支援的教學內容時，如何描述自己的教學決策；採基本質性設計，對象為在土耳其 Van 任教的 16 名特殊教育教師，以含 15 題的開放式質性問卷蒐集資料，並以原始土耳其語資料在語意層次進行主題分析。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "期刊論文（Sosyal Bilimler Akademi Dergisi，不在監測清單，管理者 2026-12-29 決定讀全文確認學段後收錄）；16 名特殊教育教師的質性問卷研究，立意與滾雪球抽樣；全文第 2.2 節載明納入條件為任職於土耳其國民教育部所屬學校，表 1 所列學校類型為特教實習學校（5 人）、特殊教育學校（1 人）、特教班（6 人，其中 1 人註明設於公立小學）、特教國中（2 人）、特教職業學校（1 人）與特教幼兒園（1 人），屬中小學與學前；非介入研究。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "清單外；第一輪 2026-12-28 國際研究子代理以 Crossref 查詢列出並讀 DergiPark 頁（200），摘要未寫學段，列管理者決定；管理者 2026-12-29 在每日短訊 session 確認文獻 session 轉述的兩點「兩點都照轉述」：sobad 2047482 讀 DergiPark 全文 PDF 方法節，若 16 名特教教師任職於中小學（含特教學校）則收作者摘要型（比照 JSET 1520200 的 IEP 情境判斷）；本 session 2026-12-29 讀全文 PDF 方法節確認學段（PDF 存受限 repo，登記 FULLTEXT-INDEX），擇摘要第 1–4 句撰寫中文摘要與中文譯名；主題結果不寫入。；第二輪 2026-12-29 由隔離子代理逐句對照文章頁與全文，判定需小修：範圍說明的學校類型改依表 1 逐項列出人數，補特殊教育學校，「普通學校特教班」改為「特教班（其中 1 人註明設於公立小學）」。同一模型，非獨立審閱。",
+      "ai_lit_class": "A",
+      "ai_lit_dims": [
+        "T-BAS",
+        "T-TEA"
+      ],
+      "ai_lit_note": "特教教師評估與修改 AI 生成教學內容時的專業判斷，屬教師 AI 素養（A），對應 T-BAS「執行監督以檢核AI產出」、T-TEA「評估AI工具輔助教學的適用性」",
+      "audience": "k12",
+      "doi": "10.38004/sobad.2047482",
+      "screening_note": "Verified 2026-12-29 for daily brief 2026-12-29.",
+      "verification_completed_on": "2026-12-29"
     }
   ],
   "search_runs": [
@@ -575,6 +610,22 @@
         {
           "group": "research-doi",
           "query": "Manager-approved item 2026-12-29: scimatic article page show_manuscript/11445 for PEMJ 660906 (HTTP 200, saved by first-round subagent 2026-12-28) and Crossref record (published-online 2026-12-24)",
+          "status": "ok"
+        }
+      ],
+      "discovered": 1,
+      "added": 1,
+      "duplicates": 0
+    },
+    {
+      "batch_id": "2026-12-29-daily-3",
+      "searched_on": "2026-12-29",
+      "lookback_days": 7,
+      "lookback_days_target": 30,
+      "sources": [
+        {
+          "group": "research-doi",
+          "query": "Manager-approved item 2026-12-29: DergiPark article page sobad/article/2047482 (HTTP 200, saved 2026-12-28) and full-text PDF article-file 6481418 (HTTP 200, read 2026-12-29, stored in restricted repo)",
           "status": "ok"
         }
       ],

@@ -2044,6 +2044,7 @@
 | KB-2026-0733 — [Effects of AI-assisted formative assessment on mathematical creativity, self-regulated learning, and mathematical problem-solving among secondary school students](https://doi.org/10.29333/ejmste/20248) | journal_article | 2026-12-28 | bibliographic_checked |
 | KB-2026-0734 — [Engagement profiles in AI-robot mediated interactions: a longitudinal cluster analysis in South Korean early childhood classrooms](https://doi.org/10.1080/15391523.2026.2780297) | journal_article | 2026-12-26 | bibliographic_checked |
 | KB-2026-0735 — [Exploring the Challenges and Opportunities of AI-Assisted Learning as Perceived by TLE Teachers and Students: A Correlational Study](https://doi.org/10.70838/pemj.660906) | journal_article | 2026-12-24 | bibliographic_checked |
+| KB-2026-0736 — [Professional Judgment in AI-Supported Special Education: Teachers’ Accounts of Pedagogical Decision-Making](https://doi.org/10.38004/sobad.2047482) | journal_article | 2026-12-27 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown

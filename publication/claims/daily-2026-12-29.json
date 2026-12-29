@@ -247,5 +247,57 @@
    "Data were collected through a researcher-developed questionnaire and analyzed using frequency, percentage, weighted mean, standard deviation, Mann–Whitney U test for two-group comparisons, Kruskal–Wallis H test for comparisons involving three or more groups, and Spearman's rank-order correlation."
   ],
   "attributed_summary": "研究探討技術與生計教育（TLE）師生所感知的 AI 輔助學習機會與挑戰，作為規劃介入方案依據；採量化描述相關設計，對象為 7 至 12 年級學生 120 人與 TLE 教師 33 人，以研究者自編問卷蒐集資料，並以次數、百分比、加權平均數、標準差、Mann–Whitney U 檢定、Kruskal–Wallis H 檢定與 Spearman 等級相關分析。"
+ },
+ {
+  "claim_id": "D20261229-06",
+  "candidate_id": "W2026-12-25-A15",
+  "kind": "research",
+  "claim_text": "來源機構：Sosyal Bilimler Akademi Dergisi（土耳其，DergiPark）；資料標題：Professional Judgment in AI-Supported Special Education: Teachers’ Accounts of Pedagogical Decision-Making；來源刊登日：2026-12-27。作者摘要報告：研究探討特殊教育教師使用 AI 支援的教學內容時，如何描述自己的教學決策；採基本質性設計，對象為在土耳其 Van 任教的 16 名特殊教育教師，以含 15 題的開放式質性問卷蒐集資料，並以原始土耳其語資料在語意層次進行主題分析。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+  "claim_class": "descriptive",
+  "risk_tier": "medium",
+  "level": "V2",
+  "daily_fact_kind": "research_abstract_attributed_summary",
+  "source_document_type": "peer_reviewed_article",
+  "source_title": "Professional Judgment in AI-Supported Special Education: Teachers’ Accounts of Pedagogical Decision-Making",
+  "title_zh": "AI 支援特殊教育中的專業判斷：教師對教學決策的陳述",
+  "source_organization": "Sosyal Bilimler Akademi Dergisi（土耳其，DergiPark）",
+  "source_url": "https://doi.org/10.38004/sobad.2047482",
+  "evidence_source_url": "https://doi.org/10.38004/sobad.2047482",
+  "source_locator": "DergiPark 文章頁（2026-12-28 讀取 200）：citation_publication_date 2026-12-27；摘要歸屬：摘要第 1–4 句；學段依全文 PDF 第 2.2 節與表 1（2026-12-29 讀取 200）",
+  "source_type": "research_publication",
+  "checked_at": "2026-12-29",
+  "publication_date": "2026-12-27",
+  "first_disclosed_on": "2026-12-27",
+  "evidence_path": "publication/sources/d2026-12-29-a06-sobad.txt",
+  "evidence_sha256": "cc8aabe3158cc1c88024a6a3c8d8c29e0bb255a7804264ea1e7ffc8423e77a02",
+  "original_excerpt": "This study examined how special education teachers described their pedagogical decision-making when using AI-supported instructional content. … A basic qualitative design was used with 16 special education teachers working in Van, Türkiye. … Data were collected through an open-ended qualitative questionnaire consisting of 15 questions. … The responses were analyzed thematically at a semantic level using the original Turkish data.",
+  "interpretation_note": "轉述研究目的、設計、樣本與資料蒐集分析方法；四個主題、教師的評估與修改做法及作者建議不寫入。學段取自全文方法節，不寫入摘要。",
+  "scope_limitation": "期刊論文（Sosyal Bilimler Akademi Dergisi，不在監測清單，管理者 2026-12-29 決定讀全文確認學段後收錄）；16 名特殊教育教師的質性問卷研究，立意與滾雪球抽樣；全文第 2.2 節載明納入條件為任職於土耳其國民教育部所屬學校，表 1 所列學校類型為特教實習學校（5 人）、特殊教育學校（1 人）、特教班（6 人，其中 1 人註明設於公立小學）、特教國中（2 人）、特教職業學校（1 人）與特教幼兒園（1 人），屬中小學與學前；非介入研究。",
+  "assertion_type": "direct_statement",
+  "translation_reviewed": true,
+  "source_checked": true,
+  "scope_checked": true,
+  "outcome_checked": false,
+  "independent_review": false,
+  "conflict_unresolved": false,
+  "contradiction_type": "none",
+  "ai_crosscheck_status": "concordant",
+  "ai_crosscheck_passes": 2,
+  "decision": "publish",
+  "ai_crosscheck_record": "清單外；第一輪 2026-12-28 國際研究子代理以 Crossref 查詢列出並讀 DergiPark 頁（200），摘要未寫學段，列管理者決定；管理者 2026-12-29 在每日短訊 session 確認文獻 session 轉述的兩點「兩點都照轉述」：sobad 2047482 讀 DergiPark 全文 PDF 方法節，若 16 名特教教師任職於中小學（含特教學校）則收作者摘要型（比照 JSET 1520200 的 IEP 情境判斷）；本 session 2026-12-29 讀全文 PDF 方法節確認學段（PDF 存受限 repo，登記 FULLTEXT-INDEX），擇摘要第 1–4 句撰寫中文摘要與中文譯名；主題結果不寫入。；第二輪 2026-12-29 由隔離子代理逐句對照文章頁與全文，判定需小修：範圍說明的學校類型改依表 1 逐項列出人數，補特殊教育學校，「普通學校特教班」改為「特教班（其中 1 人註明設於公立小學）」。同一模型，非獨立審閱。",
+  "ai_lit_class": "A",
+  "ai_lit_dims": [
+   "T-BAS",
+   "T-TEA"
+  ],
+  "ai_lit_note": "特教教師評估與修改 AI 生成教學內容時的專業判斷，屬教師 AI 素養（A），對應 T-BAS「執行監督以檢核AI產出」、T-TEA「評估AI工具輔助教學的適用性」",
+  "audience": "k12",
+  "summary_evidence_spans": [
+   "This study examined how special education teachers described their pedagogical decision-making when using AI-supported instructional content.",
+   "A basic qualitative design was used with 16 special education teachers working in Van, Türkiye.",
+   "Data were collected through an open-ended qualitative questionnaire consisting of 15 questions.",
+   "The responses were analyzed thematically at a semantic level using the original Turkish data."
+  ],
+  "attributed_summary": "研究探討特殊教育教師使用 AI 支援的教學內容時，如何描述自己的教學決策；採基本質性設計，對象為在土耳其 Van 任教的 16 名特殊教育教師，以含 15 題的開放式質性問卷蒐集資料，並以原始土耳其語資料在語意層次進行主題分析。"
  }
 ]
