@@ -134,7 +134,7 @@ AI 直接讀取多半失敗：ScienceDirect 403、`linkinghub.elsevier.com` 只�
 
 | 來源 | curl 直接讀 | 替代方式 |
 |---|---|---|
-| UNESCO newsroom | captcha（**不得繞過**）；2026-12-23、12-24 連兩天 curl 空回應（rc=52） | WebFetch 可讀（內容為模型轉述）。**curl 讀不到時改用 WebFetch 當線索（管理者 2026-12-26「照建議」）**：線索中的新聞，日期與摘錄要回到可讀的原頁或其他官方頁核對後才能發布；核對不到就寫「搜尋未見」，不寫「當天沒有發布」。不得用其他方式繞過 captcha。 |
+| UNESCO newsroom | captcha（**不得繞過**）；2026-12-23、12-24 連兩天 curl 空回應（rc=52） | WebFetch 可讀（內容為模型轉述）。**curl 讀不到時可改用 WebFetch，只當線索（管理者 2026-12-27 決定）**：發布日期須回原始頁面確認，確認不到就不發；摘錄也要以原始頁面為準。不得用其他方式繞過 captcha。 |
 | 美國 ED | 403 | Federal Register API 可查 ED 公報文件（網址含方括號，**curl 要加 `-g`**，否則報 bad range）：`https://www.federalregister.gov/api/v1/documents.json?conditions[agencies][]=education-department&conditions[term]=artificial+intelligence&conditions[publication_date][gte]=YYYY-MM-DD`。**首次公開日（管理者 2026-11-08 決定）：Federal Register 文件以 public inspection（公開預覽）上架日為首次公開日；正式刊登日記入 source_locator 備查，不另發。** |
 | 英格蘭 DfE | 可讀 | GOV.UK Search API：`https://www.gov.uk/api/search.json?filter_organisations=department-for-education&order=-public_timestamp&count=40`（關鍵詞與時間排序同時用時篩選效果差） |
 | OECD | 403 | WebSearch |
