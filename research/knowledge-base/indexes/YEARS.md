@@ -2047,6 +2047,8 @@
 | KB-2026-0736 — [Professional Judgment in AI-Supported Special Education: Teachers’ Accounts of Pedagogical Decision-Making](https://doi.org/10.38004/sobad.2047482) | journal_article | 2026-12-27 | bibliographic_checked |
 | KB-2026-0737 — [초‧중‧고등학교의 안전한 생성형 인공지능 활용을 위한 안내서(가이드) 발표](https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108191&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N) | government_announcement | 2026-12-29 | bibliographic_checked |
 | KB-2026-0738 — [초･중학교 AI 소양 교육 기준 개발 및 적용 방안 연구(Ⅰ)](https://www.kice.re.kr/resrchBoard/view.do?seq=1537&s=kice&m=030109) | policy_review | 2026-12-29 | bibliographic_checked |
+| KB-2026-0739 — [Objective and self-reported artificial-intelligence competency show weak cross-method correspondence in a sample of Vietnamese middle-years students](https://doi.org/10.3389/feduc.2026.1996686) | journal_article | 2026-12-31 | bibliographic_checked |
+| KB-2026-0740 — [Teaching with a machine: exploring student collaboration with generative AI in climate storytelling through critical pedagogy](https://doi.org/10.1080/1475939x.2026.2784368) | journal_article | 2026-12-30 | bibliographic_checked |
 | KB-2027-0001 — [Does school-based AI education narrow readiness gaps? The role of prior agency-related learning](https://doi.org/10.1016/j.compedu.2026.105745) | journal_article | 2026-08-28 | discovered_unverified |
 
 ## unknown｜unknown

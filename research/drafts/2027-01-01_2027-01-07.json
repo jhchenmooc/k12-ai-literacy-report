@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "period": {
+    "start": "2027-01-01",
+    "end": "2027-01-07"
+  },
+  "status": "draft_pending_source_verification",
+  "notice": "Planning worksheet only. NOT registered in publication/issues.json, NOT certified or published.",
+  "editorial_rules": {
+    "target_items": "3–5, fewer when evidence is insufficient",
+    "high_risk": "hold",
+    "source_required": true
+  },
+  "items": [
+    {
+      "candidate_id": "W2027-01-01-A01",
+      "category": "research",
+      "source_url": "https://doi.org/10.3389/feduc.2026.1996686",
+      "source_title": "Objective and self-reported artificial-intelligence competency show weak cross-method correspondence in a sample of Vietnamese middle-years students",
+      "source_organization": "Frontiers in Education（Frontiers）",
+      "source_publication_date": "2026-12-31",
+      "source_locator": "Frontiers 文章頁（2027-01-01 讀取 200）：Published 31 December 2026；摘要歸屬：摘要第 2、3、12 句",
+      "discovered_on": "2027-01-01",
+      "discovery_batch_id": "2027-01-01-daily-1",
+      "first_disclosed_on": "2026-12-31",
+      "source_updates": [],
+      "original_excerpt": "This exploratory cross-sectional statistical audit examined a 100-item multi-method instrument and characterized cross-method correspondence among 184 students, almost all in Grades 8–9, at a private school in Hanoi, Vietnam. … Knowledge was scored from 40 multiple-choice items, while Skills and Attitudes were each measured with 30 items on native 1–5 scales. … The two scores should not be treated as interchangeable, the results should not be generalized beyond this school without further validation, and the instrument requires refinement.",
+      "source_checked": true,
+      "claim_text": "來源機構：Frontiers in Education（Frontiers）；資料標題：Objective and self-reported artificial-intelligence competency show weak cross-method correspondence in a sample of Vietnamese middle-years students；來源刊登日：2026-12-31。作者摘要報告：研究以探索性橫斷統計稽核，檢驗一份 100 題的多方法 AI 能力工具，並描述越南河內一所私立學校 184 名學生（幾乎都是 8、9 年級）在不同方法間的對應情形；知識以 40 題選擇題計分，技能與態度各以 30 題 1 至 5 分量尺測量。作者表示兩種分數不應互換，結果未經進一步驗證不宜推論到該校以外，工具仍需修訂。（AI 輔助摘要，未經真人逐則審稿；請參閱原文。）",
+      "claim_class": "descriptive",
+      "risk_tier": "medium",
+      "scope_limitation": "期刊論文（Frontiers in Education，監測清單 J29）；越南河內單一私立學校 184 名學生（幾乎都是 8、9 年級）的探索性橫斷研究，非介入研究；作者自述為探索性稽核，結果不宜推論到該校以外，工具仍需修訂。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "監測清單 J29；第一輪 2027-01-01 國際研究子代理以 Crossref 查詢列出並讀 Frontiers 文章頁（200）；本 session 讀子代理存檔頁核對首發日與摘要，擇摘要第 2、3、12 句撰寫中文摘要與中文譯名；統計結果不寫入。；第二輪 2027-01-01 由隔離子代理逐句對照原文，判定通過；依建議把書目行作者補為 5 位並寫全第 5 位作者單位。同一模型，非獨立審閱。",
+      "ai_lit_class": "A",
+      "ai_lit_dims": [
+        "S-BAS",
+        "S-ETH"
+      ],
+      "ai_lit_note": "比較國中學生 AI 能力的客觀知識測驗與自陳量表，屬學生 AI 素養的評量研究（A），對應 S-BAS「理解AI運作原理與限制」、S-ETH「具備對AI的批判思考」",
+      "audience": "k12",
+      "doi": "10.3389/feduc.2026.1996686",
+      "screening_note": "Verified 2027-01-01 for daily brief 2027-01-01.",
+      "verification_completed_on": "2027-01-01"
+    },
+    {
+      "candidate_id": "W2027-01-01-A02",
+      "category": "research",
+      "source_url": "https://doi.org/10.1080/1475939x.2026.2784368",
+      "source_title": "Teaching with a machine: exploring student collaboration with generative AI in climate storytelling through critical pedagogy",
+      "source_organization": "Technology, Pedagogy and Education（Taylor & Francis）",
+      "source_publication_date": "2026-12-30",
+      "source_locator": "首發日依 Crossref published-online（出版社頁回 403）：2026-12-30；OpenAlex 摘要第 1、2、3 句（由 OpenAlex 摘要索引重組，未讀出版社頁）",
+      "discovered_on": "2027-01-01",
+      "discovery_batch_id": "2027-01-01-daily-1",
+      "first_disclosed_on": "2026-12-30",
+      "source_updates": [],
+      "original_excerpt": "This study investigates how students in England perceive and engage with Generative AI (GenAI) in collaborative climate storytelling. … Set in one primary and one secondary classroom, the research applies a critical pedagogy lens to explore GenAI as both a creative partner and a subject of ethical inquiry. … Fifty-six students participated in co-writing and peer-led reflection on authorship, agency and technology.",
+      "source_checked": true,
+      "claim_text": "來源機構：Technology, Pedagogy and Education（Taylor & Francis）；資料標題：Teaching with a machine: exploring student collaboration with generative AI in climate storytelling through critical pedagogy；來源刊登日：2026-12-30。",
+      "claim_class": "bibliographic",
+      "risk_tier": "low",
+      "scope_limitation": "期刊論文（Technology, Pedagogy and Education，監測清單 J45）；OpenAlex 摘要所述為英格蘭一個小學班與一個中學班共 56 名學生，與生成式 AI 協作創作氣候故事並進行同儕反思的課堂研究；本則只為書目事實。",
+      "translation_reviewed": true,
+      "conflict_unresolved": false,
+      "decision": "publish",
+      "ai_crosscheck_status": "concordant",
+      "ai_crosscheck_passes": 2,
+      "ai_crosscheck_record": "監測清單 J45；12-31 因 Crossref 與 OpenAlex 無摘要、學段不明列觀察（T&F 頁 403，未繞過）；第一輪 2027-01-01 國際研究子代理回查，OpenAlex 已補摘要，確認為小學與中學課堂；本 session 讀 Crossref 與 OpenAlex 存檔紀錄，取 OpenAlex 摘要第 1–3 句；只發書目（比照 D20261229-04 以 OpenAlex 摘要句的先例）。；第二輪 2027-01-01 由隔離子代理逐句對照 Crossref 與 OpenAlex 紀錄，判定需小修：範圍說明的「英格蘭」出自摘要第 1 句，補入該句摘錄並更新摘要歸屬。同一模型，非獨立審閱。",
+      "ai_lit_class": "A",
+      "ai_lit_dims": [
+        "S-ETH",
+        "S-BAS"
+      ],
+      "ai_lit_note": "中小學生與生成式 AI 協作寫作，並反思作者身分、能動性與科技，屬學生 AI 素養的課堂實踐（A；依篇名與 OpenAlex 摘要判讀），對應 S-ETH「具備對AI的批判思考」、S-BAS「調整與AI協作的適應力」",
+      "audience": "k12",
+      "doi": "10.1080/1475939x.2026.2784368",
+      "screening_note": "Verified 2027-01-01 for daily brief 2027-01-01.",
+      "verification_completed_on": "2027-01-01"
+    }
+  ],
+  "search_runs": [
+    {
+      "batch_id": "2027-01-01-daily-1",
+      "searched_on": "2027-01-01",
+      "lookback_days": 7,
+      "lookback_days_target": 30,
+      "sources": [
+        {
+          "group": "research-issn",
+          "query": "Crossref watchlist ISSN queries J01-J53, created 2026-12-31..2027-01-01; Frontiers article page feduc.2026.1996686 (HTTP 200); Crossref and OpenAlex records for TPE 1475939x.2026.2784368 (T&F 403 on 2026-12-31), read 2027-01-01",
+          "status": "ok"
+        }
+      ],
+      "discovered": 2,
+      "added": 2,
+      "duplicates": 0
+    }
+  ],
+  "item_template": {
+    "candidate_id": "",
+    "category": "news_policy_or_research",
+    "source_url": "",
+    "source_title": "",
+    "source_publication_date": "",
+    "source_locator": "",
+    "original_excerpt": "",
+    "source_checked": false,
+    "claim_text": "",
+    "claim_class": "bibliographic_or_descriptive_or_high_impact",
+    "risk_tier": "low_or_medium_or_high",
+    "scope_limitation": "",
+    "translation_reviewed": false,
+    "conflict_unresolved": null,
+    "decision": "hold",
+    "ai_crosscheck_status": "not_started",
+    "ai_crosscheck_passes": 0,
+    "ai_crosscheck_record": ""
+  }
+}
